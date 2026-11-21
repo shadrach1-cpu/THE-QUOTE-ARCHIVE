@@ -21,7 +21,7 @@ Python 3.9+ standard library only. Usage:
 
 Settings (environment variables):
     QA_API_URL   default https://quote-archive-api.onrender.com/api/v1
-    QA_SITE_URL  default https://shadrach1-cpu.github.io/THE-QUOTE-ARCHIVE/
+    QA_SITE_URL  default https://thequotearchive.site/
 """
 from __future__ import annotations
 
@@ -40,7 +40,7 @@ import urllib.request
 from pathlib import Path
 
 API = os.environ.get("QA_API_URL", "https://quote-archive-api.onrender.com/api/v1").rstrip("/")
-SITE = os.environ.get("QA_SITE_URL", "https://shadrach1-cpu.github.io/THE-QUOTE-ARCHIVE/").rstrip("/") + "/"
+SITE = os.environ.get("QA_SITE_URL", "https://thequotearchive.site/").rstrip("/") + "/"
 SITE_NAME = "The Quote Archive"
 FALLBACK_OG = SITE + "og-card-catalog.png"
 

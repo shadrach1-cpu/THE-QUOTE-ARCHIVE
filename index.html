@@ -20,15 +20,15 @@
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 <meta name="language" content="English" />
 <meta name="theme-color" content="#141a2c" />
-<link rel="canonical" href="https://shadrach1-cpu.github.io/THE-QUOTE-ARCHIVE/" />
+<link rel="canonical" href="https://thequotearchive.site/" />
 
 <!-- Open Graph / Facebook -->
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="The Quote Archive" />
 <meta property="og:title" content="Motivational Quotes &amp; Quote Generator | The Quote Archive" />
 <meta property="og:description" content="Explore a curated collection of motivational quotes plus a large searchable public quote library. Search, save, generate and download quotes for free." />
-<meta property="og:url" content="https://shadrach1-cpu.github.io/THE-QUOTE-ARCHIVE/" />
-<meta property="og:image" content="https://shadrach1-cpu.github.io/THE-QUOTE-ARCHIVE/og-card-catalog.png" />
+<meta property="og:url" content="https://thequotearchive.site/" />
+<meta property="og:image" content="https://thequotearchive.site/og-card-catalog.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="The Quote Archive - Motivational and Inspirational Quotes" />
@@ -38,7 +38,7 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Motivational Quotes &amp; Quote Generator | The Quote Archive" />
 <meta name="twitter:description" content="Explore curated motivational quotes, generate new quotes, save favorites and download quote images for free." />
-<meta name="twitter:image" content="https://shadrach1-cpu.github.io/THE-QUOTE-ARCHIVE/og-card-catalog.png" />
+<meta name="twitter:image" content="https://thequotearchive.site/og-card-catalog.png" />
 <meta name="twitter:image:alt" content="The Quote Archive - Motivational and Inspirational Quotes" />
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23141a2c'/%3E%3Ctext x='50' y='68' font-size='54' text-anchor='middle' fill='%23e0a83f' font-family='Georgia,serif'%3E%E2%80%9C%3C/text%3E%3C/svg%3E">
@@ -62,37 +62,37 @@
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://shadrach1-cpu.github.io/THE-QUOTE-ARCHIVE/#website",
+      "@id": "https://thequotearchive.site/#website",
       "name": "The Quote Archive",
       "alternateName": "Diovu Shadrach Quote Archive",
-      "url": "https://shadrach1-cpu.github.io/THE-QUOTE-ARCHIVE/",
+      "url": "https://thequotearchive.site/",
       "description": "A hand-curated collection of motivational quotes plus a large searchable public quote library, with a free quote generator.",
       "inLanguage": "en",
-      "publisher": {"@id": "https://shadrach1-cpu.github.io/THE-QUOTE-ARCHIVE/#person"},
+      "publisher": {"@id": "https://thequotearchive.site/#person"},
       "potentialAction": {
         "@type": "SearchAction",
         "target": {
           "@type": "EntryPoint",
-          "urlTemplate": "https://shadrach1-cpu.github.io/THE-QUOTE-ARCHIVE/?q={search_term_string}"
+          "urlTemplate": "https://thequotearchive.site/?q={search_term_string}"
         },
         "query-input": "required name=search_term_string"
       }
     },
     {
       "@type": "WebApplication",
-      "@id": "https://shadrach1-cpu.github.io/THE-QUOTE-ARCHIVE/#app",
+      "@id": "https://thequotearchive.site/#app",
       "name": "The Quote Archive Quote Generator",
-      "url": "https://shadrach1-cpu.github.io/THE-QUOTE-ARCHIVE/",
+      "url": "https://thequotearchive.site/",
       "applicationCategory": "LifestyleApplication",
       "operatingSystem": "Any",
       "isAccessibleForFree": true,
       "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
       "description": "A free online motivational quote generator that creates new quotes on demand with millions of possible combinations.",
-      "creator": {"@id": "https://shadrach1-cpu.github.io/THE-QUOTE-ARCHIVE/#person"}
+      "creator": {"@id": "https://thequotearchive.site/#person"}
     },
     {
       "@type": "Person",
-      "@id": "https://shadrach1-cpu.github.io/THE-QUOTE-ARCHIVE/#person",
+      "@id": "https://thequotearchive.site/#person",
       "name": "Diovu Shadrach Chinecherem",
       "alternateName": "Diovu Shadrach",
       "url": "https://shadrach1-cpu.github.io/SHADRACH.DEV/",
@@ -100,11 +100,11 @@
     },
     {
       "@type": "CollectionPage",
-      "@id": "https://shadrach1-cpu.github.io/THE-QUOTE-ARCHIVE/#quotes",
+      "@id": "https://thequotearchive.site/#quotes",
       "name": "Motivational and Inspirational Quotes Collection",
-      "url": "https://shadrach1-cpu.github.io/THE-QUOTE-ARCHIVE/#drawers",
+      "url": "https://thequotearchive.site/#drawers",
       "description": "Browse curated motivational quotes covering discipline, success, mindset, resilience, focus, courage, confidence, ambition and personal growth.",
-      "isPartOf": {"@id": "https://shadrach1-cpu.github.io/THE-QUOTE-ARCHIVE/#website"},
+      "isPartOf": {"@id": "https://thequotearchive.site/#website"},
       "about": [
         "Motivational quotes", "Inspirational quotes", "Discipline quotes",
         "Success quotes", "Mindset quotes", "Growth quotes", "Focus quotes",
@@ -3212,7 +3212,7 @@ function quoteDeepLink(id){
     // Server quotes have their own shareable page (built by tools/build_pages.py);
     // a quote without a page yet is redirected back here by 404.html.
     const srv = /^SRV-(\d+)$/.exec(String(id));
-    if(srv) return new URL('quote/' + srv[1] + '/', 'https://shadrach1-cpu.github.io/THE-QUOTE-ARCHIVE/').href;
+    if(srv) return new URL('quote/' + srv[1] + '/', 'https://thequotearchive.site/').href;
     const url = new URL(window.location.href);
     url.searchParams.set('quote', id);
     return url.href;
@@ -6660,7 +6660,7 @@ renderRecentQuotes();
   const SOURCE = {
     id: 'archive-server', label: 'THE QUOTE ARCHIVE server',
     license: 'See the source record for licence details',
-    url: 'https://shadrach1-cpu.github.io/THE-QUOTE-ARCHIVE/', licenseUrl: ''
+    url: 'https://thequotearchive.site/', licenseUrl: ''
   };
   const MIN_TERM = 3;
   let online = false;
