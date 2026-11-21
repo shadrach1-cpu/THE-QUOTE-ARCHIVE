@@ -4608,7 +4608,7 @@ const QuoteArt = (function(){
     if(opts.photo){
       const im=opts.photo, sc=Math.max(W/im.naturalWidth,H/im.naturalHeight), dw=im.naturalWidth*sc, dh=im.naturalHeight*sc;
       ctx.drawImage(im,(W-dw)/2,(H-dh)/2,dw,dh);
-      vignette(ctx,W,H,.3);
+      vignette(ctx,W,H,.14);
       ctx.restore();
       return {scene:'photo', palette:'photo', P:PALETTES.golden, photo:true};
     }
@@ -4941,7 +4941,7 @@ function archivePhotoItem(q){
   return null;
 }
 function archiveImageUrl(it){
-  return it.url + (it.url.includes('?') ? '&' : '?') + 'w=1080&h=1080&fit=crop&crop=entropy&q=72&fm=webp&auto=format';
+  return it.url + (it.url.includes('?') ? '&' : '?') + 'w=1600&h=1600&fit=crop&crop=entropy&q=82&fm=webp&auto=format';
 }
 /* Credit for the photo currently behind a quote (only for Archive photos). */
 function artPhotoCredit(q){
@@ -5103,9 +5103,19 @@ async function downloadCard(q){
 }
 
 /* ---------- card thumbnails (lazy) ---------- */
+function artThumbSize(cv, w, h){
+  const r = cv.getBoundingClientRect ? cv.getBoundingClientRect() : null;
+  if(r && r.width > 0 && r.height > 0){
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    const want = Math.min(1600, Math.round(r.width * dpr));
+    if(want > w) return [want, Math.round(want * r.height / r.width)];
+  }
+  return [w, h];
+}
 function paintArtThumb(cv, q, w, h){
-  w = w || 480; h = h || 270;
-  cv.width = w; cv.height = h;
+  [w, h] = artThumbSize(cv, w || 480, h || 270);
+  if(cv.width !== w) cv.width = w;
+  if(cv.height !== h) cv.height = h;
   QuoteArt.drawArt(cv.getContext('2d'), w, h, q, artVariantFor(q.id), {thumb:true, photo:artPhotoFor(q)});
   cv.dataset.drawn = '1';
   const it = artPhotoCredit(q), holder = cv.parentElement;
