@@ -1,4 +1,4 @@
-const CACHE_NAME = 'quote-archive-v4-studio';
+const CACHE_NAME = 'quote-archive-v4-sync';
 const APP_SHELL = [
   './',
   './index.html',
@@ -8,6 +8,7 @@ const APP_SHELL = [
   './icon-192.png',
   './icon-512.png',
   './v4.js',
+  './sync.js',
   './v4.css'
 ];
 
