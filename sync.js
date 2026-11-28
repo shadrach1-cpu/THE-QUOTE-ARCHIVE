@@ -159,95 +159,200 @@ proto.removeItem = function(k){
   if(this === ls && SYNC_SET.has(k) && !applying && token()){ origSet.call(this, M.dirty, '1'); scheduleUpload(); }
 };
 
-/* ---------- sign-in link coming back from the email ---------- */
-async function finishSignIn(linkToken){
-  try{
-    const url = new URL(location.href); url.searchParams.delete('signin'); history.replaceState({}, '', url);
-  }catch{}
-  const r = await api('/account/verify', {method: 'POST', body: {token: linkToken}});
-  if(!r.ok){ toast('⚠️', 'Sign-in link not valid', (r.data.error && r.data.error.message) || 'Please ask for a new link.'); openDialog(); return; }
-  set(M.token, r.data.session_token); set(M.email, r.data.email); set(M.ver, '0');
+/* ---------- links coming back from the email ---------- */
+function dropParam(name){
+  try{ const url = new URL(location.href); url.searchParams.delete(name); history.replaceState({}, '', url); }catch{}
+}
+async function startSession(d, title, why){
+  set(M.token, d.session_token); set(M.email, d.email); set(M.ver, '0');
   try{ sessionStorage.removeItem('qa_sync_reloads'); }catch{}
-  toast('☁', 'Signed in', 'Syncing your saved items…');
+  toast('☁', title, why || 'Syncing your saved items…');
   render();
   await pull(true);
 }
+async function finishSignIn(linkToken){              // sign-in link, or "confirm your email" link
+  dropParam('signin');
+  const r = await api('/account/verify', {method: 'POST', body: {token: linkToken}});
+  if(!r.ok){ openDialog('login'); say((r.data.error && r.data.error.message) || 'This link has expired. Please log in or ask for a new one.', true); return; }
+  await startSession(r.data, 'Signed in');
+}
 
 /* ---------- interface ---------- */
-let btn = null, dlg = null;
+let btn = null, dlg = null, mode = 'login', pendingEmail = '', resetToken = null, hasPassword = null;
+const field = (id, type, label, auto, extra) => `<label class="sync-label" for="${id}">${label}</label>
+  <input id="${id}" type="${type}" autocomplete="${auto}" required ${extra || ''}>`;
+const MSG = '<p class="sync-msg" role="status" aria-live="polite"></p>';
+const PRIVACY = '<p class="sync-meta">We store your email and your saved items only to sync them. You can delete them at any time.</p>';
+
 function render(){
   if(btn){
     btn.hidden = !enabled && !token();
-    btn.textContent = token() ? '☁ Synced' : '☁ Sync';
-    btn.title = token() ? 'Signed in as ' + (get(M.email) || '') : 'Sign in to keep your saved quotes on all your devices';
+    btn.textContent = token() ? '☁ Synced' : '☁ Log in';
+    btn.title = token() ? 'Signed in as ' + (get(M.email) || '') : 'Log in or create an account to keep your saved quotes on all your devices';
   }
   if(!dlg) return;
-  const body = dlg.querySelector('.sync-body');
-  if(token()){
+  const body = dlg.querySelector('.sync-body'), h = dlg.querySelector('#syncTitle');
+  if(token() && mode !== 'reset'){
+    if(mode !== 'password') mode = 'account';
+  }
+  const em = esc(get(M.email) || '');
+  if(mode === 'account'){
+    h.textContent = '☁ Your account';
     const at = get(M.at) ? new Date(get(M.at)).toLocaleString() : 'not yet';
-    body.innerHTML = `<p>Signed in as <b>${esc(get(M.email))}</b>.</p>
-      <p class="sync-meta">Your favourites, notes, collections, own quotes, stats and settings are kept in sync on every device where you sign in with this email. Last synced: ${esc(at)}.</p>
-      <div class="sync-row"><button class="btn primary" type="button" data-act="now">Sync now</button><button class="btn" type="button" data-act="out">Sign out</button></div>
-      <p class="sync-meta"><button class="sync-link" type="button" data-act="delete">Delete my account and synced data</button></p>
-      <p class="sync-msg" role="status" aria-live="polite"></p>`;
+    body.innerHTML = `<p>Signed in as <b>${em}</b>.</p>
+      <p class="sync-meta">Your favourites, notes, collections, own quotes, stats and settings stay in sync on every device where you log in. Last synced: ${esc(at)}.</p>
+      <div class="sync-row"><button class="btn primary" type="button" data-act="now">Sync now</button><button class="btn" type="button" data-act="out">Log out</button></div>
+      <p class="sync-meta"><button class="sync-link plain" type="button" data-act="to-password">${hasPassword === false ? 'Set a password' : 'Change password'}</button></p>
+      <p class="sync-meta"><button class="sync-link" type="button" data-act="delete">Delete my account and synced data</button></p>${MSG}`;
+  }else if(mode === 'password'){
+    h.textContent = hasPassword === false ? '☁ Set a password' : '☁ Change password';
+    body.innerHTML = `<form class="sync-form" data-form="password">
+      ${hasPassword === false ? '' : field('syncCur', 'password', 'Current password', 'current-password')}
+      ${field('syncNew', 'password', 'New password (at least 8 characters)', 'new-password', 'minlength="8"')}
+      <div class="sync-row"><button class="btn primary" type="submit">Save password</button><button class="btn" type="button" data-act="to-account">Back</button></div></form>${MSG}`;
+  }else if(mode === 'register'){
+    h.textContent = '☁ Create an account';
+    body.innerHTML = `<p>Keep your saved quotes on your phone, laptop and every other device.</p>
+      <form class="sync-form" data-form="register">
+      ${field('syncEmail', 'email', 'Email', 'email', `value="${esc(pendingEmail || get(M.email) || '')}" placeholder="you@example.com"`)}
+      ${field('syncPass', 'password', 'Password (at least 8 characters)', 'new-password', 'minlength="8"')}
+      <button class="btn primary" type="submit">Create account</button></form>
+      <p class="sync-meta">Already have an account? <button class="sync-link plain" type="button" data-act="to-login">Log in</button></p>${PRIVACY}${MSG}`;
+  }else if(mode === 'forgot'){
+    h.textContent = '☁ Forgot your password?';
+    body.innerHTML = `<p>Enter your account's email and we'll send you a link to choose a new password.</p>
+      <form class="sync-form" data-form="forgot">
+      ${field('syncEmail', 'email', 'Email', 'email', `value="${esc(pendingEmail || get(M.email) || '')}" placeholder="you@example.com"`)}
+      <button class="btn primary" type="submit">Email me a reset link</button></form>
+      <p class="sync-meta"><button class="sync-link plain" type="button" data-act="to-login">Back to log in</button></p>${MSG}`;
+  }else if(mode === 'reset'){
+    h.textContent = '☁ Choose a new password';
+    body.innerHTML = `<form class="sync-form" data-form="reset">
+      ${field('syncNew', 'password', 'New password (at least 8 characters)', 'new-password', 'minlength="8"')}
+      <button class="btn primary" type="submit">Save and log in</button></form>
+      <p class="sync-meta">This logs out your other devices. Log in on them again with the new password.</p>${MSG}`;
+  }else if(mode === 'sent-confirm' || mode === 'sent-reset'){
+    const what = mode === 'sent-confirm' ? 'a link to confirm your email' : 'a link to reset your password';
+    h.textContent = '☁ Check your email';
+    body.innerHTML = `<p>We sent ${what} to <b>${esc(pendingEmail)}</b>.</p>
+      <p class="sync-meta">Open it on this device. It can take a minute, so look in Spam and Promotions too.</p>
+      <p class="sync-meta">Wrong address? <button class="sync-link plain" type="button" data-act="${mode === 'sent-confirm' ? 'to-register' : 'to-forgot'}">Change it</button>
+      ${mode === 'sent-confirm' ? ' · <button class="sync-link plain" type="button" data-act="resend">Resend the email</button>' : ''}</p>${MSG}`;
   }else{
-    body.innerHTML = `<p>Keep your saved quotes on all your devices. Enter your email and we’ll send you a sign-in link. No password needed.</p>
-      <form class="sync-form"><label class="sr-only" for="syncEmail">Email</label>
-      <input id="syncEmail" type="email" autocomplete="email" required placeholder="you@example.com" value="${esc(get(M.email) || '')}">
-      <button class="btn primary" type="submit">Email me a link</button></form>
-      <p class="sync-meta">We store your email and your saved items only to sync them. You can delete them at any time.</p>
-      <p class="sync-msg" role="status" aria-live="polite"></p>`;
+    mode = 'login';
+    h.textContent = '☁ Log in';
+    body.innerHTML = `<p>Log in to keep your saved quotes on all your devices.</p>
+      <form class="sync-form" data-form="login">
+      ${field('syncEmail', 'email', 'Email', 'email', `value="${esc(pendingEmail || get(M.email) || '')}" placeholder="you@example.com"`)}
+      ${field('syncPass', 'password', 'Password', 'current-password')}
+      <button class="btn primary" type="submit">Log in</button></form>
+      <p class="sync-meta"><button class="sync-link plain" type="button" data-act="to-forgot">Forgot password?</button></p>
+      <p class="sync-meta">New here? <button class="sync-link plain" type="button" data-act="to-register">Create an account</button></p>${MSG}`;
   }
 }
 function say(t, err){ const m = dlg && dlg.querySelector('.sync-msg'); if(m){ m.textContent = t; m.classList.toggle('err', !!err); } }
-function openDialog(){ if(!dlg) return; render(); if(typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', ''); }
+function show(m){ mode = m; render(); const f = dlg.querySelector('input:not([value]),input[value=""]') || dlg.querySelector('input'); if(f) try{ f.focus(); }catch{} }
+async function loadMe(){
+  if(!token()) return;
+  const r = await api('/account/me').catch(() => null);
+  if(r && r.ok){ hasPassword = !!r.data.has_password; if(mode === 'account') render(); }
+}
+function openDialog(m){
+  if(!dlg) return;
+  mode = typeof m === 'string' ? m : (token() ? 'account' : 'login');
+  render();
+  if(!dlg.open){ if(typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', ''); }
+  if(token()) loadMe();
+}
+const validEmail = e => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e);
+const errText = (r, fallback) => (r && r.data && r.data.error && r.data.error.message) || fallback;
+const OFFLINE = 'Could not reach the archive server. Please try again in a minute.';
+
+async function submitForm(kind, form){
+  const v = id => ((form.querySelector('#' + id) || {}).value || '');
+  const email = v('syncEmail').trim();
+  if(form.querySelector('#syncEmail') && !validEmail(email)){ say('Please enter a valid email address.', true); return; }
+  const b = form.querySelector('button[type=submit]'); b.disabled = true; say(kind === 'login' ? 'Logging in…' : 'Please wait…');
+  try{
+    if(kind === 'login'){
+      const r = await api('/account/password-login', {method: 'POST', body: {email, password: v('syncPass')}});
+      if(r.ok){ dlg.close(); await startSession(r.data, 'Logged in'); return; }
+      if(r.status === 403){ pendingEmail = email; mode = 'sent-confirm'; render(); say(errText(r, 'Please confirm your email first.'), true); return; }
+      say(errText(r, 'Could not log in. Please try again.'), true);
+    }else if(kind === 'register'){
+      const r = await api('/account/register', {method: 'POST', body: {email, password: v('syncPass')}});
+      if(r.ok){ pendingEmail = email; set(M.email, email); show('sent-confirm'); return; }
+      say(errText(r, 'Could not create the account. Please try again.'), true);
+    }else if(kind === 'forgot'){
+      const r = await api('/account/forgot', {method: 'POST', body: {email}});
+      if(r.ok){ pendingEmail = email; set(M.email, email); show('sent-reset'); return; }
+      say(errText(r, 'Could not send the email. Please try again.'), true);
+    }else if(kind === 'reset'){
+      const r = await api('/account/reset', {method: 'POST', body: {token: resetToken, password: v('syncNew')}});
+      if(r.ok){ resetToken = null; hasPassword = true; dlg.close(); await startSession(r.data, 'Password saved', 'You are logged in. Syncing your saved items…'); return; }
+      say(errText(r, 'Could not save the password. Please try again.'), true);
+      if(r.status === 400 && /expired|used/.test(errText(r, ''))){ resetToken = null; setTimeout(() => show('forgot'), 2500); }
+    }else if(kind === 'password'){
+      const r = await api('/account/password', {method: 'POST', body: {current_password: v('syncCur'), new_password: v('syncNew')}});
+      if(r.ok){ hasPassword = true; show('account'); say('Password saved.'); return; }
+      say(errText(r, 'Could not save the password. Please try again.'), true);
+    }
+  }catch{ say(OFFLINE, true); }
+  finally{ b.disabled = false; }
+}
 
 function buildUI(){
   const css = document.createElement('style');
   css.textContent = `.sync-dialog{border:1px solid rgba(224,168,63,.35);border-radius:16px;background:#141a2c;color:#e8e4d8;max-width:440px;width:calc(100% - 32px);padding:22px}
   .sync-dialog::backdrop{background:rgba(5,7,14,.65)}
-  .sync-dialog h2{font-family:'Fraunces',Georgia,serif;font-weight:600;margin:0 0 10px;font-size:1.4rem}
+  .sync-dialog h2{font-family:'Fraunces',Georgia,serif;font-weight:600;margin:0 0 10px;font-size:1.4rem;padding-right:28px}
   .sync-close{position:absolute;top:12px;right:14px;background:none;border:0;color:inherit;font-size:1.2rem;cursor:pointer}
-  .sync-form{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
-  .sync-form input{flex:1 1 200px;background:rgba(255,255,255,.06);color:inherit;border:1px solid rgba(224,168,63,.3);border-radius:9px;padding:10px 12px;font:inherit;min-height:42px}
+  .sync-form{display:flex;flex-direction:column;gap:6px;margin:12px 0}
+  .sync-label{font-size:.85rem;color:#c9c2ae;margin-top:4px}
+  .sync-form input{background:rgba(255,255,255,.06);color:inherit;border:1px solid rgba(224,168,63,.3);border-radius:9px;padding:10px 12px;font:inherit;min-height:42px}
+  .sync-form .btn[type=submit]{margin-top:8px;align-self:flex-start}
   .sync-row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
-  .sync-meta{font-size:.85rem;color:#a9a391} .sync-msg{font-size:.92rem;color:#7fd3a8;min-height:1.2em} .sync-msg.err{color:#f0a08a}
-  .sync-link{background:none;border:0;color:#f0a08a;text-decoration:underline;cursor:pointer;font:inherit;padding:0}`;
+  .sync-meta{font-size:.85rem;color:#a9a391;margin:8px 0} .sync-msg{font-size:.92rem;color:#7fd3a8;min-height:1.2em} .sync-msg.err{color:#f0a08a}
+  .sync-link{background:none;border:0;color:#f0a08a;text-decoration:underline;cursor:pointer;font:inherit;padding:0}
+  .sync-link.plain{color:#e0a83f}`;
   document.head.appendChild(css);
 
   dlg = document.createElement('dialog');
   dlg.className = 'sync-dialog'; dlg.setAttribute('aria-labelledby', 'syncTitle');
-  dlg.innerHTML = `<button class="sync-close" type="button" aria-label="Close" data-act="close">✕</button><h2 id="syncTitle">☁ Sync your saved quotes</h2><div class="sync-body"></div>`;
+  dlg.innerHTML = `<button class="sync-close" type="button" aria-label="Close" data-act="close">✕</button><h2 id="syncTitle">☁ Log in</h2><div class="sync-body"></div>`;
   document.body.appendChild(dlg);
   dlg.addEventListener('click', async (e) => {
     if(e.target === dlg){ dlg.close(); return; }
     const act = e.target.closest('[data-act]')?.dataset.act;
+    if(!act) return;
+    const typed = (dlg.querySelector('#syncEmail') || {}).value;
+    if(typed) pendingEmail = typed.trim();
     if(act === 'close') dlg.close();
-    if(act === 'now'){ say('Syncing…'); try{ await upload(); await pull(true); say('All synced.'); }catch{ say('Could not reach the archive server. Try again in a minute.', true); } }
-    if(act === 'out'){ try{ await upload(); await api('/account/logout', {method: 'POST'}); }catch{} signedOutLocally(); toast('☁', 'Signed out', 'Your saved items stay on this device.'); }
+    if(act.startsWith('to-')) show(act.slice(3));
+    if(act === 'resend'){
+      say('Sending…');
+      try{ const r = await api('/account/resend-confirmation', {method: 'POST', body: {email: pendingEmail}});
+        say(r.ok ? 'Sent again. Check your inbox and spam folder.' : errText(r, 'Could not send it just now.'), !r.ok); }
+      catch{ say(OFFLINE, true); }
+    }
+    if(act === 'now'){ say('Syncing…'); try{ await upload(); await pull(true); say('All synced.'); }catch{ say(OFFLINE, true); } }
+    if(act === 'out'){ try{ await upload(); await api('/account/logout', {method: 'POST'}); }catch{} hasPassword = null; signedOutLocally(); show('login'); toast('☁', 'Logged out', 'Your saved items stay on this device.'); }
     if(act === 'delete'){
       if(!confirm('Delete your account and the synced copy of your saved items from the archive server?\n\nThe items on this device are kept.')) return;
       const r = await api('/account/delete', {method: 'POST'});
-      if(r.ok){ signedOutLocally(); toast('🗑', 'Account deleted', 'The synced copy is gone. Items on this device are kept.'); }
+      if(r.ok){ hasPassword = null; signedOutLocally(); show('login'); toast('🗑', 'Account deleted', 'The synced copy is gone. Items on this device are kept.'); }
       else say('Could not delete the account just now. Please try again.', true);
     }
   });
-  dlg.addEventListener('submit', async (e) => {
+  dlg.addEventListener('submit', (e) => {
     e.preventDefault();
-    const email = (dlg.querySelector('#syncEmail').value || '').trim();
-    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ say('Please enter a valid email address.', true); return; }
-    const b = dlg.querySelector('.sync-form button'); b.disabled = true; say('Sending…');
-    try{
-      const r = await api('/account/login', {method: 'POST', body: {email}});
-      if(r.ok){ set(M.email, email); say('Check your email for the sign-in link (it can take a minute; look in spam too). Open it on this device.'); }
-      else say((r.data.error && r.data.error.message) || 'Could not send the link. Please try again.', true);
-    }catch{ say('Could not reach the archive server. Please try again in a minute.', true); }
-    finally{ b.disabled = false; }
+    const form = e.target.closest('form[data-form]');
+    if(form) submitForm(form.dataset.form, form);
   });
 
   btn = document.createElement('button');
   btn.className = 'icon-btn'; btn.type = 'button'; btn.id = 'syncBtn'; btn.hidden = true;
-  btn.addEventListener('click', openDialog);
+  btn.addEventListener('click', () => openDialog());
   const anchor = document.getElementById('themeBtn');
   if(anchor && anchor.parentNode) anchor.parentNode.insertBefore(btn, anchor); else document.body.appendChild(btn);
   render();
@@ -257,12 +362,15 @@ function buildUI(){
 buildUI();
 const params = new URLSearchParams(location.search);
 const linkToken = params.get('signin');
+resetToken = params.get('reset');
+if(resetToken) dropParam('reset');
 (async () => {
   try{
     const s = await api('/account/status', {timeout: 75000});      // the free server can take a minute to wake
     enabled = !!(s.ok && s.data.enabled);
   }catch{ enabled = false; }
   render();
+  if(resetToken){ openDialog('reset'); return; }
   if(linkToken){ await finishSignIn(linkToken); return; }
   if(token()){
     await pull(true).catch(() => {});
