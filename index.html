@@ -367,7 +367,7 @@
     display:block;font-family:'IBM Plex Mono',monospace;font-size:.66rem;
     letter-spacing:.14em;color:var(--ink-muted);font-weight:800;margin-bottom:9px;
   }
-  .scale-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+  .scale-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
   .scale-item{
     padding:10px 12px;border:1px dashed var(--line);border-radius:10px;background:rgba(255,255,255,.22);
   }
@@ -867,6 +867,7 @@
         <a class="btn ghost" href="#generator">Try the Generator</a>
       </div>
       <div class="stat-row">
+        <span class="stat-chip" id="statLibraryChip" hidden><b id="statLibrary">0</b> quotations in the archive</span>
         <span class="stat-chip"><b id="statTotal">0</b> indexed quotations</span>
         <span class="stat-chip"><b>20</b> drawers</span>
         <span class="stat-chip"><b id="statGen">0</b> generatable combinations</span>
@@ -883,6 +884,10 @@
           <div class="scale-item">
             <strong id="scaleDrawers">0</strong>
             <span>themed drawers</span>
+          </div>
+          <div class="scale-item" id="scaleLibraryItem" hidden>
+            <strong id="scaleLibrary">0</strong>
+            <span>human quotations with real authors</span>
           </div>
           <div class="scale-item featured">
             <strong id="scaleGenerated">0</strong>
@@ -6908,6 +6913,13 @@ renderRecentQuotes();
       const stats = await apiGet('/stats', 75000);
       online = true;
       setServerStatus('online · ' + Number(stats.public_quotes || 0).toLocaleString() + ' published quotations searchable from the archive database.');
+      // Headline counts: the archive database holds far more than the cards built into this page.
+      const total = Number(stats.public_quotes || 0);
+      if(total > 0){
+        const put = (id, v) => { const el = document.getElementById(id); if(el) el.textContent = v; };
+        put('statLibrary', total.toLocaleString()); put('scaleLibrary', total.toLocaleString());
+        ['statLibraryChip', 'scaleLibraryItem'].forEach(id => { const el = document.getElementById(id); if(el) el.hidden = false; });
+      }
       openServerDeepLink();
       srv.key = '';            // re-ask for whatever search or drawer is on screen
       renderGrid();

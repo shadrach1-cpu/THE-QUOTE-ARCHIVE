@@ -410,9 +410,16 @@ def write(path: Path, content: str) -> None:
     path.write_text(content, encoding="utf-8")
 
 
-def build(out: Path, force: bool = False) -> dict:
+def build(out: Path, force: bool = False, include_all: bool = False) -> dict:
     print(f"API: {API}\nSite: {SITE}", flush=True)
     quotes = fetch_quotes()
+    if not include_all:
+        # Only quotes filed in a drawer get their own page. The archive also holds bulk imports
+        # (e.g. all of English QuoteKG, ~200,000 quotes): a page for each would make the site
+        # several GB and take far longer than the workflow's time limit. They stay searchable in the app.
+        total = len(quotes)
+        quotes = [q for q in quotes if q.get("categories")]
+        print(f"  {len(quotes):,} of {total:,} quotes are filed in a drawer and get a page", flush=True)
     fill_missing_sources(quotes)
     photos = fetch_photos()
 
@@ -468,11 +475,12 @@ def main(argv=None) -> None:
     ap.add_argument("--out", default=str(Path(__file__).resolve().parent.parent),
                     help="site folder to write into (default: the repo root)")
     ap.add_argument("--force", action="store_true", help="skip the safety check on a large drop in quotes")
+    ap.add_argument("--all", action="store_true", help="also build pages for quotes not filed in any drawer (very large)")
     args = ap.parse_args(argv)
     out = Path(args.out)
     if not (out / "index.html").exists() and not args.force:
         sys.exit(f"{out} does not look like the site folder (no index.html).")
-    build(out, args.force)
+    build(out, args.force, args.all)
 
 
 if __name__ == "__main__":
