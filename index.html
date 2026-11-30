@@ -898,6 +898,11 @@
           The curated cards are the archive's filed collection. The generator does not pretend to store
           millions of historical quotes; it weaves new combinations on demand from its phrase banks.
         </p>
+        <p class="library-status" id="scaleQuoteKG" hidden>
+          <strong>QuoteKG:</strong> the archive includes every English quotation in <a href="https://quotekg.l3s.uni-hannover.de/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline">QuoteKG</a>
+          (L3S Research Center), a collection of nearly one million quotes in 55 languages drawn from Wikiquote.
+          Search any word or name, or keep pressing “Show More Cards” to browse them all.
+        </p>
         <p class="library-status" id="libraryStatus" aria-live="polite"><strong>Human Quote Library:</strong> local archive ready — expanded human-made quotations can be imported and retained locally.</p>
         <div class="library-actions" aria-label="Expanded quotation libraries">
           <button class="mini-btn" id="loadCommunityLibraryBtn" type="button">＋ Load Community Quotes</button>
@@ -2597,8 +2602,8 @@ let favorites = new Set(Array.isArray(storedFavorites) ? storedFavorites.filter(
 let currentCategory = 'all';
 let currentSearch = '';
 let searchSortMode = 'relevance';
-let visibleCount = 24;
-const BATCH = 24;
+let visibleCount = 40;
+const BATCH = 40;   // cards added per "Show More Cards" click
 const SEARCH_TOPIC_LIMIT = 9;
 const SEARCH_SYNONYMS = {
   'giving up':['quit','quitting','surrender','persistence','perseverance','resilience','tenacity','staying power'],
@@ -3173,7 +3178,7 @@ function updateSearchUI(total){
   const query = currentSearch.trim();
   searchClearBtn.classList.toggle('show', !!query);
   const srv = window.__archiveSearch;
-  const srvTotal = srv && srv.key() ? srv.total() : 0;
+  const srvTotal = srv && srv.key() ? srv.total() : (srv && srv.browsing && srv.browsing() ? srv.archiveTotal() : 0);
   const archiveNote = srvTotal ? ` · <strong>${srvTotal.toLocaleString()}</strong> in the full archive` : (srv && srv.loading() ? ' · searching the full archive…' : '');
   if(query){
     searchResultText.innerHTML = `<strong>${total}</strong> match${total===1?'':'es'} for “${escapeHTML(currentSearch.trim())}”${archiveNote}`;
@@ -6820,7 +6825,8 @@ renderRecentQuotes();
   // The grid asks for the next page of database results whenever the visitor reaches
   // the end of what is loaded, so every match can be reached (50 per page).
   const PAGE_SIZE = 50;
-  const srv = { key: '', total: 0, page: 0, hasMore: false, loading: false, pending: false, timer: null };
+  const srv = { key: '', total: 0, page: 0, hasMore: false, loading: false, pending: false, timer: null, cursor: null };
+  let archiveTotal = 0;   // public quotes in the archive database (from /stats)
 
   function categorySlug(drawerKey){
     const c = CATS.find(x => x.key === drawerKey);
@@ -6830,7 +6836,8 @@ renderRecentQuotes();
     const term = (currentSearch || '').trim();
     const drawer = (searchCategory && searchCategory.value) || currentCategory || 'all';
     const useTerm = term.length >= MIN_TERM ? term : '';
-    if(!useTerm && drawer === 'all') return null;          // plain "All cards": nothing to ask
+    // Plain "All cards": after the built-in cards, keep going through the whole archive.
+    if(!useTerm && drawer === 'all') return { term: '', drawer, key: '|browse', browse: true };
     return { term: useTerm, drawer, key: normalizeSearchText(useTerm) + '|' + drawer };
   }
 
@@ -6839,6 +6846,7 @@ renderRecentQuotes();
     const w = wanted();
     if(!online || !w || w.key !== srv.key || srv.loading) return;
     srv.loading = true;
+    if(w.browse){ await browsePage(w); return; }
     const page = srv.page + 1;
     const params = new URLSearchParams({ page: String(page), page_size: String(PAGE_SIZE) });
     if(w.term) params.set('q', w.term);
@@ -6863,6 +6871,35 @@ renderRecentQuotes();
     if(ok || w.key === srv.key) renderGrid();
   }
 
+  // "All cards" browsing: walk the archive in id order (the server skips nothing public),
+  // adding at least one batch of quotes that aren't already on the page per step.
+  async function browsePage(w){
+    let added = 0, ok = false;
+    try{
+      for(let i = 0; i < 15 && added < BATCH; i++){
+        const params = new URLSearchParams({ limit: '100' });
+        if(srv.cursor) params.set('cursor', String(srv.cursor));
+        const data = await apiGet('/quotes?' + params.toString(), 20000);
+        if(w.key !== srv.key) return;
+        added += addItems(data.items, null, 'all');
+        srv.page++;
+        srv.cursor = data.next_cursor;
+        srv.hasMore = !!data.next_cursor;
+        if(!srv.hasMore) break;
+      }
+      srv.total = archiveTotal;
+      ok = true;
+      setServerStatus('online · showing the whole archive: ' + quotes.length.toLocaleString() + ' of ' +
+        (archiveTotal || quotes.length).toLocaleString() + ' quotations loaded' + (srv.hasMore ? ' — press “Show More Cards” for more.' : '.'));
+    }catch(err){
+      console.warn('Archive server browsing unavailable:', err);
+      if(w.key === srv.key) srv.hasMore = false;
+    }finally{
+      srv.loading = false;
+    }
+    if(ok || w.key === srv.key) renderGrid();
+  }
+
   function sync(filtered, shown){
     const w = wanted();
     if(!w){
@@ -6871,7 +6908,8 @@ renderRecentQuotes();
     }
     if(w.key !== srv.key){
       // New search or drawer: start again from page 1 after a short pause in typing.
-      Object.assign(srv, { key: w.key, total: 0, page: 0, hasMore: false });
+      Object.assign(srv, { key: w.key, total: 0, page: 0, hasMore: !!w.browse && online, cursor: null });
+      if(w.browse){ srv.pending = false; return; }   // browsing starts when the built-in cards run out
       clearTimeout(srv.timer);
       srv.pending = online;
       srv.timer = setTimeout(fetchPage, 600);
@@ -6880,14 +6918,16 @@ renderRecentQuotes();
     // Same search: fetch the next page once the visitor is within one batch of the end of
     // the database results (they come first under "Best match"), or of the whole list otherwise.
     if(!srv.hasMore || srv.loading) return;
-    const ahead = searchSortMode === 'relevance'
+    const ahead = searchSortMode === 'relevance' && !w.browse
       ? filtered.filter(q => q._srvRank && q._srvRank[srv.key] !== undefined).length
       : filtered.length;
     if(ahead - shown < BATCH) fetchPage();
   }
 
   window.__archiveSearch = {
-    key: () => { const w = wanted(); return w && w.key === srv.key && srv.page ? srv.key : ''; },
+    key: () => { const w = wanted(); return w && !w.browse && w.key === srv.key && srv.page ? srv.key : ''; },
+    browsing: () => { const w = wanted(); return !!(w && w.browse && archiveTotal); },
+    archiveTotal: () => archiveTotal,
     total: () => srv.total,
     hasMore: () => srv.hasMore,
     loading: () => srv.loading || srv.pending,
@@ -6915,10 +6955,11 @@ renderRecentQuotes();
       setServerStatus('online · ' + Number(stats.public_quotes || 0).toLocaleString() + ' published quotations searchable from the archive database.');
       // Headline counts: the archive database holds far more than the cards built into this page.
       const total = Number(stats.public_quotes || 0);
+      archiveTotal = total;
       if(total > 0){
         const put = (id, v) => { const el = document.getElementById(id); if(el) el.textContent = v; };
         put('statLibrary', total.toLocaleString()); put('scaleLibrary', total.toLocaleString());
-        ['statLibraryChip', 'scaleLibraryItem'].forEach(id => { const el = document.getElementById(id); if(el) el.hidden = false; });
+        ['statLibraryChip', 'scaleLibraryItem', 'scaleQuoteKG'].forEach(id => { const el = document.getElementById(id); if(el) el.hidden = false; });
       }
       openServerDeepLink();
       srv.key = '';            // re-ask for whatever search or drawer is on screen

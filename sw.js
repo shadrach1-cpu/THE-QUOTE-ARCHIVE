@@ -1,4 +1,4 @@
-const CACHE_NAME = 'quote-archive-v4-accounts';
+const CACHE_NAME = 'quote-archive-v4-full-archive';
 const APP_SHELL = [
   './',
   './index.html',
