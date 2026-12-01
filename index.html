@@ -375,6 +375,9 @@
   .scale-item span{display:block;color:var(--ink-muted);font-size:.74rem;margin-top:4px}
   .scale-item.featured{border-style:solid;background:color-mix(in srgb,var(--gold) 12%,transparent)}
   .scale-note{margin:11px 0 0;color:var(--ink-muted);font-size:.76rem;line-height:1.55}
+  .quote-meaning{margin:14px 0 4px;padding:12px 14px;border-left:3px solid var(--gold);border-radius:8px;background:color-mix(in srgb,var(--gold) 9%,transparent)}
+  .quote-meaning h3{margin:0 0 6px;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+  .quote-meaning p{margin:0;line-height:1.55;font-size:.95rem}
   .search-banner{
     display:flex;align-items:center;justify-content:space-between;gap:16px;
     margin-top:20px;padding:15px 17px;border:1px solid var(--line);border-radius:12px;
@@ -1157,6 +1160,10 @@
     <p class="photo-credit" id="quoteDetailPhotoCredit" hidden></p>
     <blockquote id="quoteDetailText">Quote</blockquote>
     <div class="quote-detail-author" id="quoteDetailAuthor">— Author</div>
+    <div class="quote-meaning" id="quoteDetailMeaning" hidden>
+      <h3>What it means</h3>
+      <p id="quoteDetailMeaningText"></p>
+    </div>
     <div class="provenance-grid">
       <div class="provenance-item"><span>Record type</span><strong id="quoteDetailType">Original archive card</strong></div>
       <div class="provenance-item"><span>Drawer</span><strong id="quoteDetailDrawer">Motivation</strong></div>
@@ -3245,9 +3252,29 @@ function relatedQuotesFor(q, limit=5){
   }).sort((a,b)=>b.score-a.score || a.q.quote.localeCompare(b.q.quote)).slice(0,limit).map(item=>item.q);
 }
 
+/* "What it means": short plain-language notes, loaded the first time a quote is opened. */
+let quoteSummaries = null, quoteSummariesLoading = null;
+function loadQuoteSummaries(){
+  if(quoteSummaries || quoteSummariesLoading) return quoteSummariesLoading;
+  quoteSummariesLoading = fetch('summaries.json', {cache: 'no-cache'})
+    .then(r => r.ok ? r.json() : {}).catch(() => ({}))
+    .then(data => { quoteSummaries = data || {}; return quoteSummaries; });
+  return quoteSummariesLoading;
+}
+function showQuoteMeaning(q){
+  const box = document.getElementById('quoteDetailMeaning');
+  const text = document.getElementById('quoteDetailMeaningText');
+  if(!box || !text) return;
+  const note = q && quoteSummaries ? quoteSummaries[q.id] : '';
+  text.textContent = note || '';
+  box.hidden = !note;
+  if(!quoteSummaries) loadQuoteSummaries().then(() => { if(detailQuote === q) showQuoteMeaning(q); });
+}
+
 function renderQuoteDetail(){
   const q = detailQuote;
   if(!q) return;
+  showQuoteMeaning(q);
   const info = catInfo(q.category);
   quoteDetailId.textContent = q.catNo || q.id;
   if(typeof paintDetailArt === 'function') paintDetailArt();

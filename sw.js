@@ -1,4 +1,4 @@
-const CACHE_NAME = 'quote-archive-v4-full-archive-2';
+const CACHE_NAME = 'quote-archive-v4-meanings';
 const APP_SHELL = [
   './',
   './index.html',
@@ -9,7 +9,8 @@ const APP_SHELL = [
   './icon-512.png',
   './v4.js',
   './sync.js',
-  './v4.css'
+  './v4.css',
+  './summaries.json'
 ];
 
 self.addEventListener('install', (event) => {
