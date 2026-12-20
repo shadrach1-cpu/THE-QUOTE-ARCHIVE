@@ -996,6 +996,10 @@
               <option value="favorites">Favorites first</option>
             </select>
           </div>
+          <div class="advanced-field" id="archiveLanguageField" hidden>
+            <label for="archiveLanguage">Language</label>
+            <select id="archiveLanguage" aria-label="Quote language"><option value="en">English</option></select>
+          </div>
           <div class="advanced-field">
             <label>Search in</label>
             <div class="check-row">
@@ -3171,7 +3175,8 @@ function getFiltered(){
     // Quotes the archive database matched for this search count even if the local matcher misses them.
     if(!result.match && srvKey && q._srvKeys && q._srvKeys.has(srvKey)) result = {match:true, score:1};
     q._searchScore = result.score;
-    return matchesCat && result.match;
+    const matchesLang = window.__archiveLangMatch ? window.__archiveLangMatch(q) : true;
+    return matchesCat && result.match && matchesLang;
   });
   const sorted = sortSearchResults(filtered);
   if(!srvKey || searchSortMode !== 'relevance') return sorted;
@@ -6713,6 +6718,65 @@ renderRecentQuotes();
   const MIN_TERM = 3;
   let online = false;
 
+  // ---- Quote language -------------------------------------------------------------
+  // English by default (the server does the same). Other languages appear once the
+  // archive holds them; the choice is remembered in this browser.
+  function langKey(code){
+    const c = String(code || '').toLowerCase();
+    return (!c || c === 'und' || c === 'eng' || c === 'en' || c.startsWith('en-') || c.startsWith('en_')) ? 'en' : c;
+  }
+  let archiveLang = 'en';
+  try{ archiveLang = localStorage.getItem('qa-archive-language') || 'en'; }catch(e){}
+  let languageCounts = {};
+  window.__archiveLangMatch = q => {
+    if(archiveLang === 'all') return true;
+    const lang = q && q.lang ? q.lang : 'en';      // built-in cards are English
+    return lang === archiveLang;
+  };
+  function languageName(code){
+    if(code === 'all') return 'All languages';
+    try{
+      const dn = new Intl.DisplayNames(['en'], { type: 'language' });
+      return dn.of(code) || code.toUpperCase();
+    }catch(e){ return code.toUpperCase(); }
+  }
+  function setupLanguagePicker(langs){
+    languageCounts = langs || {};
+    const field = document.getElementById('archiveLanguageField');
+    const select = document.getElementById('archiveLanguage');
+    const codes = Object.keys(languageCounts).filter(c => languageCounts[c] > 0);
+    if(!field || !select) return;
+    if(codes.length < 2){                       // only English so far: keep the page as it was
+      field.hidden = true;
+      if(archiveLang !== 'en'){ archiveLang = 'en'; }
+      return;
+    }
+    const ordered = ['en'].concat(codes.filter(c => c !== 'en').sort((a, b) => languageName(a).localeCompare(languageName(b))));
+    select.innerHTML = ordered.concat(['all']).map(c => {
+      const n = c === 'all' ? codes.reduce((t, k) => t + languageCounts[k], 0) : (languageCounts[c] || 0);
+      return '<option value="' + escapeHTML(c) + '">' + escapeHTML(languageName(c)) + ' (' + n.toLocaleString() + ')</option>';
+    }).join('');
+    if(archiveLang !== 'all' && !languageCounts[archiveLang]) archiveLang = 'en';
+    select.value = archiveLang;
+    field.hidden = false;
+    if(!select._wired){
+      select._wired = true;
+      select.addEventListener('change', () => {
+        archiveLang = select.value || 'en';
+        try{ localStorage.setItem('qa-archive-language', archiveLang); }catch(e){}
+        archiveTotal = totalFor(archiveLang);
+        srv.key = '';
+        try{ visibleCount = BATCH; }catch(e){}
+        renderGrid();
+      });
+    }
+  }
+  function totalFor(lang){
+    if(lang === 'all') return Object.values(languageCounts).reduce((t, n) => t + n, 0) || archiveTotalAll;
+    return languageCounts[lang] || (lang === 'en' ? archiveTotalAll : 0);
+  }
+  let archiveTotalAll = 0;
+
   async function apiGet(path, timeoutMs){
     const ctrl = typeof AbortController === 'function' ? new AbortController() : null;
     const timer = ctrl ? setTimeout(() => ctrl.abort(), timeoutMs) : null;
@@ -6764,6 +6828,7 @@ renderRecentQuotes();
       category: cat.key,
       catLabel: cat.label,
       external: true,
+      lang: langKey(item.language),
       sourceId: SOURCE.id,
       sourceLabel: SOURCE.label,
       sourceLicense: SOURCE.license,
@@ -6864,8 +6929,8 @@ renderRecentQuotes();
     const drawer = (searchCategory && searchCategory.value) || currentCategory || 'all';
     const useTerm = term.length >= MIN_TERM ? term : '';
     // Plain "All cards": after the built-in cards, keep going through the whole archive.
-    if(!useTerm && drawer === 'all') return { term: '', drawer, key: '|browse', browse: true };
-    return { term: useTerm, drawer, key: normalizeSearchText(useTerm) + '|' + drawer };
+    if(!useTerm && drawer === 'all') return { term: '', drawer, key: '|browse|' + archiveLang, browse: true };
+    return { term: useTerm, drawer, key: normalizeSearchText(useTerm) + '|' + drawer + '|' + archiveLang };
   }
 
   async function fetchPage(){
@@ -6877,6 +6942,7 @@ renderRecentQuotes();
     const page = srv.page + 1;
     const params = new URLSearchParams({ page: String(page), page_size: String(PAGE_SIZE) });
     if(w.term) params.set('q', w.term);
+    if(archiveLang !== 'en') params.set('language', archiveLang);
     if(w.drawer !== 'all'){ const slug = categorySlug(w.drawer); if(slug) params.set('category', slug); }
     let ok = false;
     try{
@@ -6906,6 +6972,7 @@ renderRecentQuotes();
       for(let i = 0; i < 15 && added < BATCH; i++){
         const params = new URLSearchParams({ limit: '100' });
         if(srv.cursor) params.set('cursor', String(srv.cursor));
+        if(archiveLang !== 'en') params.set('language', archiveLang);
         const data = await apiGet('/quotes?' + params.toString(), 20000);
         if(w.key !== srv.key) return;
         added += addItems(data.items, null, 'all');
@@ -6982,7 +7049,9 @@ renderRecentQuotes();
       setServerStatus('online · ' + Number(stats.public_quotes || 0).toLocaleString() + ' published quotations searchable from the archive database.');
       // Headline counts: the archive database holds far more than the cards built into this page.
       const total = Number(stats.public_quotes || 0);
-      archiveTotal = total;
+      archiveTotalAll = Number((stats.languages && stats.languages.en) || total);
+      setupLanguagePicker(stats.languages);
+      archiveTotal = totalFor(archiveLang);
       if(total > 0){
         const put = (id, v) => { const el = document.getElementById(id); if(el) el.textContent = v; };
         put('statLibrary', total.toLocaleString()); put('scaleLibrary', total.toLocaleString());
