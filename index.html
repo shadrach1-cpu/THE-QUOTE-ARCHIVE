@@ -827,6 +827,13 @@
   [dir="auto"]:dir(rtl){unicode-bidi:plaintext}
   .qtext:dir(rtl),.fav-item p:dir(rtl),.v2-history-card p:dir(rtl){text-align:right}
   @media (max-width:900px){.hero > div:first-child{padding-top:42px}}
+  /* "Archive at a glance" sits on the page background, so it uses the page's text colours, not card ink */
+  .archive-scale .scale-kicker,.archive-scale .scale-item span,.archive-scale .scale-note{color:var(--site-text)}
+  .archive-scale .scale-item strong{font-size:1.08rem;overflow-wrap:anywhere}
+  body:not(.day) .archive-scale{background:linear-gradient(135deg,rgba(255,255,255,.09),rgba(224,168,63,.07))}
+  body:not(.day) .archive-scale .scale-item:not(.featured){background:rgba(255,255,255,.05)}
+  body.day .archive-scale .library-status strong{color:#7a5310}
+  .archive-scale .mini-btn{color:inherit}
 </style>
 <link rel="stylesheet" href="v4.css">
 </head>
@@ -909,7 +916,6 @@
           <button class="mini-btn" id="loadCommunityLibraryBtn" type="button">＋ Load Community Quotes</button>
           <button class="mini-btn" id="searchGlobalLibraryBtn" type="button">⌕ Search Expanded Human Library</button>
         </div>
-        <p class="library-note">The expanded human library is designed as a local-first, multi-source collection with a target capacity of up to 5,000,000 imported records. Imported records are deduplicated, quality-filtered and stored in the browser's IndexedDB vault when supported. Source and license metadata are retained for provenance; QuoteKG research access may be used as an external acquisition source when available; no single external service is required for normal archive operation.</p>
       </div>
     </div>
 
