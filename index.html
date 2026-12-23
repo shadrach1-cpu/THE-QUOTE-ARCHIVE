@@ -15,7 +15,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <meta name="google-site-verification" content="W4KW9SkGeDnRAMtnggcePGGJCl001O2k9ayZcK1m_as" />
 <title>The Quote Archive V2 | Motivational Quotes &amp; Quote Generator</title>
-<meta name="description" content="The Quote Archive V2: explore motivational quotes, search by quote or author, save favorites, generate quote cards, share deep links, download cards, and revisit recent quote records." />
+<meta name="description" content="Search over 1 million real quotes in 61 languages, sourced from Wikiquote and classic books. Find any word or author, save favorites and make free quote cards." />
 <meta name="author" content="Diovu Shadrach Chinecherem" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 <meta name="language" content="English" />
@@ -26,7 +26,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="The Quote Archive" />
 <meta property="og:title" content="Motivational Quotes &amp; Quote Generator | The Quote Archive" />
-<meta property="og:description" content="Explore a curated collection of motivational quotes plus a large searchable public quote library. Search, save, generate and download quotes for free." />
+<meta property="og:description" content="Search over 1 million real quotes in 61 languages, sourced from Wikiquote and classic books. Find any word or author, save favorites and make free quote cards." />
 <meta property="og:url" content="https://thequotearchive.site/" />
 <meta property="og:image" content="https://thequotearchive.site/og-card-catalog.png" />
 <meta property="og:image:width" content="1200" />
@@ -37,7 +37,7 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Motivational Quotes &amp; Quote Generator | The Quote Archive" />
-<meta name="twitter:description" content="Explore curated motivational quotes, generate new quotes, save favorites and download quote images for free." />
+<meta name="twitter:description" content="Search over 1 million real quotes in 61 languages, sourced from Wikiquote and classic books. Find any word or author, save favorites and make free quote cards." />
 <meta name="twitter:image" content="https://thequotearchive.site/og-card-catalog.png" />
 <meta name="twitter:image:alt" content="The Quote Archive - Motivational and Inspirational Quotes" />
 
@@ -66,7 +66,7 @@
       "name": "The Quote Archive",
       "alternateName": "Diovu Shadrach Quote Archive",
       "url": "https://thequotearchive.site/",
-      "description": "A hand-curated collection of motivational quotes plus a large searchable public quote library, with a free quote generator.",
+      "description": "Over 1 million real quotes in 61 languages, sourced from Wikiquote and classic books, with hand-curated motivational cards and a free quote generator.",
       "inLanguage": "en",
       "publisher": {"@id": "https://thequotearchive.site/#person"},
       "potentialAction": {
@@ -826,6 +826,7 @@
   @media (prefers-reduced-motion: reduce){.qart canvas{transition:none}.qart:hover canvas{transform:none}}
   [dir="auto"]:dir(rtl){unicode-bidi:plaintext}
   .qtext:dir(rtl),.fav-item p:dir(rtl),.v2-history-card p:dir(rtl){text-align:right}
+  @media (max-width:900px){.hero > div:first-child{padding-top:42px}}
 </style>
 <link rel="stylesheet" href="v4.css">
 </head>
@@ -856,14 +857,14 @@
 
   <section class="hero">
     <div>
-      <div class="eyebrow"><span class="dot"></span> Personal archive · hand-filed cards · an on-demand quote loom</div>
+      <div class="eyebrow"><span class="dot"></span> Over 1 million real quotes · 61 languages · cleaned and sourced</div>
       <h1>Motivational &amp; Inspirational Quotes</h1>
       <p class="hero-tagline">Words worth <em>keeping</em>, filed one card at a time.</p>
       <p class="lead">
-        A hand-curated collection of quotation cards, organized like a real
-        library card catalog — plus an Infinite Generator loom that weaves new cards on demand from a bank
-        of phrases, mathematically capable of 255 million+ generator combinations. Pull a random card,
-        weave a new one, file a favorite, or download any quote as its own keepsake image.
+        Over 1 million real quotes from real people, from Confucius and Shakespeare to Lincoln and Wilde.
+        The collection is cleaned to weed out fragments, duplicates and junk. Search any word or author,
+        pull a random card, file a favorite, or download any quote as its own keepsake image. Want something
+        new? The Infinite Generator weaves original cards on demand.
       </p>
       <div class="hero-actions">
         <button class="btn primary" id="pullBtn" type="button">🎴 Pull a Random Card</button>
@@ -873,7 +874,7 @@
       </div>
       <div class="stat-row">
         <span class="stat-chip" id="statLibraryChip" hidden><b id="statLibrary">0</b> quotations in the archive</span>
-        <span class="stat-chip"><b id="statTotal">0</b> indexed quotations</span>
+        <span class="stat-chip"><b id="statTotal">0</b> cards ready on this page</span>
         <span class="stat-chip"><b>20</b> drawers</span>
         <span class="stat-chip"><b id="statGen">0</b> generatable combinations</span>
         <span class="stat-chip"><b id="statFav">0</b> favorited</span>
@@ -904,9 +905,12 @@
           millions of historical quotes; it weaves new combinations on demand from its phrase banks.
         </p>
         <p class="library-status" id="scaleQuoteKG" hidden>
-          <strong>QuoteKG:</strong> the archive includes every English quotation in <a href="https://quotekg.l3s.uni-hannover.de/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline">QuoteKG</a>
-          (L3S Research Center), a collection of nearly one million quotes in 55 languages drawn from Wikiquote.
-          Search any word or name, or keep pressing “Show More Cards” to browse them all.
+          <strong>Where the quotes come from:</strong> mostly
+          <a href="https://www.wikiquote.org/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline">Wikiquote</a>
+          (directly and through <a href="https://quotekg.l3s.uni-hannover.de/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline">QuoteKG</a>),
+          plus classic books such as Bartlett's Familiar Quotations, Hoyt's Cyclopedia, Wood's Dictionary of
+          Quotations, Tryon Edwards' Dictionary of Thoughts and Allibone. Open an archive quote to see its source.
+          English shows first; choose another language anytime.
         </p>
         <p class="library-status" id="libraryStatus" aria-live="polite"><strong>Human Quote Library:</strong> local archive ready — expanded human-made quotations can be imported and retained locally.</p>
         <div class="library-actions" aria-label="Expanded quotation libraries">
@@ -1129,7 +1133,7 @@
 
 <footer>
     Filed with care by <span class="fmark"><a href="https://shadrach1-cpu.github.io/SHADRACH.DEV/" target="_blank" rel="noopener noreferrer">Diovu Shadrach Chinecherem</a></span>
-    · The Quote Archive · curated cards across 20 drawers · expanded human quotation library · multi-source provenance
+    · The Quote Archive · over 1 million real quotes in 61 languages · curated cards across 20 drawers
     <div class="copyright-notice">
       <strong>© 2026 Diovu Shadrach Chinecherem. All Rights Reserved.</strong>
       · The Quote Archive source code, original design, original content and custom functionality are proprietary.
@@ -1142,7 +1146,9 @@
       <a href="https://en.wikiquote.org/" target="_blank" rel="noopener noreferrer">Wikiquote</a> via
       <a href="https://quotekg.l3s.uni-hannover.de/" target="_blank" rel="noopener noreferrer">QuoteKG</a> (L3S Research Center)
       and are shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>;
-      each one links to its source page. Third-party quotations are not covered by the notice above and keep their own licences.
+      each one links to its source page. Others come from public-domain books via
+      <a href="https://www.gutenberg.org/" target="_blank" rel="noopener noreferrer">Project Gutenberg</a>, Wikisource and
+      <a href="https://archive.org/" target="_blank" rel="noopener noreferrer">Internet Archive</a>. Third-party quotations are not covered by the notice above and keep their own licences.
       <strong>Photo credits:</strong> Archive photos come from
       <a href="https://unsplash.com/?utm_source=the_quote_archive&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">Unsplash</a>
       under the <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Unsplash License</a>; each photo names its photographer.
@@ -2538,6 +2544,8 @@ const TOTAL_GENERATABLE = CATS.reduce((total, cat) => {
   const virtueCount = Array.isArray(GEN_VIRTUES[cat.key]) ? GEN_VIRTUES[cat.key].length : 0;
   return total + GEN_TEMPLATES.length * GEN_NOUNS.length * GEN_ACTIONS.length * GEN_OUTCOMES.length * virtueCount;
 }, 0);
+// Archive totals past a million are shown rounded, never as the exact figure.
+function archiveCountLabel(n){ n = Number(n) || 0; return n >= 1000000 ? 'over ' + Math.floor(n / 1000000) + ' million' : n.toLocaleString(); }
 const GENERATOR_COUNT_LABEL = `${TOTAL_GENERATABLE.toLocaleString()}+`;
 let generatedCursor = 0;
 
@@ -3193,7 +3201,7 @@ function updateSearchUI(total){
   searchClearBtn.classList.toggle('show', !!query);
   const srv = window.__archiveSearch;
   const srvTotal = srv && srv.key() ? srv.total() : (srv && srv.browsing && srv.browsing() ? srv.archiveTotal() : 0);
-  const archiveNote = srvTotal ? ` · <strong>${srvTotal.toLocaleString()}</strong> in the full archive` : (srv && srv.loading() ? ' · searching the full archive…' : '');
+  const archiveNote = srvTotal ? ` · <strong>${archiveCountLabel(srvTotal)}</strong> in the full archive` : (srv && srv.loading() ? ' · searching the full archive…' : '');
   if(query){
     searchResultText.innerHTML = `<strong>${total}</strong> match${total===1?'':'es'} for “${escapeHTML(currentSearch.trim())}”${archiveNote}`;
     searchHint.textContent = 'Tip: try a feeling, idea, phrase, drawer name or card ID';
@@ -6759,7 +6767,7 @@ renderRecentQuotes();
     const ordered = ['en'].concat(codes.filter(c => c !== 'en').sort((a, b) => languageName(a).localeCompare(languageName(b))));
     select.innerHTML = ordered.concat(['all']).map(c => {
       const n = c === 'all' ? codes.reduce((t, k) => t + languageCounts[k], 0) : (languageCounts[c] || 0);
-      return '<option value="' + escapeHTML(c) + '">' + escapeHTML(languageName(c)) + ' (' + n.toLocaleString() + ')</option>';
+      return '<option value="' + escapeHTML(c) + '">' + escapeHTML(languageName(c)) + ' (' + archiveCountLabel(n) + ')</option>';
     }).join('');
     if(archiveLang !== 'all' && !languageCounts[archiveLang]) archiveLang = 'en';
     select.value = archiveLang;
@@ -6989,7 +6997,7 @@ renderRecentQuotes();
       srv.total = archiveTotal;
       ok = true;
       setServerStatus('online · showing the whole archive: ' + quotes.length.toLocaleString() + ' of ' +
-        (archiveTotal || quotes.length).toLocaleString() + ' quotations loaded' + (srv.hasMore ? ' — press “Show More Cards” for more.' : '.'));
+        archiveCountLabel(archiveTotal || quotes.length) + ' quotations loaded' + (srv.hasMore ? ' — press “Show More Cards” for more.' : '.'));
     }catch(err){
       console.warn('Archive server browsing unavailable:', err);
       if(w.key === srv.key) srv.hasMore = false;
@@ -7051,7 +7059,7 @@ renderRecentQuotes();
       // The free server sleeps when idle; the first request can take ~1 minute.
       const stats = await apiGet('/stats', 75000);
       online = true;
-      setServerStatus('online · ' + Number(stats.public_quotes || 0).toLocaleString() + ' published quotations searchable from the archive database.');
+      setServerStatus('online · ' + archiveCountLabel(stats.public_quotes) + ' published quotations searchable from the archive database.');
       // Headline counts: the archive database holds far more than the cards built into this page.
       const total = Number(stats.public_quotes || 0);
       archiveTotalAll = Number((stats.languages && stats.languages.en) || total);
@@ -7059,7 +7067,8 @@ renderRecentQuotes();
       archiveTotal = totalFor(archiveLang);
       if(total > 0){
         const put = (id, v) => { const el = document.getElementById(id); if(el) el.textContent = v; };
-        put('statLibrary', total.toLocaleString()); put('scaleLibrary', total.toLocaleString());
+        const label = archiveCountLabel(total).replace(/^over (\d+) million$/, 'Over $1 million');
+        put('statLibrary', label); put('scaleLibrary', label);
         ['statLibraryChip', 'scaleLibraryItem', 'scaleQuoteKG'].forEach(id => { const el = document.getElementById(id); if(el) el.hidden = false; });
       }
       openServerDeepLink();
