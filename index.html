@@ -904,14 +904,6 @@
           The curated cards are the archive's filed collection. The generator does not pretend to store
           millions of historical quotes; it weaves new combinations on demand from its phrase banks.
         </p>
-        <p class="library-status" id="scaleQuoteKG" hidden>
-          <strong>Where the quotes come from:</strong> mostly
-          <a href="https://www.wikiquote.org/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline">Wikiquote</a>
-          (directly and through <a href="https://quotekg.l3s.uni-hannover.de/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline">QuoteKG</a>),
-          plus classic books such as Bartlett's Familiar Quotations, Hoyt's Cyclopedia, Wood's Dictionary of
-          Quotations, Tryon Edwards' Dictionary of Thoughts and Allibone. Open an archive quote to see its source.
-          English shows first; choose another language anytime.
-        </p>
         <p class="library-status" id="libraryStatus" aria-live="polite"><strong>Human Quote Library:</strong> local archive ready — expanded human-made quotations can be imported and retained locally.</p>
         <div class="library-actions" aria-label="Expanded quotation libraries">
           <button class="mini-btn" id="loadCommunityLibraryBtn" type="button">＋ Load Community Quotes</button>
@@ -7069,7 +7061,7 @@ renderRecentQuotes();
         const put = (id, v) => { const el = document.getElementById(id); if(el) el.textContent = v; };
         const label = archiveCountLabel(total).replace(/^over (\d+) million$/, 'Over $1 million');
         put('statLibrary', label); put('scaleLibrary', label);
-        ['statLibraryChip', 'scaleLibraryItem', 'scaleQuoteKG'].forEach(id => { const el = document.getElementById(id); if(el) el.hidden = false; });
+        ['statLibraryChip', 'scaleLibraryItem'].forEach(id => { const el = document.getElementById(id); if(el) el.hidden = false; });
       }
       openServerDeepLink();
       srv.key = '';            // re-ask for whatever search or drawer is on screen
