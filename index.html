@@ -824,6 +824,8 @@
     .post-studio{padding:16px 14px 18px}
   }
   @media (prefers-reduced-motion: reduce){.qart canvas{transition:none}.qart:hover canvas{transform:none}}
+  [dir="auto"]:dir(rtl){unicode-bidi:plaintext}
+  .qtext:dir(rtl),.fav-item p:dir(rtl),.v2-history-card p:dir(rtl){text-align:right}
 </style>
 <link rel="stylesheet" href="v4.css">
 </head>
@@ -921,7 +923,7 @@
       <div class="card-illus front">
         <span class="hole"></span>
         <span class="cat-no" id="heroCatNo">MOT·01</span>
-        <div class="qtext" id="heroQuoteText">It always seems impossible until it's done.</div>
+        <div class="qtext" id="heroQuoteText" dir="auto">It always seems impossible until it's done.</div>
         <div class="qauth" id="heroQuoteAuthor">— Unattributed</div>
       </div>
     </div>
@@ -931,7 +933,7 @@
     <div class="qotd" aria-live="polite">
       <span class="hole"></span>
       <div class="label">Card of the Day</div>
-      <blockquote id="qotdText">Loading…</blockquote>
+      <blockquote id="qotdText" dir="auto">Loading…</blockquote>
       <div class="qauth" id="qotdMeta">— Unattributed</div>
       <div class="qactions">
         <button class="mini-btn" id="qotdCopy" type="button">⧉ Copy</button>
@@ -1162,8 +1164,8 @@
     <h2 id="quoteDetailTitle" class="sr-only">Quote details</h2>
     <button type="button" class="qart detail-art" data-post-open aria-label="Open Post Studio for this quote" title="Make a post image"><canvas id="quoteDetailArtCanvas" class="qart-canvas" aria-hidden="true"></canvas><span class="qart-badge">🖼 Make post</span></button>
     <p class="photo-credit" id="quoteDetailPhotoCredit" hidden></p>
-    <blockquote id="quoteDetailText">Quote</blockquote>
-    <div class="quote-detail-author" id="quoteDetailAuthor">— Author</div>
+    <blockquote id="quoteDetailText" dir="auto">Quote</blockquote>
+    <div class="quote-detail-author" id="quoteDetailAuthor" dir="auto">— Author</div>
     <div class="quote-meaning" id="quoteDetailMeaning" hidden>
       <h3>What it means</h3>
       <p id="quoteDetailMeaningText"></p>
@@ -1246,7 +1248,7 @@
 <div class="focus-overlay" id="focusOverlay" role="dialog" aria-modal="true" aria-label="Focus reading mode">
   <div class="focus-card">
     <div class="cat-no" id="focusCatNo">MOT·01</div>
-    <blockquote id="focusText">Quote</blockquote>
+    <blockquote id="focusText" dir="auto">Quote</blockquote>
     <div class="qauth" id="focusAuthor">— Unattributed</div>
     <div class="focus-controls">
       <button class="btn" id="focusPrev" type="button">← Prev</button>
@@ -3212,9 +3214,9 @@ function cardHTML(q){
     <span class="cat-icon" aria-hidden="true">${icon}</span>
     <span class="cat-no">${escapeHTML(q.catNo)}</span>
     <button type="button" class="qart" data-post-open aria-label="Make a post image for ${escapeHTML(q.catNo)}" title="Make a post image"><canvas class="qart-canvas" data-art-id="${escapeHTML(String(q.id))}" data-art-cat="${escapeHTML(String(q.category || ''))}" aria-hidden="true"></canvas><span class="qart-badge">🖼 Make post</span></button>
-    <p class="qtext">&ldquo;${escapeHTML(q.quote)}&rdquo;</p>
+    <p class="qtext" dir="auto">&ldquo;${escapeHTML(q.quote)}&rdquo;</p>
     <div class="qfoot">
-      <span class="qauth">— ${escapeHTML(q.author)}</span>
+      <span class="qauth" dir="auto">— ${escapeHTML(q.author)}</span>
       <span class="tag ${q.external?'external':''}" title="${escapeHTML(q.external ? `${q.sourceLabel || 'External source'} · ${q.sourceLicense || 'License information unavailable'}` : q.catLabel)}">${escapeHTML(q.external ? `PUBLIC · ${q.sourceLabel || 'External source'}` : q.catLabel)}</span>
     </div>
     <div class="perf"></div>
@@ -3740,7 +3742,7 @@ function renderFavorites(){
   favList.innerHTML = favItems.length ? favItems.map(q=>`
     <div class="fav-item" data-id="${escapeHTML(String(q.id))}">
       <div>
-        <p>&ldquo;${escapeHTML(q.quote)}&rdquo;</p>
+        <p dir="auto">&ldquo;${escapeHTML(q.quote)}&rdquo;</p>
         <div class="meta">${escapeHTML(q.catNo)} · ${escapeHTML(q.catLabel)}</div>
       </div>
       <div class="fav-actions">
@@ -4792,7 +4794,10 @@ const QuoteArt = (function(){
     const kSize = Math.max(.5,Math.min(1.5,(Number(st.size)||100)/100));
     const areaH = H*(isWide ? Math.min(.5,LAYOUT.area+.06) : LAYOUT.area)*(kSize>1?kSize:1);
     const maxFs = Math.round(m*(isWide ? .085 : .088)*kSize*(font.scale||1)), minFs = Math.round(m*.032*Math.min(1,kSize));
-    const track = (Number(st.tracking)||0)*S;
+    const rtlText = /[\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF]/.test(quoteText);
+    const joinedScript = /[\u0600-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/.test(quoteText);
+    if('direction' in ctx) ctx.direction = rtlText ? 'rtl' : 'ltr';
+    const track = joinedScript ? 0 : (Number(st.tracking)||0)*S;
     if('letterSpacing' in ctx) ctx.letterSpacing = track+'px';
     const fit = fitQuote(ctx,quoteText,textW,areaH,maxFs,minFs,font);
     const textH = fit.lines.length*fit.fs*font.lh;
@@ -6604,7 +6609,7 @@ function renderRecentQuotes(){
       data-recent-id="${escapeHTML(item.id)}"
       aria-label="Open ${escapeHTML(item.catNo)}">
       <div class="v2-history-meta"><strong>${escapeHTML(item.catNo)}</strong><span>·</span><span>${escapeHTML(item.catLabel)}</span></div>
-      <p>“${escapeHTML(item.quote)}”</p>
+      <p dir="auto">“${escapeHTML(item.quote)}”</p>
       <div class="v2-history-meta">— ${escapeHTML(item.author)}</div>
     </article>
   `).join('');
