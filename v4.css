@@ -59,7 +59,7 @@ body.v4-calm *,body.v4-calm *::before,body.v4-calm *::after{animation:none !impo
 body.v4-hc{--site-muted:#e4e8f6;--ink-muted:#2f281c;--line:#7d6c47}
 .grid.v4-compact{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
 .grid.v4-list{grid-template-columns:1fr}
-.grid.v4-list .qart{display:none}
+.grid.v4-list .qart,.grid.v4-list .qart-credit{display:none}
 .focus-controls .v4-focus-extra{display:inline-flex}
 /* fix: light-on-light buttons inside the quote detail card */
 .quote-detail .icon-btn,.quote-detail .btn:not(.primary){color:var(--ink-text) !important;border-color:var(--line)}
