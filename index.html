@@ -3260,8 +3260,12 @@ function getFiltered(){
   if(!srvKey || searchSortMode !== 'relevance') return sorted;
   // "Best match": the archive database's ranked results first, then matches found only on this page.
   const inDb = q => q._srvRank && q._srvRank[srvKey] !== undefined;
-  const top = sorted.filter(inDb).sort((x, y) => x._srvRank[srvKey] - y._srvRank[srvKey]);
-  return top.concat(sorted.filter(q => !inDb(q)));
+  // Hand-picked cards that really contain the search words lead the list.
+  const picked = new Set(context.query ? classicQuotes : []);
+  const leads = q => picked.has(q) && [q.quote, q.author, q.catLabel].some(f => (' ' + normalizeSearchText(f)).includes(' ' + context.query));
+  const lead = sorted.filter(leads), rest = sorted.filter(q => !leads(q));
+  const top = rest.filter(inDb).sort((x, y) => x._srvRank[srvKey] - y._srvRank[srvKey]);
+  return lead.concat(top, rest.filter(q => !inDb(q)));
 }
 
 function updateSearchUI(total){
@@ -7030,7 +7034,8 @@ renderRecentQuotes();
   // The grid asks for the next page of database results whenever the visitor reaches
   // the end of what is loaded, so every match can be reached (50 per page).
   const PAGE_SIZE = 50;
-  const srv = { key: '', total: 0, page: 0, hasMore: false, loading: false, pending: false, timer: null, cursor: null };
+  const srv = { key: '', total: 0, page: 0, hasMore: false, loading: false, pending: false, timer: null, cursor: null,
+                lead: null, leadDone: false, leadTotal: 0, textTotal: 0, rank: 0 };
   let archiveTotal = 0;   // public quotes in the archive database (from /stats)
 
   function categorySlug(drawerKey){
@@ -7046,6 +7051,27 @@ renderRecentQuotes();
     return { term: useTerm, drawer, key: normalizeSearchText(useTerm) + '|' + drawer + '|' + archiveLang };
   }
 
+  // Is this search a person's name? Returns the author's name as the archive writes it, or ''.
+  // A name matches in full ("Nelson Mandela") or by surname ("Shakespeare"). Unless two or more words
+  // match the whole name, the author must have at least as many quotes as there are quotes using the
+  // word, so topics such as "hope" stay topics instead of turning into Bob Hope.
+  function authorFor(term, authors, textTotal){
+    const t = normalizeSearchText(term);
+    if(!t || /["-]/.test(term)) return '';
+    const words = t.split(' ').length, found = new Map();
+    for(const a of authors || []){
+      const n = normalizeSearchText(a.name);
+      const exact = n === t;
+      if(!exact && !n.endsWith(' ' + t) && !(words > 1 && n.startsWith(t + ' '))) continue;
+      const f = found.get(n) || { name: a.name, exact, count: 0 };
+      f.count += Number(a.quote_count || 0);
+      found.set(n, f);
+    }
+    const best = [...found.values()].sort((x, y) => (words > 1 ? y.exact - x.exact : 0) || y.count - x.count)[0];
+    if(!best) return '';
+    return (words > 1 && best.exact) || best.count >= Math.max(textTotal, 3) ? best.name : '';
+  }
+
   async function fetchPage(){
     srv.pending = false;
     const w = wanted();
@@ -7054,17 +7080,44 @@ renderRecentQuotes();
     if(w.browse){ await browsePage(w); return; }
     const page = srv.page + 1;
     const params = new URLSearchParams({ page: String(page), page_size: String(PAGE_SIZE) });
-    if(w.term) params.set('q', w.term);
+    if(srv.lead && !srv.leadDone) params.set(srv.lead.by, srv.lead.value); else if(w.term) params.set('q', w.term);
     if(archiveLang !== 'en') params.set('language', archiveLang);
     if(w.drawer !== 'all'){ const slug = categorySlug(w.drawer); if(slug) params.set('category', slug); }
     let ok = false;
     try{
-      const data = await apiGet('/search?' + params.toString(), 20000);
+      const first = page === 1 && w.term && !srv.lead && !srv.leadDone;
+      const topic = first && w.drawer === 'all' && CATS.find(c => normalizeSearchText(c.label) === normalizeSearchText(w.term));
+      const askAuthors = first && !topic && searchInAuthor.checked;
+      let [data, people] = await Promise.all([
+        apiGet('/search?' + params.toString(), 20000),
+        askAuthors ? apiGet('/authors?' + new URLSearchParams({ q: w.term, limit: '50' }), 8000).catch(() => null) : null
+      ]);
       if(w.key !== srv.key) return;                           // the search changed meanwhile
-      addItems(data.items, w.key, w.drawer, (page - 1) * PAGE_SIZE);
+      if(first){
+        srv.textTotal = Number(data.total || 0);
+        const name = topic ? '' : authorFor(w.term, people && people.items, srv.textTotal);
+        const lead = topic ? { by: 'category', value: categorySlug(topic.key) } : name ? { by: 'author', value: name } : null;
+        if(lead){
+          // Quotes BY the person, or filed in the drawer of that name, come first.
+          // Quotes that only use the word follow at the very end.
+          params.delete('q'); params.set(lead.by, lead.value);
+          const better = await apiGet('/search?' + params.toString(), 20000).catch(() => null);
+          if(w.key !== srv.key) return;
+          if(better && (better.items || []).length){ srv.lead = lead; data = better; }
+        }
+        if(!srv.lead) srv.leadDone = true;
+      }
+      // The server ranks by how often a word is repeated, which favours essays: put quote-sized results first.
+      if(srv.leadDone && w.term) data.items = [...(data.items || [])].sort((a, b) => (String(a.text).length > 240) - (String(b.text).length > 240));
+      addItems(data.items, w.key, w.drawer, srv.rank);
+      srv.rank += (data.items || []).length;
       srv.page = page;
-      srv.total = Number(data.total || 0);
       srv.hasMore = !!data.has_more;
+      if(srv.lead && !srv.leadDone){
+        srv.leadTotal = Number(data.total || 0);
+        if(!srv.hasMore){ srv.leadDone = true; srv.page = 0; srv.hasMore = srv.textTotal > 0; }
+      }
+      srv.total = srv.lead ? Math.max(srv.leadTotal, srv.textTotal) : Number(data.total || 0);
       ok = true;
       setServerStatus('online · ' + archiveCountLabel(srv.total) + ' match' + (srv.total === 1 ? '' : 'es') + ' in the archive database' +
         (w.term ? ' for “' + escapeHTML(w.term) + '”' : '') + (srv.hasMore ? ' — press “Show More Cards” for the rest.' : '.'));
@@ -7115,7 +7168,8 @@ renderRecentQuotes();
     }
     if(w.key !== srv.key){
       // New search or drawer: start again from page 1 after a short pause in typing.
-      Object.assign(srv, { key: w.key, total: 0, page: 0, hasMore: !!w.browse && online, cursor: null });
+      Object.assign(srv, { key: w.key, total: 0, page: 0, hasMore: !!w.browse && online, cursor: null,
+                           lead: null, leadDone: false, leadTotal: 0, textTotal: 0, rank: 0 });
       if(w.browse){ srv.pending = false; return; }   // browsing starts when the built-in cards run out
       clearTimeout(srv.timer);
       srv.pending = online;
@@ -7132,7 +7186,7 @@ renderRecentQuotes();
   }
 
   window.__archiveSearch = {
-    key: () => { const w = wanted(); return w && !w.browse && w.key === srv.key && srv.page ? srv.key : ''; },
+    key: () => { const w = wanted(); return w && !w.browse && w.key === srv.key && (srv.page || srv.rank) ? srv.key : ''; },
     browsing: () => { const w = wanted(); return !!(w && w.browse && archiveTotal); },
     archiveTotal: () => archiveTotal,
     total: () => srv.total,
