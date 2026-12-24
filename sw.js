@@ -1,4 +1,4 @@
-const CACHE_NAME = 'quote-archive-v11-photo-credit';
+const CACHE_NAME = 'quote-archive-v12-opening-cards';
 const APP_SHELL = [
   './',
   './index.html',
@@ -7,6 +7,7 @@ const APP_SHELL = [
   './LICENSE.txt',
   './icon-192.png',
   './icon-512.png',
+  './classics.js',
   './v4.js',
   './sync.js',
   './v4.css',

@@ -371,7 +371,7 @@ const pal = makeOverlay('v4Pal', 'Command menu', `<input class="v4-pal-in" id="v
 $('.v4-panel', pal).querySelector('.v4-head').style.display = 'none';
 const click = id => () => { const b = $(id); if(b) b.click(); };
 const goTo = id => () => { const el = $(id); if(el) el.scrollIntoView({behavior:ui.calm ? 'auto' : 'smooth'}); };
-const randomQuote = () => quotes[Math.floor(Math.random() * quotes.length)];
+const randomQuote = () => { const named = quotes.filter(q => isNamedAuthor(q.author) && (!window.__archiveLangMatch || window.__archiveLangMatch(q))); const from = named.length ? named : quotes; return from[Math.floor(Math.random() * from.length)]; };
 const ACTIONS = [
   ['Random quote', 'R', () => openQuoteDetail(randomQuote())],
   ['Make a post image from today’s quote', '', () => { try{ openPostStudio(getQOTD()); }catch{} }],
@@ -424,8 +424,9 @@ const fab = document.createElement('button'); fab.className = 'v4-fab'; fab.type
 fab.addEventListener('click', () => { renderAmb(); openOverlay(amb); }); document.body.appendChild(fab);
 const bar = document.createElement('div'); bar.className = 'v4-progress'; bar.setAttribute('aria-hidden', 'true'); document.body.appendChild(bar);
 const topBtn = document.createElement('button'); topBtn.className = 'v4-top'; topBtn.type = 'button'; topBtn.setAttribute('aria-label', 'Back to top'); topBtn.textContent = '↑'; topBtn.addEventListener('click', () => window.scrollTo({top:0, behavior:ui.calm ? 'auto' : 'smooth'})); document.body.appendChild(topBtn);
-let tick = false;
-window.addEventListener('scroll', () => { if(tick) return; tick = true; requestAnimationFrame(() => { const h = document.documentElement.scrollHeight - innerHeight; bar.style.width = (h > 0 ? scrollY / h * 100 : 0) + '%'; topBtn.classList.toggle('show', scrollY > 900); tick = false; }); }, {passive:true});
+// The round buttons step aside while reading down the page and return on the way up or at a pause at the top.
+let tick = false, lastY = scrollY;
+window.addEventListener('scroll', () => { if(tick) return; tick = true; requestAnimationFrame(() => { const h = document.documentElement.scrollHeight - innerHeight; bar.style.width = (h > 0 ? scrollY / h * 100 : 0) + '%'; topBtn.classList.toggle('show', scrollY > 900); if(Math.abs(scrollY - lastY) > 12){ document.body.classList.toggle('v4-reading', scrollY > lastY && scrollY > 200); lastY = scrollY; } tick = false; }); }, {passive:true});
 
 applyUI();
 window.QuoteArchiveV4 = {audioState:() => actx ? actx.state : 'none', openMenu:openPalette};

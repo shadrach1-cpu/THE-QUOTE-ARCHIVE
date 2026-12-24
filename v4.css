@@ -68,3 +68,8 @@ body.v4-hc{--site-muted:#e4e8f6;--ink-muted:#2f281c;--line:#7d6c47}
 .quote-detail .btn.primary{color:#171205 !important}
 /* studio: keep the preview visible while scrolling the many controls */
 @media(min-width:761px){.ps-preview{position:sticky;top:0}}
+/* phones: the floating buttons slide away while scrolling down, so they never cover the text being read */
+@media(max-width:700px){
+.v4-fab,.music-fab,.v4-top{transition:transform .25s ease,opacity .25s ease}
+body.v4-reading .v4-fab:not(:focus-visible),body.v4-reading .music-fab:not(:focus-visible):not([aria-expanded="true"]),body.v4-reading .v4-top:not(:focus-visible){transform:translateY(160px);opacity:0;pointer-events:none}
+}

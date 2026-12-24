@@ -228,7 +228,7 @@
   }
 
   /* HERO */
-  .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;padding:44px 0 20px;align-items:center}
+  .hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:22px;padding:44px 0 20px;align-items:start}
   .eyebrow{
     display:inline-flex;align-items:center;gap:8px;font-family:'IBM Plex Mono',monospace;font-size:.78rem;
     letter-spacing:.12em;text-transform:uppercase;color:var(--teal);
@@ -253,6 +253,23 @@
   .btn.primary{background:linear-gradient(100deg,var(--gold),var(--teal));color:#171205;border:none}
   .btn.ghost{background:transparent}
 
+  /* hero search */
+  .hero-search{display:flex;max-width:560px;margin:20px 0 10px;background:var(--paper-hi);border-radius:14px;padding:5px;box-shadow:0 12px 30px rgba(0,0,0,.22);border:1px solid var(--line)}
+  .hero-search:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+  .hero-search input{flex:1;min-width:0;border:0;background:transparent;color:var(--ink-text);font:500 1.02rem 'Inter',sans-serif;padding:12px 14px;outline:none}
+  .hero-search input::placeholder{color:var(--ink-muted);opacity:1}
+  .hero-search button{flex:none;border:0;border-radius:10px;background:var(--gold);color:#171205;font:700 .96rem 'Inter',sans-serif;padding:0 20px;min-height:46px;cursor:pointer}
+  .hero-search button:hover{filter:brightness(1.07)}
+  .hero-try{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;font-size:.88rem;color:var(--site-muted);margin-bottom:18px}
+  .hero-try button,.hero-try a{background:none;border:0;padding:6px 0;font:inherit;color:var(--site-text);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px;cursor:pointer}
+  #searchTools{scroll-margin-top:110px;margin-top:14px}
+  @media (min-width:901px){
+    .stack{margin-top:64px;height:340px}
+    .stack .card-illus{max-width:420px;height:250px;padding:26px 30px}
+    .stack .card-illus.front{height:auto;min-height:250px}
+    .stack .card-illus .qtext{font-size:1.32rem}
+  }
+
   /* index-card stack illustration */
   .stack{position:relative;height:300px;perspective:900px}
   .stack .card-illus{
@@ -263,10 +280,11 @@
   }
   .card-illus.back1{transform:rotate(-9deg) translate(-18px,10px);opacity:.75;top:14px}
   .card-illus.back2{transform:rotate(7deg) translate(14px,18px);opacity:.55;top:26px}
-  .card-illus.front{top:0;animation:hover-float 6s ease-in-out infinite}
+  .card-illus.front{top:0;height:auto;min-height:210px;bottom:auto;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;text-align:start;font-size:1rem;cursor:pointer;animation:hover-float 6s ease-in-out infinite}
   @keyframes hover-float{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(-1deg) translateY(-8px)}}
   .card-illus .hole{width:14px;height:14px;border-radius:50%;background:var(--ink-bg-2);border:1px solid var(--line);position:absolute;top:14px;left:16px}
   .card-illus .cat-no{position:absolute;top:16px;right:18px;font-family:'IBM Plex Mono',monospace;font-size:.7rem;color:var(--ink-muted)}
+  .card-illus .qtext,.card-illus .qauth{display:block}
   .card-illus .qtext{margin-top:26px;font-style:italic;font-size:1.06rem;line-height:1.5}
   .card-illus .qauth{margin-top:14px;font-family:'Inter',sans-serif;font-weight:700;font-size:.78rem;color:var(--teal-deep);text-transform:uppercase;letter-spacing:.04em}
 
@@ -384,8 +402,8 @@
     background:rgba(0,0,0,.025);
   }
   .search-banner strong{display:block;font-family:'Fraunces',serif;font-size:1.05rem}
-  .search-banner span:last-child{display:block;color:var(--ink-muted);font-size:.76rem;margin-top:3px}
-  .search-banner kbd{
+  .search-banner span:last-child{display:block;color:var(--site-muted);font-size:.8rem;margin-top:3px}
+  .search-banner kbd{color:var(--ink-text);
     flex:0 0 auto;border:1px solid var(--line);border-bottom-width:2px;border-radius:7px;
     padding:4px 8px;font-family:'IBM Plex Mono',monospace;font-size:.72rem;background:var(--paper);
   }
@@ -536,7 +554,7 @@
   footer .fmark a:hover{text-decoration:underline}
   .library-status{margin-top:10px;font-size:.78rem;opacity:.82}
   .library-status strong{color:var(--gold)}
-  .tag.external{border-color:rgba(224,168,63,.45);color:var(--gold)}
+  .tag.external{border-color:rgba(122,83,16,.45);color:#5f400b}
 
   /* ===================== COPYRIGHT / LICENSE ===================== */
   .copyright-notice{
@@ -574,7 +592,7 @@
   .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
   @media (max-width:900px){
-    .hero{grid-template-columns:1fr;padding:28px 0 16px}
+    .hero{grid-template-columns:minmax(0,1fr);padding:28px 0 16px}
     .stack{height:230px;order:-1}
   }
 
@@ -598,8 +616,9 @@
     h1{font-size:clamp(2rem,8vw,2.6rem);max-width:none}
     .lead{font-size:.96rem;line-height:1.75}
     .stack{height:190px}
-    .hero-actions{flex-direction:column;align-items:stretch}
-    .hero-actions .btn{width:100%;justify-content:center;min-height:46px}
+    .hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .hero-actions .btn{width:100%;justify-content:center;text-align:center;min-height:46px;padding:10px 8px;font-size:.88rem}
+    .hero .scale-grid{grid-template-columns:1fr 1fr}
     .stat-row{gap:8px}
     .stat-chip{font-size:.72rem;padding:6px 9px}
 
@@ -870,6 +889,19 @@
       <div class="eyebrow"><span class="dot"></span> Over 1 million real quotes · 61 languages · cleaned and sourced</div>
       <h1>Motivational &amp; Inspirational Quotes</h1>
       <p class="hero-tagline">Words worth <em>keeping</em>, filed one card at a time.</p>
+      <form class="hero-search" id="heroSearch" role="search" action="./" method="get">
+        <label class="sr-only" for="heroSearchInput">Search quotes by word or author</label>
+        <input id="heroSearchInput" name="q" type="search" autocomplete="off" enterkeyhint="search" maxlength="120" placeholder="Search a word or author" />
+        <button type="submit">Search</button>
+      </form>
+      <div class="hero-try" id="heroTry" aria-label="Popular searches">
+        <span>Try</span>
+        <button type="button" data-try="Marcus Aurelius">Marcus Aurelius</button>
+        <button type="button" data-try="Nelson Mandela">Nelson Mandela</button>
+        <button type="button" data-try="Shakespeare">Shakespeare</button>
+        <button type="button" data-try="courage">courage</button>
+        <a href="./author/">All authors</a>
+      </div>
       <p class="lead">
         Over 1 million real quotes from real people, from Confucius and Shakespeare to Lincoln and Wilde.
         The collection is cleaned to weed out fragments, duplicates and junk. Search any word or author,
@@ -922,15 +954,15 @@
       </div>
     </div>
 
-    <div class="stack" aria-hidden="true">
-      <div class="card-illus back2"></div>
-      <div class="card-illus back1"></div>
-      <div class="card-illus front">
+    <div class="stack">
+      <div class="card-illus back2" aria-hidden="true"></div>
+      <div class="card-illus back1" aria-hidden="true"></div>
+      <button class="card-illus front" id="heroCard" type="button" title="Open this quote">
         <span class="hole"></span>
-        <span class="cat-no" id="heroCatNo">MOT·01</span>
-        <div class="qtext" id="heroQuoteText" dir="auto">It always seems impossible until it's done.</div>
-        <div class="qauth" id="heroQuoteAuthor">— Unattributed</div>
-      </div>
+        <span class="cat-no" id="heroCatNo">SRV·075297</span>
+        <span class="qtext" id="heroQuoteText" dir="auto">"Give thyself time to learn something new and good, and cease to be whirled around."</span>
+        <span class="qauth" id="heroQuoteAuthor">— Marcus Aurelius</span>
+      </button>
     </div>
   </section>
 
@@ -939,7 +971,7 @@
       <span class="hole"></span>
       <div class="label">Card of the Day</div>
       <blockquote id="qotdText" dir="auto">Loading…</blockquote>
-      <div class="qauth" id="qotdMeta">— Unattributed</div>
+      <div class="qauth" id="qotdMeta">— The Quote Archive</div>
       <div class="qactions">
         <button class="mini-btn" id="qotdCopy" type="button">⧉ Copy</button>
         <button class="mini-btn fav" id="qotdFav" type="button">♡ Favorite</button>
@@ -971,7 +1003,7 @@
       <kbd>/</kbd>
     </div>
 
-    <div class="search-tools" aria-label="Archive search tools">
+    <div class="search-tools" id="searchTools" aria-label="Archive search tools">
       <div class="search-main">
         <div class="search-wrap">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
@@ -1339,6 +1371,7 @@
 
 <div class="toast-stack" id="toastStack" aria-live="polite"></div>
 
+<script src="classics.js"></script>
 <script>
 /* ===================== DATA ===================== */
 const CATS = [
@@ -2482,6 +2515,33 @@ CATS.forEach(cat=>{
   });
 });
 
+// Opening cards (classics.js): credited quotes that already have their own page in the archive.
+// They use the same ids as the archive server, so favorites, links and searches all line up.
+const isNamedAuthor = a => !!a && !/^\s*(unattributed|unknown|unknown author|anonymous|anon\.?|proverb|n\/a|community quotation database)\s*$/i.test(a);
+const classicQuotes = (Array.isArray(window.QA_CLASSICS) ? window.QA_CLASSICS : []).map(r => {
+  const cat = CATS.find(c => c.label === r.c) || CATS[0];
+  const credit = 'Wikiquote via QuoteKG (L3S Research Center)';
+  return {
+    id: 'SRV-' + r.i,
+    catNo: 'SRV·' + String(r.i).padStart(6, '0'),
+    quote: r.t,
+    author: r.a,
+    category: cat.key,
+    catLabel: cat.label,
+    external: true,
+    lang: 'en',
+    sourceId: 'archive-server',
+    sourceLabel: credit,
+    sourceLicense: 'CC BY-SA 4.0 · shared alike',
+    sourceUrl: 'https://thequotearchive.site/',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    recordUrl: r.u,
+    provenance: credit + (r.w ? ' — from “' + r.w + '”' : ''),
+    enriched: true
+  };
+});
+quotes.unshift(...classicQuotes);
+
 /* ===================== INFINITE GENERATOR ENGINE ===================== */
 // Instead of storing millions of literal strings, cards are woven on demand from
 // phrase banks + sentence patterns. Every generated card's ID fully encodes the
@@ -2546,7 +2606,14 @@ const TOTAL_GENERATABLE = CATS.reduce((total, cat) => {
   return total + GEN_TEMPLATES.length * GEN_NOUNS.length * GEN_ACTIONS.length * GEN_OUTCOMES.length * virtueCount;
 }, 0);
 // Archive totals past a million are shown rounded, never as the exact figure.
-function archiveCountLabel(n){ n = Number(n) || 0; return n >= 1000000 ? 'over ' + Math.floor(n / 1000000) + ' million' : n.toLocaleString(); }
+function archiveCountLabel(n){
+  n = Number(n) || 0;
+  if(n >= 1000000) return 'over ' + Math.floor(n / 1000000) + ' million';
+  if(n < 1000) return n.toLocaleString();
+  // Rounded down to two figures (12,345 -> "over 12,000"): exact totals are never shown.
+  const step = Math.pow(10, Math.floor(Math.log10(n)) - 1);
+  return (n % step ? 'over ' : '') + (Math.floor(n / step) * step).toLocaleString();
+}
 const GENERATOR_COUNT_LABEL = `${TOTAL_GENERATABLE.toLocaleString()}+`;
 let generatedCursor = 0;
 
@@ -3791,7 +3858,8 @@ document.getElementById('exportFavBtn').addEventListener('click',()=>{
 });
 
 /* ===================== QUOTE OF THE DAY ===================== */
-const allQuotes = [...quotes];
+// Card of the Day comes from the credited opening cards; the built-in cards are only a fallback.
+const allQuotes = classicQuotes.length ? [...classicQuotes] : [...quotes];
 
 function localDateKey(date = new Date()) {
   const y = date.getFullYear();
@@ -3846,12 +3914,19 @@ document.getElementById('qotdDownload').addEventListener('click',()=>{ if(qotdIt
 document.getElementById('qotdShare').addEventListener('click',()=>{ if(qotdItem) shareQuote(qotdItem); });
 
 /* ===================== RANDOM PULL / HERO CARD ===================== */
+let heroQuote = null;
 function pullRandom(){
   if(!quotes.length){
     setStatus('The archive is empty — no quote can be pulled yet.');
     return null;
   }
-  const q = quotes[Math.floor(Math.random()*quotes.length)];
+  // Only quotes with a named author, in the visitor's chosen language, and short enough for the card.
+  const inLang = q => !window.__archiveLangMatch || window.__archiveLangMatch(q);
+  let pool = quotes.filter(q => q.quote.length <= 220 && isNamedAuthor(q.author) && inLang(q));
+  if(!pool.length) pool = classicQuotes.length ? classicQuotes : quotes;
+  let q = pool[Math.floor(Math.random()*pool.length)];
+  if(q === heroQuote && pool.length > 1) q = pool[(pool.indexOf(q) + 1) % pool.length];
+  heroQuote = q;
   document.getElementById('heroCatNo').textContent = q.catNo;
   document.getElementById('heroQuoteText').textContent = `"${q.quote}"`;
   document.getElementById('heroQuoteAuthor').textContent = `— ${q.author || 'Unknown author'}`;
@@ -3860,6 +3935,27 @@ function pullRandom(){
   return q;
 }
 document.getElementById('pullBtn').addEventListener('click', pullRandom);
+document.getElementById('heroCard').addEventListener('click', () => { if(heroQuote) openQuoteDetail(heroQuote, true); });
+
+/* ===================== HERO SEARCH ===================== */
+function heroSearch(term){
+  const value = String(term || '').trim();
+  if(!value){ document.getElementById('heroSearchInput').focus(); return; }
+  if(currentCategory !== 'all') setCategory('all');
+  searchInput.value = value;
+  currentSearch = value;
+  runSearch();
+  document.getElementById('searchTools').scrollIntoView({behavior: document.body.classList.contains('v4-calm') || matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
+}
+document.getElementById('heroSearch').addEventListener('submit', e => {
+  e.preventDefault();
+  document.getElementById('heroSearchInput').blur();     // closes the phone keyboard
+  heroSearch(document.getElementById('heroSearchInput').value);
+});
+document.getElementById('heroTry').addEventListener('click', e => {
+  const b = e.target.closest('[data-try]');
+  if(b){ document.getElementById('heroSearchInput').value = b.dataset.try; heroSearch(b.dataset.try); }
+});
 
 /* ===================== SHARE / DOWNLOAD ===================== */
 async function shareQuote(q){
@@ -6970,7 +7066,7 @@ renderRecentQuotes();
       srv.total = Number(data.total || 0);
       srv.hasMore = !!data.has_more;
       ok = true;
-      setServerStatus('online · ' + srv.total.toLocaleString() + ' match' + (srv.total === 1 ? '' : 'es') + ' in the archive database' +
+      setServerStatus('online · ' + archiveCountLabel(srv.total) + ' match' + (srv.total === 1 ? '' : 'es') + ' in the archive database' +
         (w.term ? ' for “' + escapeHTML(w.term) + '”' : '') + (srv.hasMore ? ' — press “Show More Cards” for the rest.' : '.'));
     }catch(err){
       console.warn('Archive server search unavailable:', err);
