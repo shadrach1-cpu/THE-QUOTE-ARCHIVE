@@ -858,20 +858,6 @@
   .archive-scale .mini-btn{color:inherit}
 </style>
 <link rel="stylesheet" href="v4.css">
-<style>
-/* Proverbs of Africa */
-.proverb-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.proverb-card{display:flex;flex-direction:column;text-align:left;min-height:190px;padding:24px 22px 18px;border:1px solid var(--line);border-radius:var(--radius-card);background:var(--paper);color:var(--ink-text);font:inherit;cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.2);transition:transform .15s ease}
-.proverb-card:hover{transform:translateY(-3px)}
-.proverb-card:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.proverb-card .ptext{font-family:'Fraunces',serif;font-size:1.22rem;line-height:1.42;margin-bottom:18px}
-.proverb-card .pwho{margin-top:auto;font-weight:700;color:var(--teal-deep)}
-.proverb-card .pwhere{font-size:.84rem;color:var(--ink-muted);margin-top:2px}
-.proverb-peoples{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.proverb-peoples .btn{min-height:44px}
-@media(max-width:700px){#proverbs{display:flex;flex-direction:column}#proverbs[hidden]{display:none}#proverbs .section-head{display:contents}#proverbs .section-head>div:first-child{margin:36px 0 14px}#proverbsMore{order:2;justify-content:center;text-align:center;margin-top:14px;min-height:46px}.proverb-cards{order:1}.proverb-peoples{order:3}}
-@media(max-width:860px){.proverb-cards{grid-template-columns:1fr;gap:12px}.proverb-card{min-height:0;padding:20px 18px 16px}.proverb-card .ptext{font-size:1.14rem;margin-bottom:12px}}
-</style>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -914,7 +900,6 @@
         <button type="button" data-try="Nelson Mandela">Nelson Mandela</button>
         <button type="button" data-try="Shakespeare">Shakespeare</button>
         <button type="button" data-try="courage">courage</button>
-        <button type="button" data-try="African proverbs">African proverbs</button>
         <a href="./author/">All authors</a>
       </div>
       <p class="lead">
@@ -998,18 +983,6 @@
     </div>
     <div class="status" id="status" role="status" aria-live="polite"></div>
   </div>
-
-  <section id="proverbs" class="proverbs" aria-labelledby="proverbsTitle" hidden>
-    <div class="section-head">
-      <div>
-        <h2 id="proverbsTitle">Proverbs of Africa</h2>
-        <p>Old sayings, credited to the people who say them.</p>
-      </div>
-      <button class="btn ghost" id="proverbsMore" type="button">Show three more</button>
-    </div>
-    <div class="proverb-cards" id="proverbCards"></div>
-    <div class="proverb-peoples" id="proverbPeoples" role="group" aria-label="Browse proverbs by people"></div>
-  </section>
 
   <section id="drawers">
     <div class="section-head">
@@ -1399,7 +1372,6 @@
 <div class="toast-stack" id="toastStack" aria-live="polite"></div>
 
 <script src="classics.js"></script>
-<script src="proverbs.js"></script>
 <script>
 /* ===================== DATA ===================== */
 const CATS = [
@@ -2546,7 +2518,7 @@ CATS.forEach(cat=>{
 // Opening cards (classics.js): credited quotes that already have their own page in the archive.
 // They use the same ids as the archive server, so favorites, links and searches all line up.
 const isNamedAuthor = a => !!a && !/^\s*(unattributed|unknown|unknown author|anonymous|anon\.?|proverb|n\/a|community quotation database)\s*$/i.test(a);
-const namedClassics = (Array.isArray(window.QA_CLASSICS) ? window.QA_CLASSICS : []).map(r => {
+const classicQuotes = (Array.isArray(window.QA_CLASSICS) ? window.QA_CLASSICS : []).map(r => {
   const cat = CATS.find(c => c.label === r.c) || CATS[0];
   const credit = 'Wikiquote via QuoteKG (L3S Research Center)';
   return {
@@ -2568,69 +2540,8 @@ const namedClassics = (Array.isArray(window.QA_CLASSICS) ? window.QA_CLASSICS : 
     enriched: true
   };
 });
-
-// Proverbs of Africa (proverbs.js). A card is made from its record the first time it is needed.
-const PROVERBS = (window.QA_PROVERBS && Array.isArray(window.QA_PROVERBS.peoples)) ? window.QA_PROVERBS : { sources: [], peoples: [] };
-const proverbCards = new Map();
-function proverbQuote(people, r){
-  let q = proverbCards.get(r[0]);
-  if(q) return q;
-  const cat = catInfo(r[4]) || CATS[0], src = PROVERBS.sources[r[2]] || ['', ''];
-  q = {
-    id: 'SRV-' + r[0],
-    catNo: 'SRV·' + r[0],
-    quote: r[1],
-    author: people.name + ' Proverb',
-    category: cat.key,
-    catLabel: cat.label,
-    external: true,
-    lang: 'en',
-    sourceId: 'archive-server',
-    sourceLabel: 'African and Black voices',
-    sourceLicense: 'Public domain (published before 1929)',
-    sourceUrl: 'https://thequotearchive.site/',
-    licenseUrl: '',
-    recordUrl: src[1],
-    provenance: 'From “' + src[0] + '”',
-    enriched: true
-  };
-  proverbCards.set(r[0], q);
-  return q;
-}
-// One proverb from each people in turn, so a mixed list never shows a single people for a whole page.
-function mixProverbs(peoples){
-  const lists = peoples.map(p => [...p.list].sort((a, b) => (b[3] || 0) - (a[3] || 0)).map(r => proverbQuote(p, r)));
-  const out = [];
-  for(let i = 0; lists.some(l => i < l.length); i++) for(const l of lists) if(i < l.length) out.push(l[i]);
-  return out;
-}
-// Which peoples is a search asking for? "Yoruba", "Igbo proverbs", "Nigerian proverb", "proverbs from Ghana", "African proverbs".
-function proverbPeoplesFor(term){
-  let t = normalizeSearchText(term).replace(/^the /, '');
-  const word = '(?:proverbs?|sayings?|wisdom)';
-  const bare = t.replace(new RegExp('^' + word + ' (?:of|from|in) (?:the )?'), '').replace(new RegExp(' ' + word + '$'), '').replace(/ people$/, '');
-  const asked = bare !== t;
-  const alias = { ibo: 'igbo', asante: 'ashanti', akan: 'ashanti', twi: 'ashanti' };
-  const places = {
-    africa: null, african: null,
-    nigeria: ['yoruba','igbo','hausa','nupe','kanuri'], nigerian: ['yoruba','igbo','hausa','nupe','kanuri'],
-    ghana: ['ashanti'], ghanaian: ['ashanti'], senegal: ['wolof'], senegalese: ['wolof'], gambia: ['wolof'], gambian: ['wolof'],
-    congo: ['mongo'], congolese: ['mongo'], mongo: ['mongo'],
-    'west africa': ['yoruba','igbo','hausa','nupe','ashanti','wolof','kanuri','west african'], 'west african': ['yoruba','igbo','hausa','nupe','ashanti','wolof','kanuri','west african']
-  };
-  const all = PROVERBS.peoples, name = p => p.name.toLowerCase();
-  if(asked && Object.prototype.hasOwnProperty.call(places, bare)) return places[bare] ? all.filter(p => places[bare].includes(name(p))) : all;
-  const one = alias[bare] || bare;
-  return one === 'mongo' || one === 'west african' ? [] : all.filter(p => name(p) === one);
-}
-// The opening cards: named authors, with one of the best proverbs after every fourth card.
-const openingProverbs = mixProverbs(PROVERBS.peoples.map(p => ({ name: p.name, list: p.list.filter(r => r[3]) })));
-const classicQuotes = [];
-namedClassics.forEach((q, i) => {
-  classicQuotes.push(q);
-  if(i % 4 === 3 && openingProverbs.length) classicQuotes.push(openingProverbs.shift());
-});
-quotes.unshift(...classicQuotes);
+// The built-in cards keep their own order and open the archive (MOT·01 first); these follow them.
+quotes.push(...classicQuotes);
 
 /* ===================== INFINITE GENERATOR ENGINE ===================== */
 // Instead of storing millions of literal strings, cards are woven on demand from
@@ -4030,44 +3941,6 @@ function pullRandom(){
 }
 document.getElementById('pullBtn').addEventListener('click', pullRandom);
 document.getElementById('heroCard').addEventListener('click', () => { if(heroQuote) openQuoteDetail(heroQuote, true); });
-
-/* ===================== PROVERBS OF AFRICA ===================== */
-(function proverbsSection(){
-  const section = document.getElementById('proverbs'), box = document.getElementById('proverbCards');
-  if(!PROVERBS.peoples.length) return;
-  const best = mixProverbs(PROVERBS.peoples.map(p => ({ name: p.name, list: p.list.filter(r => r[3]) })));
-  const all = mixProverbs(PROVERBS.peoples).filter(q => q.quote.length <= 170);
-  const where = new Map(PROVERBS.peoples.map(p => [p.name + ' Proverb', p.where]));
-  const now = new Date();
-  // The best ones open the section, a different three each day; "Show three more" then goes through all of them.
-  let shown = [], at = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000) * 3 % best.length;
-  const order = best.slice(at).concat(best.slice(0, at)), first = new Set(order);
-  const queue = order.concat(all.filter(q => !first.has(q)));
-  let next = 0;
-  function show(){
-    shown = [];
-    // Three different peoples every time.
-    for(let tries = 0; shown.length < 3 && tries < queue.length; tries++){
-      const i = (next + tries) % queue.length, q = queue[i];
-      if(shown.some(s => s.author === q.author)) continue;
-      shown.push(q); queue.splice(i, 1); queue.push(q); tries--;
-    }
-    box.innerHTML = shown.map((q, i) => `<button type="button" class="proverb-card" data-i="${i}"><span class="ptext">${escapeHTML(q.quote)}</span><span class="pwho">${escapeHTML(q.author.replace(/Proverb$/, 'proverb'))}</span><span class="pwhere">${escapeHTML(where.get(q.author) || '')}</span></button>`).join('');
-  }
-  box.addEventListener('click', e => {
-    const b = e.target.closest('[data-i]'); if(!b) return;
-    const q = shown[+b.dataset.i];
-    if(!findQuote(q.id)){ quotes.push(q); if(quoteView !== quotes) quoteView.push(q); }
-    openQuoteDetail(findQuote(q.id) || q, true);
-  });
-  document.getElementById('proverbsMore').addEventListener('click', show);
-  const peoples = document.getElementById('proverbPeoples');
-  peoples.innerHTML = PROVERBS.peoples.map(p => `<button type="button" class="btn" data-term="${escapeHTML(p.name)} proverbs">${escapeHTML(p.name === 'West African' ? 'More from West Africa' : p.name)}</button>`).join('') +
-    '<button type="button" class="btn primary" data-term="African proverbs">See them all</button>';
-  peoples.addEventListener('click', e => { const b = e.target.closest('[data-term]'); if(b) heroSearch(b.dataset.term); });
-  show();
-  section.hidden = false;
-})();
 
 /* ===================== HERO SEARCH ===================== */
 function heroSearch(term){
@@ -7158,32 +7031,12 @@ renderRecentQuotes();
     return added;
   }
 
-  // Puts proverb cards on the page and marks them as the first results of this search.
-  function addProverbs(list, key){
-    const idx = textIndex(), seen = seenSet();
-    list.forEach((card, rank) => {
-      const k = normalizeSearchText(card.quote);
-      let q = findQuote(card.id) || idx.get(k);
-      if(!q){
-        q = card;
-        quotes.push(q);
-        if(quoteView !== quotes) quoteView.push(q);
-        idx.set(k, q); seen.add(k);
-      }
-      (q._srvKeys || (q._srvKeys = new Set())).add(key);
-      (q._srvRank || (q._srvRank = {}))[key] = rank;
-    });
-    addItems._n = quotes.length;
-    try{ refreshArchiveDirectories(); updateIndexedCount(); }catch(e){}
-    return list.length;
-  }
-
   // ---- Full-archive search with paging --------------------------------------------
   // The grid asks for the next page of database results whenever the visitor reaches
   // the end of what is loaded, so every match can be reached (50 per page).
   const PAGE_SIZE = 50;
   const srv = { key: '', total: 0, page: 0, hasMore: false, loading: false, pending: false, timer: null, cursor: null,
-                lead: null, leadDone: false, leadTotal: 0, textTotal: 0, rank: 0, proverbs: 0, peoples: [] };
+                lead: null, leadDone: false, leadTotal: 0, textTotal: 0, rank: 0 };
   let archiveTotal = 0;   // public quotes in the archive database (from /stats)
 
   function categorySlug(drawerKey){
@@ -7243,8 +7096,7 @@ renderRecentQuotes();
       if(w.key !== srv.key) return;                           // the search changed meanwhile
       if(first){
         srv.textTotal = Number(data.total || 0);
-        // A mixed proverb search continues with the archive's older cards filed under "African proverb".
-        const name = topic ? '' : srv.peoples.length > 1 ? 'African proverb' : srv.peoples[0] || authorFor(w.term, people && people.items, srv.textTotal);
+        const name = topic ? '' : authorFor(w.term, people && people.items, srv.textTotal);
         const lead = topic ? { by: 'category', value: categorySlug(topic.key) } : name ? { by: 'author', value: name } : null;
         if(lead){
           // Quotes BY the person, or filed in the drawer of that name, come first.
@@ -7267,7 +7119,6 @@ renderRecentQuotes();
         if(!srv.hasMore){ srv.leadDone = true; srv.page = 0; srv.hasMore = srv.textTotal > 0; }
       }
       srv.total = srv.lead ? Math.max(srv.leadTotal, srv.textTotal) : Number(data.total || 0);
-      if(srv.proverbs) srv.total = srv.peoples.length === 1 && srv.lead ? Math.max(srv.total, srv.proverbs) : srv.total + srv.proverbs;
       ok = true;
       setServerStatus('online · ' + archiveCountLabel(srv.total) + ' match' + (srv.total === 1 ? '' : 'es') + ' in the archive database' +
         (w.term ? ' for “' + escapeHTML(w.term) + '”' : '') + (srv.hasMore ? ' — press “Show More Cards” for the rest.' : '.'));
@@ -7319,19 +7170,11 @@ renderRecentQuotes();
     if(w.key !== srv.key){
       // New search or drawer: start again from page 1 after a short pause in typing.
       Object.assign(srv, { key: w.key, total: 0, page: 0, hasMore: !!w.browse && online, cursor: null,
-                           lead: null, leadDone: false, leadTotal: 0, textTotal: 0, rank: 0, proverbs: 0, peoples: [] });
+                           lead: null, leadDone: false, leadTotal: 0, textTotal: 0, rank: 0 });
       if(w.browse){ srv.pending = false; return; }   // browsing starts when the built-in cards run out
       clearTimeout(srv.timer);
       srv.pending = online;
       srv.timer = setTimeout(fetchPage, 600);
-      // Proverbs that load with the page come first, without waiting for the server.
-      const peoples = w.term && w.drawer === 'all' && archiveLang === 'en' ? proverbPeoplesFor(w.term) : [];
-      if(peoples.length){
-        srv.proverbs = addProverbs(mixProverbs(peoples), w.key);
-        srv.peoples = peoples.map(p => p.name + ' Proverb');
-        srv.rank = srv.total = srv.proverbs;
-        setTimeout(() => { if(w.key === srv.key) renderGrid(); }, 0);
-      }
       return;
     }
     // Same search: fetch the next page once the visitor is within one batch of the end of

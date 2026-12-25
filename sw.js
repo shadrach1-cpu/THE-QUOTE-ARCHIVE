@@ -1,4 +1,4 @@
-const CACHE_NAME = 'quote-archive-v15-proverb-cards';
+const CACHE_NAME = 'quote-archive-v16-original-order';
 const APP_SHELL = [
   './',
   './index.html',
@@ -8,7 +8,6 @@ const APP_SHELL = [
   './icon-192.png',
   './icon-512.png',
   './classics.js',
-  './proverbs.js',
   './v4.js',
   './sync.js',
   './v4.css',
