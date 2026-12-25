@@ -73,16 +73,3 @@ body.v4-hc{--site-muted:#e4e8f6;--ink-muted:#2f281c;--line:#7d6c47}
 .v4-fab,.music-fab,.v4-top{transition:transform .25s ease,opacity .25s ease}
 body.v4-reading .v4-fab:not(:focus-visible),body.v4-reading .music-fab:not(:focus-visible):not([aria-expanded="true"]),body.v4-reading .v4-top:not(:focus-visible){transform:translateY(160px);opacity:0;pointer-events:none}
 }
-
-/* Proverbs of Africa */
-.proverb-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.proverb-card{display:flex;flex-direction:column;text-align:left;min-height:190px;padding:24px 22px 18px;border:1px solid var(--line);border-radius:var(--radius-card);background:var(--paper);color:var(--ink-text);font:inherit;cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.2);transition:transform .15s ease}
-.proverb-card:hover{transform:translateY(-3px)}
-.proverb-card:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.proverb-card .ptext{font-family:'Fraunces',serif;font-size:1.22rem;line-height:1.42;margin-bottom:18px}
-.proverb-card .pwho{margin-top:auto;font-weight:700;color:var(--teal-deep)}
-.proverb-card .pwhere{font-size:.84rem;color:var(--ink-muted);margin-top:2px}
-.proverb-peoples{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.proverb-peoples .btn{min-height:44px}
-@media(max-width:700px){#proverbs{display:flex;flex-direction:column}#proverbs[hidden]{display:none}#proverbs .section-head{display:contents}#proverbs .section-head>div:first-child{margin:36px 0 14px}#proverbsMore{order:2;justify-content:center;text-align:center;margin-top:14px;min-height:46px}.proverb-cards{order:1}.proverb-peoples{order:3}}
-@media(max-width:860px){.proverb-cards{grid-template-columns:1fr;gap:12px}.proverb-card{min-height:0;padding:20px 18px 16px}.proverb-card .ptext{font-size:1.14rem;margin-bottom:12px}}

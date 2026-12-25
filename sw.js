@@ -1,4 +1,4 @@
-const CACHE_NAME = 'quote-archive-v14-african-proverbs';
+const CACHE_NAME = 'quote-archive-v15-proverb-cards';
 const APP_SHELL = [
   './',
   './index.html',
