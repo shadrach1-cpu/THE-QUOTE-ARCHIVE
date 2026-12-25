@@ -18,6 +18,7 @@ Python 3.9+ standard library only. Usage:
     python tools/build_pages.py               # build into the repo root
     python tools/build_pages.py --out /tmp/x  # build somewhere else
     python tools/build_pages.py --force       # skip the "too few quotes" safety check
+    python tools/build_pages.py --proverbs    # only (re)build the pages of proverbs.js; no API needed
 
 Settings (environment variables):
     QA_API_URL   default https://quote-archive-api.onrender.com/api/v1
@@ -64,6 +65,11 @@ CREDITS = {
                                            "Curator's public-domain statement", "https://github.com/ConceptJunkie/quote"),
     "THE QUOTE ARCHIVE curated drawers": ("The Quote Archive curated drawers", "Archive collection", ""),
 }
+
+
+# Author ids of the peoples in proverbs.js, as stored in the archive database.
+PROVERB_AUTHORS = {"Yoruba": 2000031694, "Igbo": 2000031695, "Hausa": 2000031696, "Nupe": 2000031697, "Ashanti": 2000031698,
+                   "Wolof": 2000031699, "Kanuri": 2000031700, "Mongo": 2000031701, "West African": 2000031702}
 
 
 # --------------------------------------------------------------------------- API
@@ -128,6 +134,24 @@ def fill_missing_sources(quotes: list[dict]) -> None:
             q["sources"] = []
         if i % 250 == 0:
             print(f"  sources: {i:,}/{len(missing):,}", flush=True)
+
+
+def proverb_quotes(root: Path) -> list[dict]:
+    """The hand-picked proverbs in proverbs.js, in the shape the API uses. They get a page although they are in no drawer."""
+    f = root / "proverbs.js"
+    if not f.exists():
+        return []
+    data = json.loads(re.search(r"window\.QA_PROVERBS = (.*);\s*$", f.read_text(encoding="utf-8"), re.S).group(1))
+    out = []
+    for p in data["peoples"]:
+        for r in p["list"]:
+            work, url = data["sources"][r[2]]
+            out.append({"id": r[0], "text": r[1], "language": "en", "categories": [], "proverb": p["name"],
+                        "author": {"id": PROVERB_AUTHORS[p["name"]], "name": p["name"] + " Proverb"},
+                        "attribution_status": "sourced",
+                        "sources": [{"source": "African and Black voices", "license": "Public domain (published before 1929)",
+                                     "record_url": url, "work": work}]})
+    return out
 
 
 def fetch_photos() -> dict[str, list[dict]]:
@@ -271,6 +295,10 @@ def render_quote(q: dict, related: list[dict], photo: dict | None) -> str:
     author_html = (f'<a href="{up}author/{author["id"]}/">{esc(name)}</a>' if author else esc(name))
     cat_html = "".join(f'<a class="chip" href="{up}?drawer={esc(drawer_key(c))}">{esc(c["name"])}</a>' for c in cats)
 
+    if q.get("proverb"):
+        cat_html = "".join(f'<a class="chip" href="{up}?q={esc(urllib.parse.quote(t))}">{esc(t)}</a>'
+                           for t in (q["proverb"] + " proverbs", "African proverbs"))
+
     src_html = ""
     if credit:
         rec = (f' · <a href="{esc(credit["record_url"])}" rel="noopener nofollow">source page</a>'
@@ -301,6 +329,8 @@ def render_quote(q: dict, related: list[dict], photo: dict | None) -> str:
     if related:
         heading = f"More from {esc(name)}" if author and any(
             (r.get("author") or {}).get("id") == author["id"] for r in related) else "Related quotes"
+        if q.get("proverb"):
+            heading = f"More {esc(q['proverb'])} proverbs"
         body += f'\n<section><h2>{heading}</h2>{quote_list(related, up)}</section>'
 
     schema = {
@@ -314,6 +344,8 @@ def render_quote(q: dict, related: list[dict], photo: dict | None) -> str:
         "about": [c["name"] for c in cats],
         "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": SITE},
     }
+    if q.get("proverb"):
+        del schema["spokenByCharacter"]     # said by a people, not by one person
     if credit and credit["license_url"]:
         schema["license"] = credit["license_url"]
     return page(title=title, description=description, canonical=quote_url(q["id"]), og_image=og_image,
@@ -330,6 +362,13 @@ def render_author(a: dict, items: list[dict], photo: dict | None) -> str:
     body = (f'<h1>{esc(a["name"])}</h1>\n<p class="lede">{n:,} quote{"s" if n != 1 else ""} in {SITE_NAME}. '
             f'<a href="{up}?q={esc(urllib.parse.quote(a["name"]))}">Search in the archive</a></p>\n'
             + quote_list(items, up, show_author=False))
+    people = items[0].get("proverb") if items else None
+    if people:
+        title = f"{people} proverbs ({n}) | {SITE_NAME}"
+        description = clip(f"{people} proverbs in English, each with the old book it comes from. “{first}”", 200)
+        body = (f'<h1>{esc(people)} proverbs</h1>\n<p class="lede">Each one links to the old book it comes from. '
+                f'<a href="{up}?q={esc(urllib.parse.quote(people + " proverbs"))}">Search in the archive</a></p>\n'
+                + quote_list(items, up, show_author=False))
     schema = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
@@ -340,6 +379,9 @@ def render_author(a: dict, items: list[dict], photo: dict | None) -> str:
         "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": SITE},
         "hasPart": [{"@type": "Quotation", "url": quote_url(r["id"]), "text": r["text"]} for r in items[:50]],
     }
+    if people:
+        schema["name"] = f"{people} proverbs"
+        del schema["about"]
     return page(title=title, description=description, canonical=author_url(a["id"]), og_image=og_image,
                 og_alt=f"Quotes by {a['name']}", og_type="profile", schema=schema, body=body, depth=2)
 
@@ -360,13 +402,12 @@ def render_author_index(authors: list[dict]) -> str:
         lis = "".join(f'<li><a href="{a["id"]}/">{esc(a["name"])}</a> <span class="by">{a["count"]}</span></li>'
                       for a in rows)
         parts.append(f'<h2 id="l-{esc(ch)}">{esc(ch)}</h2><ul class="alist">{lis}</ul>')
-    total = sum(a["count"] for a in authors)
-    body = (f'<h1>Authors</h1>\n<p class="lede">{len(authors):,} authors, {total:,} quotes.</p>\n'
+    body = (f'<h1>Authors</h1>\n<p class="lede">Authors whose quotes have their own page, A to Z. Search the archive for many more.</p>\n'
             f'<p class="az">{nav}</p>\n' + "\n".join(parts))
     schema = {"@context": "https://schema.org", "@type": "CollectionPage", "url": SITE + "author/",
               "name": f"Authors in {SITE_NAME}", "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": SITE}}
     return page(title=f"All authors A–Z | {SITE_NAME}",
-                description=f"Browse {len(authors):,} authors and {total:,} motivational quotes, A to Z.",
+                description="Browse authors and their quotes, A to Z, each with its source.",
                 canonical=SITE + "author/", og_image=FALLBACK_OG, og_alt=SITE_NAME, og_type="website",
                 schema=schema, body=body, depth=1)
 
@@ -422,6 +463,9 @@ def build(out: Path, force: bool = False, include_all: bool = False) -> dict:
         print(f"  {len(quotes):,} of {total:,} quotes are filed in a drawer and get a page", flush=True)
     fill_missing_sources(quotes)
     photos = fetch_photos()
+    have = {q["id"] for q in quotes}
+    if quotes:
+        quotes += [q for q in proverb_quotes(out) if q["id"] not in have]
 
     if not quotes:
         raise SystemExit("The API returned no quotes; nothing was changed.")
@@ -470,16 +514,44 @@ def build(out: Path, force: bool = False, include_all: bool = False) -> dict:
     return summary
 
 
+def build_proverbs(out: Path) -> None:
+    """Add the proverb pages to the existing site without touching any other quote page."""
+    quotes = proverb_quotes(out)
+    by_author: dict[int, list[dict]] = {}
+    for q in quotes:
+        by_author.setdefault(q["author"]["id"], []).append(q)
+    for q in quotes:
+        write(out / "quote" / str(q["id"]) / "index.html", render_quote(q, related_for(q, by_author, {}), None))
+    index = out / "author" / "index.html"
+    rows = re.findall(r'<li><a href="(\d+)/">(.*?)</a> <span class="by">(\d+)</span></li>', index.read_text(encoding="utf-8"))
+    authors = [{"id": int(i), "name": html.unescape(n), "count": int(c)} for i, n, c in rows if int(i) not in by_author]
+    for aid, items in by_author.items():
+        a = {"id": aid, "name": items[0]["author"]["name"], "count": len(items)}
+        authors.append(a)
+        write(out / "author" / str(aid) / "index.html", render_author(a, items, None))
+    write(index, render_author_index(authors))
+    sitemap = out / "sitemap.xml"
+    text = sitemap.read_text(encoding="utf-8")
+    today = _dt.date.today().isoformat()
+    new = [u for u in [author_url(a) for a in by_author] + [quote_url(q["id"]) for q in quotes] if f"<loc>{u}</loc>" not in text]
+    write(sitemap, text.replace("</urlset>", "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n" for u in new) + "</urlset>"))
+    print(f"Done: proverb pages={len(quotes)}, peoples={len(by_author)}, authors listed={len(authors):,}, new in sitemap={len(new)}")
+
+
 def main(argv=None) -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--out", default=str(Path(__file__).resolve().parent.parent),
                     help="site folder to write into (default: the repo root)")
     ap.add_argument("--force", action="store_true", help="skip the safety check on a large drop in quotes")
     ap.add_argument("--all", action="store_true", help="also build pages for quotes not filed in any drawer (very large)")
+    ap.add_argument("--proverbs", action="store_true", help="only build the pages of proverbs.js (no API needed)")
     args = ap.parse_args(argv)
     out = Path(args.out)
     if not (out / "index.html").exists() and not args.force:
         sys.exit(f"{out} does not look like the site folder (no index.html).")
+    if args.proverbs:
+        build_proverbs(out)
+        return
     build(out, args.force, args.all)
 
 

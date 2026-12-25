@@ -1,4 +1,4 @@
-const CACHE_NAME = 'quote-archive-v13-author-search';
+const CACHE_NAME = 'quote-archive-v14-african-proverbs';
 const APP_SHELL = [
   './',
   './index.html',
@@ -8,6 +8,7 @@ const APP_SHELL = [
   './icon-192.png',
   './icon-512.png',
   './classics.js',
+  './proverbs.js',
   './v4.js',
   './sync.js',
   './v4.css',
