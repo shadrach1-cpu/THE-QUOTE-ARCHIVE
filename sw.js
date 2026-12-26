@@ -1,4 +1,4 @@
-const CACHE_NAME = 'quote-archive-v16-original-order';
+const CACHE_NAME = 'quote-archive-v17-clean-photos';
 const APP_SHELL = [
   './',
   './index.html',

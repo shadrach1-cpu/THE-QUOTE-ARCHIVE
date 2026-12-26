@@ -28,26 +28,8 @@ NEW IN V4
   backup/restore, insights, missing-word game, read aloud, auto-advance in Focus Mode,
   ambience mixer + generative radio + sleep timer, accent colours and accessibility options
 
-BROKEN IMAGES TO DELETE FROM YOUR GITHUB REPO
-(these are screenshots of galleries with several pictures stitched together; they are no longer used)
-Delete each from the photos/ folder AND from the repo root if a copy exists there:
- - neon-skyline-bridge.jpg
- - milkyway-tent.jpg
- - waterfall-tiers.jpg
- - ai-robot.jpg
- - coastal-road-aerial.jpg
- - wolf-portrait.jpg
- - yacht-sunset.jpg
- - green-valley-river.jpg
- - tower-skyline-dusk.jpg
- - paraglider-coast.jpg
- - ocean-wave.jpg
- - modern-living-room.jpg
- - eagle-portrait.jpg
- - camel-caravan-sunset.jpg
- - lakeside-campfire.jpg
- - forest-road-mountains.jpg
- - brain-circuit.jpg
+BROKEN IMAGES
+The 17 stitched-together gallery pictures were deleted from the site on 26 December 2026.
 
 The 53 other real photos in photos/ are included here with a thin white edge sliver trimmed off; upload them to replace the old ones.
 

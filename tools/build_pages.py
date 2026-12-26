@@ -19,6 +19,7 @@ Python 3.9+ standard library only. Usage:
     python tools/build_pages.py --out /tmp/x  # build somewhere else
     python tools/build_pages.py --force       # skip the "too few quotes" safety check
     python tools/build_pages.py --proverbs    # only (re)build the pages of proverbs.js; no API needed
+    python tools/build_pages.py --topics      # only (re)build the topic pages of tools/topics.json; no API needed
 
 Settings (environment variables):
     QA_API_URL   default https://quote-archive-api.onrender.com/api/v1
@@ -498,7 +499,7 @@ def build(out: Path, force: bool = False, include_all: bool = False) -> dict:
     write(stage / "author" / "index.html", render_author_index(authors))
 
     urls = [SITE, SITE + "author/"] + [author_url(a["id"]) for a in sorted(authors, key=lambda a: a["id"])] \
-        + [quote_url(q["id"]) for q in quotes]
+        + [quote_url(q["id"]) for q in quotes] + topic_urls(load_topics(out))
     write(stage / "sitemap.xml", render_sitemap(urls))
 
     for name in ("quote", "author"):
@@ -538,6 +539,125 @@ def build_proverbs(out: Path) -> None:
     print(f"Done: proverb pages={len(quotes)}, peoples={len(by_author)}, authors listed={len(authors):,}, new in sitemap={len(new)}")
 
 
+# --------------------------------------------------------------------------- topic pages
+TOPIC_STYLE = """<style>
+.hero.local{height:330px}
+.topic-lede{font-size:18px;color:#d3cdbd;max-width:64ch;margin:0 0 6px}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.jump a{display:block;padding:9px 15px;border:1px solid rgba(224,168,63,.45);border-radius:999px;text-decoration:none;color:var(--text);font-size:15px}
+.jump a:hover{border-color:var(--gold);color:var(--gold)}
+.topic h2{font-size:25px;margin:44px 0 6px;scroll-margin-top:16px}
+.tq{margin:0;padding:0;list-style:none}
+.tq li{padding:18px 0;border-bottom:1px solid rgba(232,228,216,.12)}
+.tq p{margin:0;font:500 20px/1.45 Fraunces,Georgia,serif;color:var(--text)}
+.tq p a{color:inherit;text-decoration:none}
+.tq p a:hover{color:var(--gold)}
+.tq span{display:block;margin-top:6px;font-size:14px;color:#aaa28e}
+.tq span a{color:#d8b56a}
+.tlist{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.tlist a{display:block;border-radius:14px;overflow:hidden;background:var(--paper);color:var(--ink);text-decoration:none;font:600 20px/1.3 Fraunces,Georgia,serif}
+.tlist img{display:block;width:100%;height:150px;object-fit:cover}
+.tlist b{display:block;padding:14px 18px 16px}
+.topic-end{margin:44px 0 0}
+.topic-end .btn{border:1px solid rgba(232,228,216,.25)}
+@media (max-width:600px){.hero.local{height:210px}.tq p{font-size:19px}}
+</style>"""
+
+
+def load_topics(out: Path) -> list[dict]:
+    f = out / "tools" / "topics.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+
+
+def topic_url(slug: str) -> str:
+    return f"{SITE}topics/{slug}/"
+
+
+def topic_quote(q: dict, up: str) -> str:
+    text = f"“{esc(q['text'])}”"
+    if q.get("qid"):
+        text = f'<a href="{up}quote/{q["qid"]}/">{text}</a>'
+    who = esc(re.sub(r" Proverb$", " proverb", q["author"]))
+    if q.get("aid"):
+        who = f'<a href="{up}author/{q["aid"]}/">{who}</a>'
+    if q.get("url"):
+        who += f' · <a href="{esc(q["url"])}" rel="noopener nofollow">{esc(q["work"])}</a>'
+    return f"<li><p>{text}</p><span>{who}</span></li>"
+
+
+def topic_quotes(items: list[dict], up: str) -> str:
+    return f'<ul class="tq">{"".join(topic_quote(q, up) for q in items)}</ul>'
+
+
+# Each topic folder also holds photo.jpg (1200x630), cut from the site photo named in tools/topics.json.
+def topic_cards(topics: list[dict], up: str, base: str) -> str:
+    return '<ul class="tlist">' + "".join(
+        f'<li><a href="{base}{t["slug"]}/"><img src="{base}{t["slug"]}/photo.jpg" alt="" loading="lazy" width="400" height="150"><b>{esc(t["title"])}</b></a></li>'
+        for t in topics) + "</ul>"
+
+
+def render_topic(t: dict, topics: list[dict]) -> str:
+    up, f = "../../", t["feature"]
+    parts = [(re.sub(r"[^a-z]+", "-", s["title"].lower()).strip("-"), s["title"], s["quotes"]) for s in t["sections"]]
+    if t.get("proverbs"):
+        parts.append(("proverbs", f"Proverbs about {t['name'].lower()}", t["proverbs"]))
+    jump = "".join(f'<li><a href="#{k}">{esc(h)}</a></li>' for k, h, _ in parts)
+    who = esc(f["author"])
+    if f.get("aid"):
+        who = f'<a href="{up}author/{f["aid"]}/">{who}</a>'
+    button = f'<div class="actions"><a class="btn" href="{up}?quote=SRV-{f["qid"]}">Make a quote card</a></div>' if f.get("qid") else ""
+    body = (f'<div class="topic"><article class="card"><blockquote><p>“{esc(f["text"])}”</p></blockquote>'
+            f'<p class="who">— {who}</p>{button}</article>\n'
+            f'<h1>{esc(t["title"])}</h1>\n<p class="topic-lede">{esc(t["intro"])}</p>\n<ul class="jump">{jump}</ul>\n'
+            + "\n".join(f'<section><h2 id="{k}">{esc(h)}</h2>{topic_quotes(q, up)}</section>' for k, h, q in parts)
+            + f'\n<p class="topic-end"><a class="btn" href="{up}?q={esc(urllib.parse.quote(t["search"]))}">Search for more about {esc(t["name"].lower())}</a></p>\n'
+            f'<p class="source" style="color:#9a937f">Each author is named as the source gives it. Tap a quote or a book title to see where it comes from.</p>\n'
+            f'<section><h2>More topics</h2>{topic_cards([x for x in topics if x is not t], up, "../")}</section></div>')
+    every = [f] + [q for _, _, l in parts for q in l]
+    names = list(dict.fromkeys(q["author"] for q in every if "roverb" not in q["author"]))
+    schema = {"@context": "https://schema.org", "@type": "CollectionPage", "@id": topic_url(t["slug"]), "url": topic_url(t["slug"]),
+              "name": t["title"], "about": t["name"], "inLanguage": "en",
+              "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": SITE},
+              "hasPart": [{"@type": "Quotation", "text": q["text"], "creator": {"@type": "Person", "name": q["author"]},
+                           **({"url": quote_url(q["qid"])} if q.get("qid") else {})}
+                          for q in every if "roverb" not in q["author"]]}
+    hero = (f'{TOPIC_STYLE}\n<div class="hero local" role="img" aria-label="{esc(t["photo_alt"])}" '
+            f'style="background-image:url(photo.jpg)"></div>\n')
+    return page(title=f"{t['title']}, with sources | {SITE_NAME}",
+                description=clip(f"{t['title']} by {', '.join(names[1:5])} and others, each with its source. “{f['text']}”", 200),
+                canonical=topic_url(t["slug"]), og_image=topic_url(t["slug"]) + "photo.jpg", og_alt=t["title"], og_type="website",
+                schema=schema, body=body, depth=2, hero=hero)
+
+
+def render_topic_index(topics: list[dict]) -> str:
+    schema = {"@context": "https://schema.org", "@type": "CollectionPage", "url": SITE + "topics/", "name": "Quotes by topic",
+              "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": SITE},
+              "hasPart": [{"@type": "CollectionPage", "name": t["title"], "url": topic_url(t["slug"])} for t in topics]}
+    body = ('<h1>Quotes by topic</h1>\n<p class="topic-lede">Carefully chosen quotes on the things people think about most, each with its source.</p>\n'
+            + topic_cards(topics, "../", ""))
+    return page(title=f"Quotes by topic | {SITE_NAME}", description="Quotes about " + ", ".join(t["name"].lower() for t in topics) + ", each with its source.",
+                canonical=SITE + "topics/", og_image=FALLBACK_OG, og_alt=SITE_NAME, og_type="website", schema=schema, body=body, depth=1,
+                hero=TOPIC_STYLE + "\n")
+
+
+def topic_urls(topics: list[dict]) -> list[str]:
+    return [SITE + "topics/"] + [topic_url(t["slug"]) for t in topics] if topics else []
+
+
+def build_topics(out: Path) -> None:
+    """Build topics/ from tools/topics.json and list the pages in the sitemap. Touches nothing else."""
+    topics = load_topics(out)
+    for t in topics:
+        write(out / "topics" / t["slug"] / "index.html", render_topic(t, topics))
+    write(out / "topics" / "index.html", render_topic_index(topics))
+    sitemap = out / "sitemap.xml"
+    text = sitemap.read_text(encoding="utf-8")
+    today = _dt.date.today().isoformat()
+    new = [u for u in topic_urls(topics) if f"<loc>{u}</loc>" not in text]
+    write(sitemap, text.replace("</urlset>", "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n" for u in new) + "</urlset>"))
+    print(f"Done: topic pages={len(topics)}, new in sitemap={len(new)}")
+
+
 def main(argv=None) -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--out", default=str(Path(__file__).resolve().parent.parent),
@@ -545,12 +665,16 @@ def main(argv=None) -> None:
     ap.add_argument("--force", action="store_true", help="skip the safety check on a large drop in quotes")
     ap.add_argument("--all", action="store_true", help="also build pages for quotes not filed in any drawer (very large)")
     ap.add_argument("--proverbs", action="store_true", help="only build the pages of proverbs.js (no API needed)")
+    ap.add_argument("--topics", action="store_true", help="only build the topic pages of tools/topics.json (no API needed)")
     args = ap.parse_args(argv)
     out = Path(args.out)
     if not (out / "index.html").exists() and not args.force:
         sys.exit(f"{out} does not look like the site folder (no index.html).")
     if args.proverbs:
         build_proverbs(out)
+        return
+    if args.topics:
+        build_topics(out)
         return
     build(out, args.force, args.all)
 
