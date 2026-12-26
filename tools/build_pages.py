@@ -258,7 +258,7 @@ def page(*, title: str, description: str, canonical: str, og_image: str, og_alt:
 <script type="application/ld+json">{json_ld(schema)}</script>
 </head>
 <body>
-<header class="bar"><a class="brand" href="{up}">“ {SITE_NAME}</a><nav><a href="{up}author/">Authors</a><a href="{up}">Open the archive</a></nav></header>
+<header class="bar"><a class="brand" href="{up}">“ {SITE_NAME}</a><nav><a href="{up}author/">Authors</a><a href="{up}topics/">Topics</a><a href="{up}">Open the archive</a></nav></header>
 {hero}<main>
 {body}
 </main>
@@ -596,6 +596,12 @@ def topic_cards(topics: list[dict], up: str, base: str) -> str:
         for t in topics) + "</ul>"
 
 
+def nearby_topics(t: dict, topics: list[dict], n: int = 6) -> list[dict]:
+    """The next few topics in the list, going round, so every page links to some and is linked from as many."""
+    i = topics.index(t)
+    return [topics[(i + k) % len(topics)] for k in range(1, min(n, len(topics) - 1) + 1)]
+
+
 def render_topic(t: dict, topics: list[dict]) -> str:
     up, f = "../../", t["feature"]
     parts = [(re.sub(r"[^a-z]+", "-", s["title"].lower()).strip("-"), s["title"], s["quotes"]) for s in t["sections"]]
@@ -613,7 +619,7 @@ def render_topic(t: dict, topics: list[dict]) -> str:
             + f'\n<p class="topic-end"><a class="btn" href="{up}?q={esc(urllib.parse.quote(t["search"]))}">Search for more about {esc(t["name"].lower())}</a></p>\n'
             f'<p class="source" style="color:#9a937f">Each author is named as the source gives it. Tap a quote or a book title to see where it comes from.'
             f' Photo by <a href="https://pixabay.com/photos/id-{t["photo_id"]}/" rel="noopener nofollow">{esc(t["photo_by"])}</a> on Pixabay.</p>\n'
-            f'<section><h2>More topics</h2>{topic_cards([x for x in topics if x is not t], up, "../")}</section></div>')
+            f'<section><h2>More topics</h2>{topic_cards(nearby_topics(t, topics), up, "../")}<p class="topic-end"><a class="btn" href="../">All topics</a></p></section></div>')
     every = [f] + [q for _, _, l in parts for q in l]
     names = list(dict.fromkeys(q["author"] for q in every if "roverb" not in q["author"]))
     schema = {"@context": "https://schema.org", "@type": "CollectionPage", "@id": topic_url(t["slug"]), "url": topic_url(t["slug"]),

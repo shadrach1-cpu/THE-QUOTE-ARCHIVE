@@ -62,12 +62,6 @@
       "aid": "17275"
      },
      {
-      "text": "He who fears to suffer, suffers from fear.",
-      "author": "French Proverb",
-      "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
-      "url": "https://www.gutenberg.org/ebooks/51090"
-     },
-     {
       "text": "Fear invites danger; concealed cowards insult known ones.",
       "author": "Philip Stanhope, 4th Earl of Chesterfield",
       "work": "Quoted in Pearls of Thought, ed. M. M. Ballou (1881)",
@@ -225,6 +219,12 @@
    }
   ],
   "proverbs": [
+   {
+    "text": "He who fears to suffer, suffers from fear.",
+    "author": "French Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
    {
     "text": "He who is afraid of doing too much, always does too little.",
     "author": "German Proverb",
@@ -1497,10 +1497,10 @@
       "url": "https://www.gutenberg.org/ebooks/21291"
      },
      {
-      "text": "Perseverance, working in the right direction, grows with time, and when steadily practised, even by the most humble, will rarely fail of its reward.",
+      "text": "All progress, of the best kind, is slow; but to him who works faithfully and zealously the reward will, doubtless, be vouchsafed in good time.",
       "author": "Samuel Smiles",
-      "work": "Character",
-      "url": "https://www.gutenberg.org/ebooks/2541"
+      "work": "Self Help",
+      "url": "https://www.gutenberg.org/ebooks/935"
      },
      {
       "text": "Opportunities are often less wanting to a man than perseverance and will.",
@@ -1637,12 +1637,6 @@
     "url": "https://www.gutenberg.org/ebooks/51090"
    },
    {
-    "text": "Learn to do thoroughly the work you have to do.",
-    "author": "Tamil Proverb",
-    "work": "A Classified Collection of Tamil Proverbs, H. Jensen (1897)",
-    "url": "https://archive.org/details/classifiedcollec00jensiala"
-   },
-   {
     "text": "Words are good, when works follow.",
     "author": "German Proverb",
     "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
@@ -1677,6 +1671,3197 @@
     "author": "German Proverb",
     "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
     "url": "https://www.gutenberg.org/ebooks/51090"
+   }
+  ]
+ },
+ {
+  "slug": "life",
+  "name": "Life",
+  "title": "Quotes about life",
+  "photo": "photos/pixabay-bohacekmarek-autumn-6690466.jpg",
+  "photo_alt": "A path through an autumn forest in sunlight",
+  "photo_by": "bohacekmarek",
+  "photo_id": "6690466",
+  "search": "life",
+  "intro": "Three old answers keep coming back here: live for something, live for other people, and do not wait to begin. Tolstoy, Booker T. Washington, Helen Keller and Tagore each put it in their own way.",
+  "feature": {
+   "text": "Life is not something to be lived through; it is something to be lived up to.",
+   "author": "William George Jordan",
+   "work": "The Majesty of Calmness",
+   "url": "https://archive.org/details/mjcmn10"
+  },
+  "sections": [
+   {
+    "title": "How to live well",
+    "quotes": [
+     {
+      "text": "Life is not to live merely, but to live well.",
+      "author": "John Lubbock, 1st Baron Avebury",
+      "work": "The Pleasures of Life",
+      "url": "https://www.gutenberg.org/ebooks/7952"
+     },
+     {
+      "text": "The good life is one inspired by love and guided by knowledge.",
+      "author": "Bertrand Russell",
+      "qid": "72443",
+      "aid": "1043"
+     },
+     {
+      "text": "Life comes from physical survival; but the good life comes from what we care about.",
+      "author": "Rollo May",
+      "qid": "73581",
+      "aid": "17525"
+     },
+     {
+      "text": "Life is a succession of lessons which must be lived to be understood.",
+      "author": "Helen Keller",
+      "qid": "73111",
+      "aid": "3579"
+     },
+     {
+      "text": "To know life properly is to know the best in it, not the worst.",
+      "author": "Orison Swett Marden",
+      "work": "Pushing to the Front",
+      "url": "https://www.gutenberg.org/ebooks/21291"
+     },
+     {
+      "text": "Life will always be, to a great extent, what we ourselves make it.",
+      "author": "Samuel Smiles",
+      "work": "Character",
+      "url": "https://www.gutenberg.org/ebooks/2541"
+     },
+     {
+      "text": "The good life is a process, not a state of being. It is a direction not a destination.",
+      "author": "Carl Rogers",
+      "qid": "74250",
+      "aid": "17686"
+     },
+     {
+      "text": "Life is what you choose to make it.",
+      "author": "Elbert Hubbard",
+      "work": "The Roycroft Dictionary and Book of Epigrams (1923)",
+      "url": "https://archive.org/details/roycroftdictiona00hubb"
+     },
+     {
+      "text": "The art of life is to know how to enjoy a little and to endure much.",
+      "author": "William Hazlitt",
+      "qid": "72345",
+      "aid": "638"
+     },
+     {
+      "text": "Life is always worth living, if one have such responsive sensibilities.",
+      "author": "William James",
+      "work": "Talks To Teachers On Psychology; And To Students On Some Of Life's Ideals",
+      "url": "https://www.gutenberg.org/ebooks/16287"
+     }
+    ]
+   },
+   {
+    "title": "Living for others",
+    "quotes": [
+     {
+      "text": "The sole meaning of life is to serve humanity.",
+      "author": "Leo Tolstoy",
+      "qid": "72821",
+      "aid": "2521"
+     },
+     {
+      "text": "Only a life lived for others is a life worthwhile.",
+      "author": "Albert Einstein",
+      "qid": "73563",
+      "aid": "681"
+     },
+     {
+      "text": "To be good and lead a good life means to give to others more than one takes from them.",
+      "author": "Leo Tolstoy",
+      "qid": "74342",
+      "aid": "2521"
+     },
+     {
+      "text": "One's life has value so long as one attributes value to the life of others, by means of love, friendship, indignation and compassion.",
+      "author": "Simone de Beauvoir",
+      "qid": "74576",
+      "aid": "8145"
+     },
+     {
+      "text": "To get the greatest good out of life is to do something for somebody else.",
+      "author": "Booker T. Washington",
+      "work": "Character Building",
+      "url": "https://archive.org/details/characterbuildin00wash"
+     },
+     {
+      "text": "Live, and be happy, and make others so.",
+      "author": "Mary Shelley",
+      "qid": "75112",
+      "aid": "17413"
+     },
+     {
+      "text": "To live the life of goodness is to live the life of all.",
+      "author": "Rabindranath Tagore",
+      "work": "Sadhana The Realisation of Life",
+      "url": "https://www.gutenberg.org/ebooks/6842"
+     }
+    ]
+   },
+   {
+    "title": "A life with purpose",
+    "quotes": [
+     {
+      "text": "The purpose of life is to matter to count to stand for something to have it make some difference that we lived at all.",
+      "author": "Leo Rosten",
+      "qid": "57173",
+      "aid": "6421"
+     },
+     {
+      "text": "Life means little without a purpose.",
+      "author": "Orison Swett Marden",
+      "work": "The Joys of Living (1913)",
+      "url": "https://archive.org/details/joysofliving00mard"
+     },
+     {
+      "text": "Life is simply time given to man to learn how to live.",
+      "author": "William George Jordan",
+      "work": "The Crown of Individuality",
+      "url": "https://archive.org/details/crownofindividua00jordiala"
+     },
+     {
+      "text": "Life is a battle to be fought valiantly.",
+      "author": "Samuel Smiles",
+      "work": "Character",
+      "url": "https://www.gutenberg.org/ebooks/2541"
+     },
+     {
+      "text": "To live really, is to act energetically.",
+      "author": "Samuel Smiles",
+      "work": "Character",
+      "url": "https://www.gutenberg.org/ebooks/2541"
+     },
+     {
+      "text": "The life of man is made up of action and endurance; and life is fruitful in the ratio in which it is laid out in noble action or in patient perseverance.",
+      "author": "Henry Liddon",
+      "qid": "72607",
+      "aid": "17395"
+     },
+     {
+      "text": "Life consists not simply in what heredity and environment do to us but in what we make out of what they do to us.",
+      "author": "Harry Emerson Fosdick",
+      "qid": "74515",
+      "aid": "3644"
+     },
+     {
+      "text": "If you believe that life is worth living then your belief will create the fact.",
+      "author": "Arthur Miller",
+      "qid": "73557",
+      "aid": "343"
+     },
+     {
+      "text": "Making a life is the best thing in it.",
+      "author": "Orison Swett Marden",
+      "work": "He Can Who Thinks He Can",
+      "url": "https://archive.org/details/hecanwhothinkshe00marduoft"
+     }
+    ]
+   }
+  ],
+  "proverbs": [
+   {
+    "text": "Life is half spent before one knows what life is.",
+    "author": "French Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "He knows enough who knows how to live and keep his own counsel.",
+    "author": "French Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Tell not all you know, nor judge of all you see, if you would live in peace.",
+    "author": "Spanish Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Resolution is independent of great age; but without it one lives a hundred years in vain.",
+    "author": "Chinese Proverb",
+    "work": "A Collection of Chinese Proverbs, W. Scarborough (1875)",
+    "url": "https://archive.org/details/collectionofchin00scar"
+   },
+   {
+    "text": "Many a man labours for the day he will never live to see.",
+    "author": "Danish Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   }
+  ]
+ },
+ {
+  "slug": "hope",
+  "name": "Hope",
+  "title": "Quotes about hope",
+  "photo": "photos/pixabay-giani-mountains-100367.jpg",
+  "photo_alt": "Birds crossing a red sunrise sky",
+  "photo_by": "giani",
+  "photo_id": "100367",
+  "search": "hope",
+  "intro": "Hope here is not the same as wishing. For Lu Xun it is a road that people make by walking, and for Helen Keller it comes before anything gets done.",
+  "feature": {
+   "text": "Hope is like the sun, which, as we journey towards it, casts the shadow of our burden behind us.",
+   "author": "Samuel Smiles",
+   "work": "Quoted in Treasury of Thought, ed. M. M. Ballou (1881)",
+   "url": "https://archive.org/details/treasuryofthough00ball"
+  },
+  "sections": [
+   {
+    "title": "What hope is",
+    "quotes": [
+     {
+      "text": "Hope is the dream of a waking man.",
+      "author": "Aristotle",
+      "qid": "72805",
+      "aid": "450"
+     },
+     {
+      "text": "Hope is like a road in the country; there was never a road, but when many people walk on it, the road comes into existence.",
+      "author": "Lu Xun",
+      "qid": "72807",
+      "aid": "17453"
+     },
+     {
+      "text": "Hope is the feeling we have that the feeling we have is not permanent.",
+      "author": "Mignon McLaughlin",
+      "qid": "73249",
+      "aid": "1171"
+     },
+     {
+      "text": "Hope is the ruddy morning of joy.",
+      "author": "Jean Paul",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "Hope is the possibility of always having something to achieve.",
+      "author": "Luca Parmitano",
+      "qid": "72771",
+      "aid": "17446"
+     },
+     {
+      "text": "Hope is more patient than despair and so outlasts it.",
+      "author": "Yahia Lababidi",
+      "qid": "73289",
+      "aid": "17563"
+     },
+     {
+      "text": "Just as man cannot live without dreams, he cannot live without hope. If dreams reflect the past, hope summons the future.",
+      "author": "Elie Wiesel",
+      "qid": "73237",
+      "aid": "7509"
+     },
+     {
+      "text": "Almost every important choice in our lives is really just an expression of hope.",
+      "author": "John Twelve Hawks",
+      "qid": "74283",
+      "aid": "17603"
+     }
+    ]
+   },
+   {
+    "title": "Hope when things are hard",
+    "quotes": [
+     {
+      "text": "Hope means hoping when things are hopeless, or it is no virtue at all.",
+      "author": "G. K. Chesterton",
+      "work": "Heretics",
+      "url": "https://www.gutenberg.org/ebooks/470"
+     },
+     {
+      "text": "We still live, and while there is life there is hope.",
+      "author": "Frederick Douglass",
+      "work": "Life and Times of Frederick Douglass",
+      "url": "https://archive.org/details/lifetimesoffrededoug"
+     },
+     {
+      "text": "When our hopes break, let our patience hold.",
+      "author": "Thomas Fuller",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "No day is without its innocent hope.",
+      "author": "John Ruskin",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "Never give out while there is hope, but hope not beyond reason: for that shews more desire than judgment.",
+      "author": "William Penn",
+      "work": "Fruits of Solitude",
+      "url": "https://archive.org/details/fruitssolitude00pennrich"
+     },
+     {
+      "text": "Hedge yourselves with a great, all-embracing hope, and strive on.",
+      "author": "Friedrich Nietzsche",
+      "work": "Thoughts Out of Season (Part II)",
+      "url": "https://www.gutenberg.org/ebooks/38226"
+     },
+     {
+      "text": "Hope knows no fear. Hope dares to blossom even inside the abysmal abyss. Hope secretly feeds and strengthens promise.",
+      "author": "Sri Chinmoy",
+      "qid": "72725",
+      "aid": "16104"
+     },
+     {
+      "text": "The future is full of doubt, indeed, but fuller still of hope.",
+      "author": "John Lubbock, 1st Baron Avebury",
+      "work": "The Pleasures of Life",
+      "url": "https://www.gutenberg.org/ebooks/7952"
+     }
+    ]
+   },
+   {
+    "title": "Hope and action",
+    "quotes": [
+     {
+      "text": "Optimism is the faith that leads to achievement; nothing can be done without hope.",
+      "author": "Helen Keller",
+      "qid": "74650",
+      "aid": "3579"
+     },
+     {
+      "text": "Whatever enlarges hope, will also exalt courage.",
+      "author": "Samuel Johnson",
+      "work": "Quoted in A Dictionary of Thoughts, ed. Tryon Edwards (1908)",
+      "url": "https://archive.org/details/dictionaryofthou007549mbp"
+     },
+     {
+      "text": "Give hope—you will have hope and be made hopeful.",
+      "author": "W. Clement Stone",
+      "qid": "73126",
+      "aid": "1547"
+     },
+     {
+      "text": "When you have hope in the future, you have power in the present. And when you lose that hope, your dream goes with it.",
+      "author": "Lewis Pugh",
+      "qid": "72584",
+      "aid": "17297"
+     },
+     {
+      "text": "The present is the ever moving shadow that divides yesterday from tomorrow. In that lies hope.",
+      "author": "Frank Lloyd Wright",
+      "qid": "73286",
+      "aid": "828"
+     },
+     {
+      "text": "No man that does not see visions will ever realize any high hope or undertake any high enterprise.",
+      "author": "Woodrow Wilson",
+      "qid": "73125",
+      "aid": "402"
+     },
+     {
+      "text": "Optimism realizes that life is bigger than any single battle.",
+      "author": "William George Jordan",
+      "work": "The Crown of Individuality",
+      "url": "https://archive.org/details/crownofindividua00jordiala"
+     },
+     {
+      "text": "We have always held to the hope, the belief, the conviction that there is a better life, a better world, beyond the horizon.",
+      "author": "Franklin D. Roosevelt",
+      "qid": "72468",
+      "aid": "8967"
+     }
+    ]
+   }
+  ],
+  "proverbs": [
+   {
+    "text": "Better live in hope than die in despair.",
+    "author": "Scottish Proverb",
+    "work": "The Proverbs of Scotland, A. Hislop",
+    "url": "https://www.gutenberg.org/ebooks/26150"
+   },
+   {
+    "text": "Time brings everything, to those who can wait for it.",
+    "author": "German Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Sorrow seldom comes alone.",
+    "author": "Danish Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "After a storm comes a calm.",
+    "author": "Scottish Proverb",
+    "work": "The Proverbs of Scotland, A. Hislop",
+    "url": "https://www.gutenberg.org/ebooks/26150"
+   }
+  ]
+ },
+ {
+  "slug": "wisdom",
+  "name": "Wisdom",
+  "title": "Quotes about wisdom",
+  "photo": "photos/pixabay-elg21-landscape-9263545.jpg",
+  "photo_alt": "A starry night sky above dark hills",
+  "photo_by": "ELG21",
+  "photo_id": "9263545",
+  "search": "wisdom",
+  "intro": "Many of these say that wisdom starts when you see how little you know. Others say it is worth nothing until you use it. Confucius, Seneca and Leonardo da Vinci are among the voices.",
+  "feature": {
+   "text": "Wisdom comes to no one by chance.",
+   "author": "Seneca the Younger",
+   "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+   "url": "https://archive.org/details/fortythousandquo00douguoft"
+  },
+  "sections": [
+   {
+    "title": "Where wisdom comes from",
+    "quotes": [
+     {
+      "text": "Wisdom is the daughter of experience.",
+      "author": "Leonardo da Vinci",
+      "qid": "73218",
+      "aid": "1697"
+     },
+     {
+      "text": "Wisdom can be learned. But it cannot be taught.",
+      "author": "Anthony de Mello",
+      "qid": "72912",
+      "aid": "11900"
+     },
+     {
+      "text": "Wisdom is seldom gained without suffering.",
+      "author": "Arthur Helps",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1916)",
+      "url": "https://archive.org/details/40000Quotations"
+     },
+     {
+      "text": "Even from the deepest sorrow, the patient and thoughtful mind will gather richer wisdom than pleasure ever yielded.",
+      "author": "Samuel Smiles",
+      "work": "Character",
+      "url": "https://www.gutenberg.org/ebooks/2541"
+     },
+     {
+      "text": "No man has all the wisdom in the world; everyone has some.",
+      "author": "E. W. Howe",
+      "qid": "72770",
+      "aid": "2276"
+     },
+     {
+      "text": "Wisdom is the reward you get for a lifetime of listening when you'd have preferred to talk.",
+      "author": "Doug Larson",
+      "qid": "69474",
+      "aid": "305"
+     },
+     {
+      "text": "The wisdom of the greatest minds that have ever lived, is ours for the asking.",
+      "author": "Orison Swett Marden",
+      "work": "The Joys of Living (1913)",
+      "url": "https://archive.org/details/joysofliving00mard"
+     },
+     {
+      "text": "Wisdom is the abstract of the past.",
+      "author": "Oliver Wendell Holmes Sr.",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     }
+    ]
+   },
+   {
+    "title": "Knowing what you do not know",
+    "quotes": [
+     {
+      "text": "To know what we know, and know what we do not know, is wisdom.",
+      "author": "Confucius",
+      "work": "The Sayings of Confucius, translated by Leonard A. Lyall",
+      "url": "https://www.gutenberg.org/ebooks/24055"
+     },
+     {
+      "text": "Wisdom tends to grow in proportion to one's awareness of one's ignorance.",
+      "author": "Anthony de Mello",
+      "qid": "72730",
+      "aid": "11900"
+     },
+     {
+      "text": "Man's chief wisdom consists in being sensible of his follies.",
+      "author": "François de La Rochefoucauld",
+      "work": "Quoted in Treasury of Thought, ed. M. M. Ballou (1881)",
+      "url": "https://archive.org/details/treasuryofthough00ball"
+     },
+     {
+      "text": "Not to know certain things is a great part of wisdom.",
+      "author": "Hugo Grotius",
+      "qid": "72459",
+      "aid": "17338"
+     },
+     {
+      "text": "Understanding the limitations of human beings is the beginning of wisdom.",
+      "author": "Thomas Sowell",
+      "qid": "72492",
+      "aid": "11852"
+     }
+    ]
+   },
+   {
+    "title": "Wisdom in use",
+    "quotes": [
+     {
+      "text": "Wisdom is knowing what to do next; virtue is doing it.",
+      "author": "David Star Jordan",
+      "qid": "69466",
+      "aid": "16607"
+     },
+     {
+      "text": "Nine-tenths of wisdom is being wise in time.",
+      "author": "Theodore Roosevelt",
+      "qid": "72995",
+      "aid": "881"
+     },
+     {
+      "text": "Never mistake knowledge for wisdom. One helps you make a living; the other helps you make a life.",
+      "author": "Sandra Carey",
+      "qid": "40121",
+      "aid": "10949"
+     },
+     {
+      "text": "Wisdom is what we want in an emergency, and wisdom only comes from a level head, a calm, clear brain.",
+      "author": "Orison Swett Marden",
+      "work": "The Miracle of Right Thought (1910)",
+      "url": "https://archive.org/details/cu31924029125495"
+     },
+     {
+      "text": "Good sense, disciplined by experience and inspired by goodness, issues in practical wisdom.",
+      "author": "Samuel Smiles",
+      "work": "Character",
+      "url": "https://www.gutenberg.org/ebooks/2541"
+     },
+     {
+      "text": "Wisdom which is only theoretical and never put into practice, is like a double rose; its color and perfume are delightful, but it withers away and leaves no seed.",
+      "author": "Arthur Schopenhauer",
+      "work": "The Essays of Arthur Schopenhauer; Studies in Pessimism",
+      "url": "https://www.gutenberg.org/ebooks/10732"
+     },
+     {
+      "text": "On one level, wisdom is nothing more than the ability to take your own advice.",
+      "author": "Sam Harris",
+      "qid": "72655",
+      "aid": "17410"
+     },
+     {
+      "text": "Knowledge is the treasure, but judgment the treasurer, of a wise man.",
+      "author": "William Penn",
+      "work": "Fruits of Solitude",
+      "url": "https://archive.org/details/fruitssolitude00pennrich"
+     }
+    ]
+   },
+   {
+    "title": "The wise and the foolish",
+    "quotes": [
+     {
+      "text": "A wise man rules his passions, a fool obeys them.",
+      "author": "Publilius Syrus",
+      "work": "The Moral Sayings of Publius Syrus",
+      "url": "https://archive.org/details/moralsayingspub00lymagoog"
+     },
+     {
+      "text": "Cleverness is not wisdom.",
+      "author": "Euripides",
+      "qid": "11559",
+      "aid": "1934"
+     },
+     {
+      "text": "Never seem wiser, nor more learned, than the people you are with.",
+      "author": "Philip Stanhope, 4th Earl of Chesterfield",
+      "work": "Letters to His Son",
+      "url": "https://www.gutenberg.org/ebooks/3361"
+     },
+     {
+      "text": "Wisdom is the repose of the mind.",
+      "author": "Johann Kaspar Lavater",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "Wisdom is the lamp of love, and love is the oil of the lamp.",
+      "author": "Maurice Maeterlinck",
+      "work": "Wisdom and Destiny",
+      "url": "https://www.gutenberg.org/ebooks/4349"
+     }
+    ]
+   }
+  ],
+  "proverbs": [
+   {
+    "text": "Nobody so wise but has a little folly to spare.",
+    "author": "German Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "A wise man will learn something even from the words of a fool.",
+    "author": "Chinese Proverb",
+    "work": "A Collection of Chinese Proverbs, W. Scarborough (1875)",
+    "url": "https://archive.org/details/collectionofchin00scar"
+   },
+   {
+    "text": "In every head is some wisdom.",
+    "author": "Arab Proverb",
+    "work": "Arabic Proverbs, J. L. Burckhardt (1875)",
+    "url": "https://archive.org/details/arabicproverbsor00burc"
+   },
+   {
+    "text": "A wise man accepts advice.",
+    "author": "Irish Proverb",
+    "work": "A Miscellany of Irish Proverbs, T. F. O'Rahilly (1922)",
+    "url": "https://archive.org/details/miscellanyofiris00orah"
+   },
+   {
+    "text": "A wise man does at first what a fool must do at last.",
+    "author": "Italian Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "The most learned are not the wisest.",
+    "author": "Dutch Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Everyone is wise until he speaks.",
+    "author": "Irish Proverb",
+    "work": "A Miscellany of Irish Proverbs, T. F. O'Rahilly (1922)",
+    "url": "https://archive.org/details/miscellanyofiris00orah"
+   }
+  ]
+ },
+ {
+  "slug": "leadership",
+  "name": "Leadership",
+  "title": "Quotes about leadership",
+  "photo": "photos/pixabay-teefarm-mountains-1645078.jpg",
+  "photo_alt": "Mountains above a blue lake",
+  "photo_by": "Teefarm",
+  "photo_id": "1645078",
+  "search": "leadership",
+  "intro": "For anyone who runs a team, a class, a family or a business. The strongest ideas here are plain ones: set the example, care about the people, and help them grow.",
+  "feature": {
+   "text": "I start with the premise that the function of leadership is to produce more leaders, not more followers.",
+   "author": "Ralph Nader",
+   "qid": "25521",
+   "aid": "3074"
+  },
+  "sections": [
+   {
+    "title": "What leadership is",
+    "quotes": [
+     {
+      "text": "Leadership is the capacity and will to rally men and women to a common purpose and the character which inspires confidence.",
+      "author": "Bernard Montgomery",
+      "qid": "73179",
+      "aid": "17537"
+     },
+     {
+      "text": "Leadership is the capacity to translate vision into reality.",
+      "author": "Warren Bennis",
+      "qid": "72503",
+      "aid": "15785"
+     },
+     {
+      "text": "Leadership is the art of getting someone else to do something you want done because he wants to do it.",
+      "author": "Dwight D. Eisenhower",
+      "qid": "75000",
+      "aid": "990"
+     },
+     {
+      "text": "Leadership is not a function of position, it is a function of behavior.",
+      "author": "Kent Thiry",
+      "qid": "72475",
+      "aid": "17344"
+     },
+     {
+      "text": "Authority is a poor substitute for leadership.",
+      "author": "John Luther",
+      "qid": "8246",
+      "aid": "2789"
+     },
+     {
+      "text": "True leadership is the art of changing a group from what it is to what it ought to be.",
+      "author": "Virginia Allan",
+      "qid": "63555",
+      "aid": "15371"
+     },
+     {
+      "text": "You don't have to hold a position in order to be a leader.",
+      "author": "Anthony J. D'Angelo",
+      "qid": "70811",
+      "aid": "1751"
+     }
+    ]
+   },
+   {
+    "title": "Leading with character",
+    "quotes": [
+     {
+      "text": "The first quality of a leader of people – always the first quality – is a devotion to truth.",
+      "author": "Leon MacLaren",
+      "qid": "73320",
+      "aid": "17578"
+     },
+     {
+      "text": "You must love those you lead before you can be an effective leader. You can certainly command without that sense of commitment, but you cannot lead without it.",
+      "author": "Eric Shinseki",
+      "qid": "72727",
+      "aid": "17435"
+     },
+     {
+      "text": "Absolute identity with one's cause is the first and great condition of successful leadership.",
+      "author": "Woodrow Wilson",
+      "qid": "74446",
+      "aid": "402"
+     },
+     {
+      "text": "Leadership should be born out of the understanding of the needs of those who would be affected by it.",
+      "author": "Marian Anderson",
+      "qid": "34936",
+      "aid": "9809"
+     },
+     {
+      "text": "A man who is at the mercy of his disposition can never be a leader, a power among men.",
+      "author": "Orison Swett Marden",
+      "work": "The Miracle of Right Thought (1910)",
+      "url": "https://archive.org/details/cu31924029125495"
+     },
+     {
+      "text": "Forethought and prudence are the proper qualities of a leader.",
+      "author": "Tacitus",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "Example is the best lesson there is.",
+      "author": "Eleanor Roosevelt",
+      "qid": "75054",
+      "aid": "2400"
+     }
+    ]
+   },
+   {
+    "title": "Bringing out the best in people",
+    "quotes": [
+     {
+      "text": "The task of leadership is not to put greatness into humanity, but to elicit it, for the greatness is already there.",
+      "author": "John Buchan",
+      "qid": "72791",
+      "aid": "1973"
+     },
+     {
+      "text": "Perhaps the ultimate test of a leader is not what you are able to do in the here and now—but instead what continues to grow long after you're gone.",
+      "author": "Tom Rath",
+      "qid": "73146",
+      "aid": "17528"
+     },
+     {
+      "text": "Organizations exist only to serve. Leaders exist only to serve.",
+      "author": "Tom Peters",
+      "qid": "74833",
+      "aid": "17463"
+     },
+     {
+      "text": "The ear of the leader must ring with the voices of the people.",
+      "author": "Woodrow Wilson",
+      "qid": "73723",
+      "aid": "402"
+     },
+     {
+      "text": "What defines a leader is his preoccupation with the future. In his head he carries a vivid image of what the future could be, and this image drives him on.",
+      "author": "Marcus Buckingham",
+      "qid": "73169",
+      "aid": "17364"
+     },
+     {
+      "text": "Great leaders are almost always great simplifiers, who can cut through argument, debate and doubt, to offer a solution everybody can understand.",
+      "author": "Colin Powell",
+      "qid": "73044",
+      "aid": "1108"
+     }
+    ]
+   },
+   {
+    "title": "Courage to lead",
+    "quotes": [
+     {
+      "text": "A leader must have the courage to act against an expert's advice.",
+      "author": "James Callaghan",
+      "qid": "73948",
+      "aid": "17751"
+     },
+     {
+      "text": "Great leaders are formed only by taking on great challenges.",
+      "author": "Garry Kasparov",
+      "qid": "72717",
+      "aid": "17432"
+     },
+     {
+      "text": "You cannot be a leader, and ask other people to follow you, unless you know how to follow, too.",
+      "author": "Sam Rayburn",
+      "qid": "72500",
+      "aid": "2324"
+     },
+     {
+      "text": "It is the strong and courageous men who lead and guide and rule the world.",
+      "author": "Samuel Smiles",
+      "work": "Character",
+      "url": "https://www.gutenberg.org/ebooks/2541"
+     }
+    ]
+   }
+  ],
+  "proverbs": [
+   {
+    "text": "Good leading makes good following.",
+    "author": "Dutch Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "His words command general assent whose conduct is upright and unwavering.",
+    "author": "Chinese Proverb",
+    "work": "A Collection of Chinese Proverbs, W. Scarborough (1875)",
+    "url": "https://archive.org/details/collectionofchin00scar"
+   },
+   {
+    "text": "One blind man leads another into the ditch.",
+    "author": "French Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "He who strives to do, does more than he who has the power.",
+    "author": "Spanish Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   }
+  ]
+ },
+ {
+  "slug": "time",
+  "name": "Time",
+  "title": "Quotes about time",
+  "photo": "photos/pixabay-nickype-snow-7646952.jpg",
+  "photo_alt": "A snowy road beside frosted trees",
+  "photo_by": "nickype",
+  "photo_id": "7646952",
+  "search": "time",
+  "intro": "Everyone gets the same hours. Benjamin Franklin, Samuel Johnson, Goethe and others write about spending them well, and about knowing when to slow down.",
+  "feature": {
+   "text": "Time is not measured by the passing of years but by what one does, what one feels, and what one achieves.",
+   "author": "Jawaharlal Nehru",
+   "qid": "72742",
+   "aid": "3654"
+  },
+  "sections": [
+   {
+    "title": "Using time well",
+    "quotes": [
+     {
+      "text": "Time is the coin of your life. You spend it. Do not allow others to spend it for you.",
+      "author": "Carl Sandburg",
+      "qid": "73579",
+      "aid": "193"
+     },
+     {
+      "text": "It is only by making much of our minutes, that we can make much of our days and years.",
+      "author": "Julius Charles Hare",
+      "work": "Guesses at Truth",
+      "url": "https://archive.org/details/guessesattruth00harerich"
+     },
+     {
+      "text": "You don’t find time for important things, you make it.",
+      "author": "Randy Pausch",
+      "qid": "73849",
+      "aid": "17426"
+     },
+     {
+      "text": "You will never find time for anything. If you want time, you must make it.",
+      "author": "Charles Buxton",
+      "qid": "73674",
+      "aid": "17094"
+     },
+     {
+      "text": "Know the true value of time; snatch, seize, and enjoy every moment of it.",
+      "author": "Philip Stanhope, 4th Earl of Chesterfield",
+      "work": "Letters to His Son",
+      "url": "https://www.gutenberg.org/ebooks/3361"
+     },
+     {
+      "text": "Lose no time; be always employ'd in something useful; cut off all unnecessary actions.",
+      "author": "Benjamin Franklin",
+      "work": "The Autobiography of Benjamin Franklin",
+      "url": "https://www.gutenberg.org/ebooks/148"
+     },
+     {
+      "text": "Order is the best manager of time; for unless work is properly arranged, Time is lost; and, once lost, it is gone for ever.",
+      "author": "Samuel Smiles",
+      "work": "Thrift",
+      "url": "https://www.gutenberg.org/ebooks/14418"
+     },
+     {
+      "text": "Time works for you only if you work.",
+      "author": "B. C. Forbes",
+      "work": "Forbes Epigrams (1922)",
+      "url": "https://archive.org/details/in.ernet.dli.2015.87797"
+     },
+     {
+      "text": "Most of us manage somehow to find time for the things we love.",
+      "author": "Orison Swett Marden",
+      "work": "Pushing to the Front",
+      "url": "https://www.gutenberg.org/ebooks/21291"
+     }
+    ]
+   },
+   {
+    "title": "The present moment",
+    "quotes": [
+     {
+      "text": "Be always resolute with the present hour. Every moment is of infinite value; for it is the representative of eternity.",
+      "author": "Johann Wolfgang von Goethe",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "How you use today determines how tomorrow will use you.",
+      "author": "B. C. Forbes",
+      "work": "Forbes Epigrams (1922)",
+      "url": "https://archive.org/details/in.ernet.dli.2015.87797"
+     },
+     {
+      "text": "Let us love the passing hour, let us hurry up and enjoy our time.",
+      "author": "Alphonse de Lamartine",
+      "qid": "73347",
+      "aid": "13868"
+     },
+     {
+      "text": "Time indeed, is a sacred gift, and each day is a little life.",
+      "author": "John Lubbock, 1st Baron Avebury",
+      "work": "The Pleasures of Life",
+      "url": "https://www.gutenberg.org/ebooks/7952"
+     },
+     {
+      "text": "The happier the time, the quicker it passes.",
+      "author": "Pliny the Younger",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "The supply of time is truly a daily miracle, an affair genuinely astonishing when one examines it.",
+      "author": "Arnold Bennett",
+      "work": "How to Live on 24 Hours a Day",
+      "url": "https://www.gutenberg.org/ebooks/2274"
+     }
+    ]
+   },
+   {
+    "title": "What time does",
+    "quotes": [
+     {
+      "text": "Time is the greatest of innovators.",
+      "author": "Francis Bacon",
+      "work": "Quoted in Treasury of Thought, ed. M. M. Ballou (1881)",
+      "url": "https://archive.org/details/treasuryofthough00ball"
+     },
+     {
+      "text": "Time is in us and we are in time. It changes us and we change it.",
+      "author": "Vasil Levski",
+      "qid": "73483",
+      "aid": "17628"
+     },
+     {
+      "text": "The stream of time sweeps away errors, and leaves the truth for the inheritance of humanity.",
+      "author": "Georg Brandes",
+      "qid": "74293",
+      "aid": "13377"
+     },
+     {
+      "text": "Time is the great physician.",
+      "author": "Benjamin Disraeli",
+      "qid": "74465",
+      "aid": "1369"
+     },
+     {
+      "text": "Time is still the best critic, and patience the best teacher.",
+      "author": "Frédéric Chopin",
+      "qid": "72375",
+      "aid": "17309"
+     },
+     {
+      "text": "Truth is the daughter of Time.",
+      "author": "Giuseppe Mazzini",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "Time is a great ocean which, like the other ocean, overflows with our remains.",
+      "author": "Alphonse de Lamartine",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     }
+    ]
+   },
+   {
+    "title": "Lost time",
+    "quotes": [
+     {
+      "text": "Lost time is never found again.",
+      "author": "John Hill Aughey",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "Life, however short, is made still shorter by waste of time.",
+      "author": "Samuel Johnson",
+      "work": "Quoted in A Treasury of Thought, ed. M. M. Ballou (1899)",
+      "url": "https://archive.org/details/treasuryofthoughball"
+     },
+     {
+      "text": "Time is all you have and you may find one day that you have less than you think.",
+      "author": "Randy Pausch",
+      "qid": "73788",
+      "aid": "17426"
+     },
+     {
+      "text": "Want of time is no excuse for idleness.",
+      "author": "John Lubbock, 1st Baron Avebury",
+      "work": "The Pleasures of Life",
+      "url": "https://www.gutenberg.org/ebooks/7952"
+     },
+     {
+      "text": "Remember always thine end, and how the time which is lost returneth not.",
+      "author": "Thomas à Kempis",
+      "work": "The Imitation of Christ, translated by William Benham",
+      "url": "https://www.gutenberg.org/ebooks/1653"
+     }
+    ]
+   }
+  ],
+  "proverbs": [
+   {
+    "text": "Good things require time.",
+    "author": "Dutch Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Time is the best counsellor.",
+    "author": "German Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Time covers and discovers everything.",
+    "author": "German Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Money is not gained by losing time.",
+    "author": "Portuguese Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Time is the herald of truth.",
+    "author": "German Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "He that does his turn in time sits half idle.",
+    "author": "Scottish Proverb",
+    "work": "The Proverbs of Scotland, A. Hislop",
+    "url": "https://www.gutenberg.org/ebooks/26150"
+   },
+   {
+    "text": "Who has time yet waits for time, comes to a time of repentance.",
+    "author": "Spanish Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   }
+  ]
+ },
+ {
+  "slug": "faith",
+  "name": "Faith",
+  "title": "Quotes about faith",
+  "photo": "photos/pixabay-chiemseherin-konigssee-7276585.jpg",
+  "photo_alt": "Clouds between two green mountains",
+  "photo_by": "ChiemSeherin",
+  "photo_id": "7276585",
+  "search": "faith",
+  "intro": "Faith in God, faith in other people, and faith in yourself. These come from believers and doubters, and many of them say faith takes courage.",
+  "feature": {
+   "text": "Faith is the bird that feels the light and sings when the dawn is still dark.",
+   "author": "Rabindranath Tagore",
+   "work": "Fireflies (1928)",
+   "url": "https://archive.org/details/fireflies0000unse"
+  },
+  "sections": [
+   {
+    "title": "What faith is",
+    "quotes": [
+     {
+      "text": "Faith is not a certainty. Faith is the courage to live with uncertainty.",
+      "author": "Jonathan Sacks",
+      "qid": "72886",
+      "aid": "17468"
+     },
+     {
+      "text": "Faith is nothing else than reason grown courageous—reason raised to its highest power, expanded to its widest vision.",
+      "author": "L. P. Jacks",
+      "qid": "73276",
+      "aid": "17557"
+     },
+     {
+      "text": "Every life is a profession of faith, and exercises an inevitable and silent propaganda.",
+      "author": "Henri-Frédéric Amiel",
+      "work": "Amiel's Journal",
+      "url": "https://www.gutenberg.org/ebooks/8545"
+     },
+     {
+      "text": "We cannot live or think at all without some degree of faith.",
+      "author": "William James",
+      "work": "The Will to Believe and Other Essays in Popular Philosophy",
+      "url": "https://www.gutenberg.org/ebooks/26659"
+     },
+     {
+      "text": "Faith is stepping out into the unknown with nothing to guide us but a hand just beyond our grasp.",
+      "author": "Frederick Buechner",
+      "qid": "74907",
+      "aid": "13610"
+     },
+     {
+      "text": "It is so much easier, for the average person, to have fear than faith; so faith is an effort of the will.",
+      "author": "Florence Scovel Shinn",
+      "work": "The Game of Life and How to Play It (1925)",
+      "url": "https://archive.org/details/gameoflifehowtop00shin"
+     },
+     {
+      "text": "Faith is a certitude without proofs.",
+      "author": "Henri-Frédéric Amiel",
+      "work": "Amiel's Journal",
+      "url": "https://www.gutenberg.org/ebooks/8545"
+     }
+    ]
+   },
+   {
+    "title": "Faith and courage",
+    "quotes": [
+     {
+      "text": "Every sort of energy and endurance, of courage and capacity for handling life's evils, is set free in those who have religious faith.",
+      "author": "William James",
+      "work": "The Will to Believe and Other Essays in Popular Philosophy",
+      "url": "https://www.gutenberg.org/ebooks/26659"
+     },
+     {
+      "text": "To save the world requires faith and courage: faith in reason, and courage to proclaim what reason shows to be true.",
+      "author": "Bertrand Russell",
+      "qid": "72796",
+      "aid": "1043"
+     },
+     {
+      "text": "It takes vision and courage to create—it takes faith and courage to prove.",
+      "author": "Owen D. Young",
+      "qid": "32535",
+      "aid": "8614"
+     },
+     {
+      "text": "Faith is an oasis in the heart which will never be reached by the caravan of thinking.",
+      "author": "Kahlil Gibran",
+      "work": "Sand and Foam (1926)",
+      "url": "https://archive.org/details/sandfoambookofap00gibr"
+     },
+     {
+      "text": "Hope looks for unqualified success; but Faith counts certainly on failure, and takes honourable defeat to be a form of victory.",
+      "author": "Robert Louis Stevenson",
+      "work": "Virginibus Puerisque",
+      "url": "https://www.gutenberg.org/ebooks/386"
+     },
+     {
+      "text": "Whether we realize it or not, we are never stronger than our faith, we never undertake anything greater than our self-confidence dictates.",
+      "author": "Orison Swett Marden",
+      "work": "The Miracle of Right Thought (1910)",
+      "url": "https://archive.org/details/cu31924029125495"
+     }
+    ]
+   },
+   {
+    "title": "Trusting others",
+    "quotes": [
+     {
+      "text": "The way to learn whether a person is trustworthy is to trust him.",
+      "author": "Ernest Hemingway",
+      "qid": "74872",
+      "aid": "1628"
+     },
+     {
+      "text": "It is always better to trust than to doubt.",
+      "author": "Harriet Jacobs",
+      "work": "Incidents in the Life of a Slave Girl",
+      "url": "https://www.gutenberg.org/ebooks/11030"
+     },
+     {
+      "text": "When we trust our brother, whom we have seen, we are learning to trust God, whom we have not seen.",
+      "author": "James Freeman Clarke",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "You can trust any man whose heart is right.",
+      "author": "Ralph Waldo Trine",
+      "work": "The Higher Powers of Mind and Spirit",
+      "url": "https://www.gutenberg.org/ebooks/28163"
+     },
+     {
+      "text": "The soul and spirit that animates and keeps up society is mutual trust.",
+      "author": "Robert South",
+      "work": "Quoted in A Dictionary of Thoughts, ed. Tryon Edwards (1908)",
+      "url": "https://archive.org/details/dictionaryofthou007549mbp"
+     },
+     {
+      "text": "One of the key ingredients of coexistence and successful cooperation is trust.",
+      "author": "Nayef Al-Rodhan",
+      "qid": "73440",
+      "aid": "17618"
+     },
+     {
+      "text": "Only the person who has faith in himself is able to be faithful to others.",
+      "author": "Erich Fromm",
+      "qid": "74335",
+      "aid": "2663"
+     }
+    ]
+   },
+   {
+    "title": "Believing in yourself",
+    "quotes": [
+     {
+      "text": "Faith in yourself and faith in humanity is faith in God.",
+      "author": "Elbert Hubbard",
+      "work": "The Roycroft Dictionary and Book of Epigrams (1923)",
+      "url": "https://archive.org/details/roycroftdictiona00hubb"
+     },
+     {
+      "text": "Faith is the great leader in every achievement.",
+      "author": "Orison Swett Marden",
+      "work": "The Miracle of Right Thought (1910)",
+      "url": "https://archive.org/details/cu31924029125495"
+     },
+     {
+      "text": "Faith in one's own faculties, faith in one's own motives, faith in one's own processes and ends, is essential not only to leadership but to all positive influence in the world.",
+      "author": "Josiah Gilbert Holland",
+      "work": "Plain Talks on Familiar Subjects (1881)",
+      "url": "https://archive.org/details/plaintalksonfami00holluoft"
+     },
+     {
+      "text": "If you think you can win, you can win. Faith is necessary to victory.",
+      "author": "William Hazlitt",
+      "qid": "72757",
+      "aid": "638"
+     },
+     {
+      "text": "An unaspiring person believes according to what he achieves. An aspiring person achieves according to what he believes.",
+      "author": "Sri Chinmoy",
+      "qid": "75314",
+      "aid": "16104"
+     },
+     {
+      "text": "He who has no faith in himself can never have faith in God.",
+      "author": "Swami Vivekananda",
+      "work": "Speeches and Writings of Swami Vivekananda (1899)",
+      "url": "https://archive.org/details/speecheswritings00viveuoft"
+     }
+    ]
+   }
+  ],
+  "proverbs": [
+   {
+    "text": "Love and faith are seen in works.",
+    "author": "Spanish Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Love demands faith, and faith firmness.",
+    "author": "Italian Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "He who is not faithful in little things, will not be so in great ones.",
+    "author": "Tamil Proverb",
+    "work": "A Classified Collection of Tamil Proverbs, H. Jensen (1897)",
+    "url": "https://archive.org/details/classifiedcollec00jensiala"
+   },
+   {
+    "text": "God helps those who help themselves.",
+    "author": "German Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Help yourself and God will help you.",
+    "author": "Dutch Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "The fewer the words, the better the prayer.",
+    "author": "German Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   }
+  ]
+ },
+ {
+  "slug": "strength",
+  "name": "Strength",
+  "title": "Quotes about strength",
+  "photo": "photos/pixabay-lecreusois-cascade-7152189.jpg",
+  "photo_alt": "A waterfall over rocks",
+  "photo_by": "lecreusois",
+  "photo_id": "7152189",
+  "search": "strength",
+  "intro": "Strength in these quotes is mostly what is left after trouble. Laozi, Marcus Aurelius, Horace and Thomas à Kempis all say hard times show it, and often make it.",
+  "feature": {
+   "text": "He who overcomes others is strong; he who overcomes himself is mighty.",
+   "author": "Laozi",
+   "work": "The Tao Teh King, translated by James Legge",
+   "url": "https://www.gutenberg.org/ebooks/216"
+  },
+  "sections": [
+   {
+    "title": "Strength inside",
+    "quotes": [
+     {
+      "text": "You have power over your mind—not outside events. Realize this, and you will find strength.",
+      "author": "Marcus Aurelius",
+      "qid": "73805",
+      "aid": "301"
+     },
+     {
+      "text": "We have more strength than will; and it is often merely for an excuse we say things are impossible.",
+      "author": "François de La Rochefoucauld",
+      "work": "Reflections; or Sentences and Moral Maxims",
+      "url": "https://www.gutenberg.org/ebooks/9105"
+     },
+     {
+      "text": "Men do not lack strength; they lack the will to concentrate and act.",
+      "author": "Elbert Hubbard",
+      "work": "The Roycroft Dictionary and Book of Epigrams (1923)",
+      "url": "https://archive.org/details/roycroftdictiona00hubb"
+     },
+     {
+      "text": "The strength of a man's virtue must not be measured by his efforts, but by his ordinary life.",
+      "author": "Blaise Pascal",
+      "work": "Pascal's Pensées",
+      "url": "https://www.gutenberg.org/ebooks/18269"
+     },
+     {
+      "text": "In the same degree in which a man's mind is nearer to freedom from all passion, in the same degree also is it nearer to strength.",
+      "author": "Marcus Aurelius",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "Calmness is the crown of self-control.",
+      "author": "William George Jordan",
+      "work": "The Majesty of Calmness",
+      "url": "https://archive.org/details/mjcmn10"
+     },
+     {
+      "text": "Get your motives, your principles, your ambitions right, and nothing can utterly daunt you. Inward strength will succor and sustain you.",
+      "author": "B. C. Forbes",
+      "work": "Forbes Epigrams (1922)",
+      "url": "https://archive.org/details/in.ernet.dli.2015.87797"
+     },
+     {
+      "text": "It is the development of self-reliance that gives strength and confidence.",
+      "author": "Orison Swett Marden",
+      "work": "Self-Investment (1911)",
+      "url": "https://archive.org/details/in.ernet.dli.2015.87756"
+     }
+    ]
+   },
+   {
+    "title": "What hard times teach",
+    "quotes": [
+     {
+      "text": "Adversity reveals genius, prosperity conceals it.",
+      "author": "Horace",
+      "qid": "4492",
+      "aid": "959"
+     },
+     {
+      "text": "Adversity has the effect of eliciting talents, which in prosperous circumstances would have lain dormant.",
+      "author": "Horace",
+      "qid": "4487",
+      "aid": "959"
+     },
+     {
+      "text": "He knows not his own strength that hath not met adversity.",
+      "author": "Ben Jonson",
+      "qid": "20294",
+      "aid": "2218"
+     },
+     {
+      "text": "How much strength each man hath is best proved by occasions of adversity; for such occasions do not make a man frail, but show of what temper he is.",
+      "author": "Thomas à Kempis",
+      "work": "The Imitation of Christ, translated by William Benham",
+      "url": "https://www.gutenberg.org/ebooks/1653"
+     },
+     {
+      "text": "Adversity has ever been considered the state in which a man most easily becomes acquainted with himself.",
+      "author": "Samuel Johnson",
+      "qid": "4486",
+      "aid": "433"
+     },
+     {
+      "text": "Things which never could have made a man happy, develop a power to make him strong.",
+      "author": "Phillips Brooks",
+      "work": "Good Cheer for a Year (1896)",
+      "url": "https://archive.org/details/goodcheerforyear00brooiala"
+     },
+     {
+      "text": "It takes facing obstacles to grow strong enough to overcome them.",
+      "author": "Daniel Dae Kim",
+      "qid": "73141",
+      "aid": "17527"
+     },
+     {
+      "text": "Adversity is sometimes hard upon a man; but for one man who can stand prosperity, there are a hundred that will stand adversity.",
+      "author": "Thomas Carlyle",
+      "qid": "72629",
+      "aid": "634"
+     }
+    ]
+   },
+   {
+    "title": "Growing stronger",
+    "quotes": [
+     {
+      "text": "Strength grows out of exercise, exercise out of obstacles.",
+      "author": "Joseph Joubert",
+      "work": "Pensées",
+      "url": "https://archive.org/details/india.history.resource.84836"
+     },
+     {
+      "text": "Good actions give strength to ourselves, and inspire good actions in others.",
+      "author": "Samuel Smiles",
+      "qid": "72355",
+      "aid": "5979"
+     },
+     {
+      "text": "In your struggle you will develop strength, you will find sunshine and air, growth and life.",
+      "author": "Orison Swett Marden",
+      "work": "The Victorious Attitude",
+      "url": "https://www.gutenberg.org/ebooks/41901"
+     },
+     {
+      "text": "Courage begets strength, fear begets weakness.",
+      "author": "Ralph Waldo Trine",
+      "work": "In Tune with the Infinite",
+      "url": "https://www.gutenberg.org/ebooks/23559"
+     },
+     {
+      "text": "We are to win strength by struggle, and to have our love of that which is good developed side by side with our hatred of that which is bad.",
+      "author": "Josiah Gilbert Holland",
+      "work": "Gold-Foil, Hammered from Popular Proverbs (1882)",
+      "url": "https://archive.org/details/goldfoilhammere00holluoft"
+     },
+     {
+      "text": "The true purpose of the strong is to promote greater strength in the weak, and not to keep the weak in that state where they are at the mercy of the strong.",
+      "author": "Christian D. Larson",
+      "qid": "72898",
+      "aid": "17475"
+     },
+     {
+      "text": "Consciousness of our strength increases it.",
+      "author": "Luc de Clapiers, marquis de Vauvenargues",
+      "work": "Reflections and Maxims, tr. Elizabeth Lee (1903)",
+      "url": "https://archive.org/details/cu31924027288921"
+     }
+    ]
+   },
+   {
+    "title": "Endurance",
+    "quotes": [
+     {
+      "text": "Endurance is nobler than strength, and patience than beauty.",
+      "author": "John Ruskin",
+      "qid": "73290",
+      "aid": "13681"
+     },
+     {
+      "text": "By flight alone we cannot overcome, but by endurance and true humility we are made stronger than all our enemies.",
+      "author": "Thomas à Kempis",
+      "work": "The Imitation of Christ, translated by William Benham",
+      "url": "https://www.gutenberg.org/ebooks/1653"
+     },
+     {
+      "text": "There are two kinds of weakness, that which breaks and that which bends.",
+      "author": "James Russell Lowell",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "It is not the strength, but the duration of great sentiments that makes great men.",
+      "author": "Friedrich Nietzsche",
+      "work": "Beyond Good and Evil",
+      "url": "https://www.gutenberg.org/ebooks/4363"
+     }
+    ]
+   }
+  ],
+  "proverbs": [
+   {
+    "text": "He who does not tire, tires adversity.",
+    "author": "French Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "You must be strong to pull a rope against a stronger.",
+    "author": "Danish Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "One may give way to another, and bear with his bluster; not from weakness but for self-control.",
+    "author": "Chinese Proverb",
+    "work": "A Collection of Chinese Proverbs, W. Scarborough (1875)",
+    "url": "https://archive.org/details/collectionofchin00scar"
+   },
+   {
+    "text": "Better suffer for truth, than prosper by falsehood.",
+    "author": "Danish Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   }
+  ]
+ },
+ {
+  "slug": "gratitude",
+  "name": "Gratitude",
+  "title": "Quotes about gratitude",
+  "photo": "photos/pixabay-leonhard_niederwimmer-muhlviertel-7544316.jpg",
+  "photo_alt": "Morning mist over green fields",
+  "photo_by": "Leonhard_Niederwimmer",
+  "photo_id": "7544316",
+  "search": "gratitude",
+  "intro": "Good for a thank-you note, a birthday, or the end of a long day. Cicero called gratitude the parent of all the virtues, and Karl Barth found joy in it.",
+  "feature": {
+   "text": "Some people are always grumbling because roses have thorns. I am thankful thorns have roses.",
+   "author": "Alphonse Karr",
+   "qid": "50301",
+   "aid": "3211"
+  },
+  "sections": [
+   {
+    "title": "Why gratitude matters",
+    "quotes": [
+     {
+      "text": "Gratitude is not only the greatest of virtues, but the parent of all the others.",
+      "author": "Cicero",
+      "qid": "19270",
+      "aid": "953"
+     },
+     {
+      "text": "Gratitude looks to the past and love to the present; fear, avarice, lust, and ambition look ahead.",
+      "author": "C. S. Lewis",
+      "qid": "72495",
+      "aid": "1436"
+     },
+     {
+      "text": "Joy is the simplest form of gratitude.",
+      "author": "Karl Barth",
+      "qid": "74690",
+      "aid": "4995"
+     },
+     {
+      "text": "Gratitude is a fruit of great cultivation; you do not find it among gross people.",
+      "author": "Samuel Johnson",
+      "qid": "73920",
+      "aid": "433"
+     },
+     {
+      "text": "Human beings cannot grow without feeling gratitude. Gratitude towards things is an attitude which fosters growth.",
+      "author": "Koichi Tohei",
+      "qid": "72557",
+      "aid": "17379"
+     },
+     {
+      "text": "The greatest antidepressant is gratitude.",
+      "author": "Steve Maraboli",
+      "qid": "72406",
+      "aid": "17259"
+     },
+     {
+      "text": "Gratitude fills us with rejoicing, for it so rarely finds frank expression; delicacy of feeling warms our hearts.",
+      "author": "Stefan Zweig",
+      "qid": "73971",
+      "aid": "17255"
+     }
+    ]
+   },
+   {
+    "title": "Being thankful each day",
+    "quotes": [
+     {
+      "text": "Think gratefully of the good things you have, and be cheerful.",
+      "author": "Orison Swett Marden",
+      "work": "The Joys of Living (1913)",
+      "url": "https://archive.org/details/joysofliving00mard"
+     },
+     {
+      "text": "For all that has been—Thanks. For all that shall be—Yes.",
+      "author": "Dag Hammarskjöld",
+      "qid": "74584",
+      "aid": "17565"
+     },
+     {
+      "text": "Think how much we have to be thankful for.",
+      "author": "John Lubbock, 1st Baron Avebury",
+      "work": "The Pleasures of Life",
+      "url": "https://www.gutenberg.org/ebooks/7952"
+     },
+     {
+      "text": "For me, every hour is grace. And I feel gratitude in my heart each time I can meet someone and look at his or her smile.",
+      "author": "Elie Wiesel",
+      "qid": "74917",
+      "aid": "7509"
+     },
+     {
+      "text": "Let us be thankful for health and competence, and, above all, for a quiet conscience.",
+      "author": "Izaak Walton",
+      "work": "Quoted in Treasury of Thought, ed. M. M. Ballou (1881)",
+      "url": "https://archive.org/details/treasuryofthough00ball"
+     },
+     {
+      "text": "Breath is the finest gift of nature. Be grateful for this wonderful gift.",
+      "author": "Amit Ray",
+      "qid": "74538",
+      "aid": "17294"
+     },
+     {
+      "text": "You must be thankful that life is great and not little.",
+      "author": "Phillips Brooks",
+      "work": "Perennials (1898)",
+      "url": "https://archive.org/details/perennialsselect00broo"
+     }
+    ]
+   },
+   {
+    "title": "Saying thank you",
+    "quotes": [
+     {
+      "text": "Let us be grateful to people who make us happy: they are the charming gardeners who make our souls blossom.",
+      "author": "Marcel Proust",
+      "qid": "35218",
+      "aid": "1940"
+     },
+     {
+      "text": "Courtesies of a small and trivial character are the ones which strike deepest in the grateful and appreciating heart.",
+      "author": "Henry Clay",
+      "qid": "12379",
+      "aid": "3898"
+     },
+     {
+      "text": "To receive honestly is the best thanks for a good thing.",
+      "author": "George Macdonald",
+      "qid": "74215",
+      "aid": "5349"
+     },
+     {
+      "text": "A benefit gives perpetual joy to a grateful man, but pleases an ungrateful one only for a moment.",
+      "author": "Seneca the Younger",
+      "work": "L. Annaeus Seneca On Benefits",
+      "url": "https://www.gutenberg.org/ebooks/3794"
+     },
+     {
+      "text": "Gratitude for a favor is sufficient interest therefor.",
+      "author": "Publilius Syrus",
+      "work": "The Moral Sayings of Publius Syrus",
+      "url": "https://archive.org/details/moralsayingspub00lymagoog"
+     },
+     {
+      "text": "He who intends to be grateful, let him think how he shall repay a kindness while he is receiving it.",
+      "author": "Seneca the Younger",
+      "work": "L. Annaeus Seneca On Benefits",
+      "url": "https://www.gutenberg.org/ebooks/3794"
+     },
+     {
+      "text": "Gratitude is something of which none of us can give too much. For on the smiles, the thanks we give, our little gestures of appreciation, our neighbors build up their philosophy of life.",
+      "author": "A. J. Cronin",
+      "qid": "19271",
+      "aid": "5652"
+     }
+    ]
+   },
+   {
+    "title": "Thankful in hard times",
+    "quotes": [
+     {
+      "text": "I am grateful for all my problems. As each of them was overcome I became stronger and more able to meet those yet to come. I grew on all my difficulties.",
+      "author": "J. C. Penney",
+      "qid": "22957",
+      "aid": "6484"
+     },
+     {
+      "text": "No one is as capable of gratitude as one who has emerged from the kingdom of night.",
+      "author": "Elie Wiesel",
+      "qid": "72325",
+      "aid": "7509"
+     },
+     {
+      "text": "Never say in grief you are sorry he's gone. Rather, say in thankfulness you are grateful he was here.",
+      "author": "Ted Kennedy",
+      "qid": "73370",
+      "aid": "17595"
+     },
+     {
+      "text": "The antidote for self-pity and negative thinking is gratitude.",
+      "author": "Jay Samit",
+      "qid": "72334",
+      "aid": "17251"
+     }
+    ]
+   }
+  ],
+  "proverbs": [
+   {
+    "text": "Gratitude preserves auld friendships and begets new.",
+    "author": "Scottish Proverb",
+    "work": "The Proverbs of Scotland, A. Hislop",
+    "url": "https://www.gutenberg.org/ebooks/26150"
+   },
+   {
+    "text": "He who is grateful has nothing to blush for.",
+    "author": "Chinese Proverb",
+    "work": "A Collection of Chinese Proverbs, W. Scarborough (1875)",
+    "url": "https://archive.org/details/collectionofchin00scar"
+   },
+   {
+    "text": "In the evening one may praise the day.",
+    "author": "German Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "He that gives little, gives heartily.",
+    "author": "Turkish Proverb",
+    "work": "Turkish Proverbs (1873)",
+    "url": "https://archive.org/details/turkishproverbs00provgoog"
+   }
+  ]
+ },
+ {
+  "slug": "change",
+  "name": "Change",
+  "title": "Quotes about change",
+  "photo": "photos/pixabay-fotoblend-feather-7452555.jpg",
+  "photo_alt": "A feather standing in desert sand",
+  "photo_by": "fotoblend",
+  "photo_id": "7452555",
+  "search": "change",
+  "intro": "About changing yourself, changing the world, and the slow growth in between. Several of these writers warn that not every change is progress.",
+  "feature": {
+   "text": "You will either step forward into growth, or you will step backward into safety.",
+   "author": "Abraham Maslow",
+   "qid": "72847",
+   "aid": "6913"
+  },
+  "sections": [
+   {
+    "title": "Changing yourself",
+    "quotes": [
+     {
+      "text": "I wanted to change the world. But I have found that the only thing one can be sure of changing is oneself.",
+      "author": "Aldous Huxley",
+      "qid": "26006",
+      "aid": "3597"
+     },
+     {
+      "text": "The greatest discovery of all time is that a person can change his future by merely changing his attitude.",
+      "author": "Oprah Winfrey",
+      "qid": "72715",
+      "aid": "17269"
+     },
+     {
+      "text": "Change and growth take place when a person has risked himself, and dares to become involved in experimenting with his own life.",
+      "author": "Herbet Otto",
+      "qid": "11146",
+      "aid": "3564"
+     },
+     {
+      "text": "That which we persist in doing becomes easy to do, not that the nature of the thing has changed, but our power to do has increased.",
+      "author": "Heber J. Grant",
+      "qid": "72312",
+      "aid": "17282"
+     },
+     {
+      "text": "One can begin so many things with a new person!—even begin to be a better man.",
+      "author": "George Eliot",
+      "work": "Wit and Wisdom of George Eliot (1873)",
+      "url": "https://archive.org/details/witwisdomofgeorg00elioiala"
+     },
+     {
+      "text": "Time, with heart and mind united in determination, can conquer any evil habit or create and confirm any good one.",
+      "author": "William George Jordan",
+      "work": "The Crown of Individuality",
+      "url": "https://archive.org/details/crownofindividua00jordiala"
+     }
+    ]
+   },
+   {
+    "title": "Growth takes time",
+    "quotes": [
+     {
+      "text": "Everything that is great in life is the product of slow growth; the newer, and greater, and higher, and nobler the work, the slower is its growth, the surer is its lasting success.",
+      "author": "William George Jordan",
+      "work": "The Majesty of Calmness",
+      "url": "https://archive.org/details/mjcmn10"
+     },
+     {
+      "text": "Growth is the only evidence of life.",
+      "author": "John Henry Newman",
+      "qid": "73159",
+      "aid": "1300"
+     },
+     {
+      "text": "Growth itself contains the germ of happiness.",
+      "author": "Pearl S. Buck",
+      "qid": "72809",
+      "aid": "10137"
+     },
+     {
+      "text": "We grow only by enduring and overcoming.",
+      "author": "Elbert Hubbard",
+      "work": "The Note Book of Elbert Hubbard (1927)",
+      "url": "https://archive.org/details/notebookofelbert00hubb"
+     },
+     {
+      "text": "Where there is no struggle, there is no growth, no character.",
+      "author": "Orison Swett Marden",
+      "work": "Self-Investment (1911)",
+      "url": "https://archive.org/details/in.ernet.dli.2015.87756"
+     },
+     {
+      "text": "A young man must let his ideas grow, not be continually rooting them up to see how they are getting on.",
+      "author": "William McFee",
+      "qid": "74918",
+      "aid": "14498"
+     },
+     {
+      "text": "It is in the character of growth that we should learn from both pleasant and unpleasant experiences.",
+      "author": "Nelson Mandela",
+      "qid": "72420",
+      "aid": "11767"
+     },
+     {
+      "text": "Very early, I knew that the only object in life was to grow.",
+      "author": "Margaret Fuller",
+      "qid": "75007",
+      "aid": "679"
+     }
+    ]
+   },
+   {
+    "title": "Changing the world",
+    "quotes": [
+     {
+      "text": "There is no greater force for change than people inspired to live a better life.",
+      "author": "Steve Maraboli",
+      "qid": "72550",
+      "aid": "17259"
+     },
+     {
+      "text": "When we change the way we communicate, we change society.",
+      "author": "Clay Shirky",
+      "qid": "74590",
+      "aid": "17891"
+     },
+     {
+      "text": "The world hates change, yet it is the only thing that has brought progress.",
+      "author": "Charles F. Kettering",
+      "qid": "58849",
+      "aid": "850"
+     },
+     {
+      "text": "Great changes are not caused by ideas alone; but they are not effected without ideas.",
+      "author": "Leonard Hobhouse",
+      "qid": "74987",
+      "aid": "17461"
+     },
+     {
+      "text": "Change comes from power, and power comes from organization. In order to act, people must get together.",
+      "author": "Saul Alinsky",
+      "qid": "74350",
+      "aid": "8455"
+     }
+    ]
+   },
+   {
+    "title": "Change and progress",
+    "quotes": [
+     {
+      "text": "All change is not growth; all movement is not forward.",
+      "author": "Ellen Glasgow",
+      "qid": "4976",
+      "aid": "1606"
+     },
+     {
+      "text": "Change is one thing, progress is another.",
+      "author": "Bertrand Russell",
+      "qid": "73605",
+      "aid": "1043"
+     },
+     {
+      "text": "The art of progress is to preserve order amid change and to preserve change amid order.",
+      "author": "Alfred North Whitehead",
+      "qid": "52811",
+      "aid": "3660"
+     },
+     {
+      "text": "Change based on principle is progress. Constant change without principle becomes chaos.",
+      "author": "Dwight D. Eisenhower",
+      "qid": "72977",
+      "aid": "990"
+     },
+     {
+      "text": "Only in growth, reform, and change, paradoxically enough, is true security to be found.",
+      "author": "Anne Morrow Lindbergh",
+      "qid": "73260",
+      "aid": "5590"
+     },
+     {
+      "text": "All things are change, yet we need not fear anything new.",
+      "author": "Marcus Aurelius",
+      "work": "Thoughts of Marcus Aurelius Antoninus",
+      "url": "https://www.gutenberg.org/ebooks/15877"
+     },
+     {
+      "text": "All change is a miracle to contemplate; but it is a miracle which is taking place every instant.",
+      "author": "Henry David Thoreau",
+      "work": "Walden",
+      "url": "https://www.gutenberg.org/ebooks/205"
+     }
+    ]
+   }
+  ],
+  "proverbs": [
+   {
+    "text": "From small beginnings come great things.",
+    "author": "Dutch Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Change yourself, and fortune will change with you.",
+    "author": "Portuguese Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Everything has a beginning.",
+    "author": "Scottish Proverb",
+    "work": "The Proverbs of Scotland, A. Hislop",
+    "url": "https://www.gutenberg.org/ebooks/26150"
+   },
+   {
+    "text": "The older one grows, the more one learns.",
+    "author": "Dutch Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "It is harder to change a man's natural disposition, than to change rivers and mountains.",
+    "author": "Chinese Proverb",
+    "work": "A Collection of Chinese Proverbs, W. Scarborough (1875)",
+    "url": "https://archive.org/details/collectionofchin00scar"
+   }
+  ]
+ },
+ {
+  "slug": "dreams",
+  "name": "Dreams",
+  "title": "Quotes about dreams",
+  "photo": "photos/pixabay-shogun-nature-7897648.jpg",
+  "photo_alt": "A lone tree above a sea of clouds",
+  "photo_by": "Shogun",
+  "photo_id": "7897648",
+  "search": "dreams",
+  "intro": "Dream first, then get up and work. That is the short version of what Anatole France, Colin Powell and Marcel Proust say on this page.",
+  "feature": {
+   "text": "To accomplish great things, we must not only act but also dream, not only plan but also believe.",
+   "author": "Anatole France",
+   "qid": "62435",
+   "aid": "989"
+  },
+  "sections": [
+   {
+    "title": "Dream big",
+    "quotes": [
+     {
+      "text": "Reach high, for the stars lie hidden in your soul. Dream deep, for every dream precedes the goal.",
+      "author": "Pamela Vaull Starr",
+      "qid": "47003",
+      "aid": "12215"
+     },
+     {
+      "text": "Its important to have specific dreams. Dream Big. Dream without fear.",
+      "author": "Randy Pausch",
+      "qid": "72698",
+      "aid": "17426"
+     },
+     {
+      "text": "Dream as big as you can dream, and anything is possible.",
+      "author": "Michael Phelps",
+      "qid": "73005",
+      "aid": "14389"
+     },
+     {
+      "text": "To have greatly dreamed precludes low ends.",
+      "author": "James Russell Lowell",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "If a little dreaming is dangerous, the cure for it is not to dream less but to dream more, to dream all the time.",
+      "author": "Marcel Proust",
+      "qid": "26881",
+      "aid": "1940"
+     },
+     {
+      "text": "Always dream and shoot higher than you know you can do. Don't bother just to be better than your contemporaries or predecessors. Try to be better than yourself.",
+      "author": "William Faulkner",
+      "qid": "72838",
+      "aid": "1286"
+     },
+     {
+      "text": "Keep your high aim steadily in view; life will open the path to reach it.",
+      "author": "Margaret Fuller",
+      "work": "Woman in the Nineteenth Century",
+      "url": "https://www.gutenberg.org/ebooks/8642"
+     }
+    ]
+   },
+   {
+    "title": "From dream to work",
+    "quotes": [
+     {
+      "text": "Dreams grow holy put in action.",
+      "author": "Adelaide Procter",
+      "qid": "14588",
+      "aid": "4522"
+     },
+     {
+      "text": "A dream doesn't become reality through magic; it takes sweat, determination and hard work.",
+      "author": "Colin Powell",
+      "qid": "72288",
+      "aid": "1108"
+     },
+     {
+      "text": "A dream is just a dream. A goal is a dream with a plan and a deadline.",
+      "author": "Harvey Mackay",
+      "qid": "2030",
+      "aid": "476"
+     },
+     {
+      "text": "First to dream and then to do— isn't that the way to make a dream come true?",
+      "author": "Meindert DeJong",
+      "qid": "72896",
+      "aid": "17474"
+     },
+     {
+      "text": "Dreams never hurt anybody if you keep working right behind the dreams to make as much of them become real as you can.",
+      "author": "Frank W. Woolworth",
+      "qid": "14590",
+      "aid": "4523"
+     },
+     {
+      "text": "Dreaming without effort will only waste your power.",
+      "author": "Orison Swett Marden",
+      "work": "The Victorious Attitude",
+      "url": "https://www.gutenberg.org/ebooks/41901"
+     },
+     {
+      "text": "There's a lot of blood, sweat and guts between dreams and success.",
+      "author": "Bear Bryant",
+      "qid": "73195",
+      "aid": "17540"
+     },
+     {
+      "text": "Participate in your own dreams, don't just say what you want or complain about what you don't have.",
+      "author": "Steve Maraboli",
+      "qid": "72958",
+      "aid": "17259"
+     },
+     {
+      "text": "If thy aim be great and thy means small, still act; for by action alone these can increase to thee.",
+      "author": "Sri Aurobindo",
+      "qid": "72869",
+      "aid": "4747"
+     }
+    ]
+   },
+   {
+    "title": "The courage to dream",
+    "quotes": [
+     {
+      "text": "It takes a lot of courage to show your dreams to someone else.",
+      "author": "Erma Bombeck",
+      "qid": "73039",
+      "aid": "874"
+     },
+     {
+      "text": "The possibility to realize a dream is what makes life interesting.",
+      "author": "Yamilet Peña",
+      "qid": "73153",
+      "aid": "17530"
+     },
+     {
+      "text": "When you chase a dream, you learn about yourself. You learn your capabilities and limitations, and the value of hard work and persistence.",
+      "author": "Nicholas Sparks",
+      "qid": "72822",
+      "aid": "17274"
+     },
+     {
+      "text": "The dream has to be translated into reality.",
+      "author": "Anaïs Nin",
+      "qid": "72948",
+      "aid": "17464"
+     },
+     {
+      "text": "Dreams are like stars; you may never touch them, but if you follow them, they will lead you to your destiny.",
+      "author": "Liam Payne",
+      "qid": "74889",
+      "aid": "17957"
+     }
+    ]
+   },
+   {
+    "title": "Why dreams matter",
+    "quotes": [
+     {
+      "text": "In dreams begins responsibility.",
+      "author": "W. B. Yeats",
+      "qid": "74760",
+      "aid": "11409"
+     },
+     {
+      "text": "When you dream, you are an author, but you do not know how it will end.",
+      "author": "Cesare Pavese",
+      "qid": "73316",
+      "aid": "15247"
+     },
+     {
+      "text": "Dreams are necessary to life.",
+      "author": "Anais Nin",
+      "qid": "14586",
+      "aid": "4521"
+     },
+     {
+      "text": "Before your dreams can come true, you have to have those dreams.",
+      "author": "Joyce Brothers",
+      "qid": "72654",
+      "aid": "17409"
+     }
+    ]
+   }
+  ],
+  "proverbs": [
+   {
+    "text": "From saying to doing is a long way.",
+    "author": "Italian Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "The greatest step is out of doors.",
+    "author": "German Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Think of many things, do one.",
+    "author": "Portuguese Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   }
+  ]
+ },
+ {
+  "slug": "kindness",
+  "name": "Kindness",
+  "title": "Quotes about kindness",
+  "photo": "photos/pixabay-biancamentil-landscape-1192669.jpg",
+  "photo_alt": "Sunlight through trees beside a lake",
+  "photo_by": "biancamentil",
+  "photo_id": "1192669",
+  "search": "kindness",
+  "intro": "Small acts, gentle words and real help. Publilius Syrus said two thousand years ago that kindness given willingly counts double, and Helen Keller would have agreed.",
+  "feature": {
+   "text": "Three things in human life are important. The first is to be kind. The second is to be kind. And the third is to be kind.",
+   "author": "Henry James",
+   "qid": "75232",
+   "aid": "5169"
+  },
+  "sections": [
+   {
+    "title": "What kindness is",
+    "quotes": [
+     {
+      "text": "True kindness presupposes the faculty of imagining as one's own the suffering and joys of others.",
+      "author": "André Gide",
+      "qid": "74002",
+      "aid": "17303"
+     },
+     {
+      "text": "Kindness does not consist in gifts, but in gentleness and generosity of spirit.",
+      "author": "Samuel Smiles",
+      "work": "Character",
+      "url": "https://www.gutenberg.org/ebooks/2541"
+     },
+     {
+      "text": "Kindness can become its own motive. We are made kind by being kind.",
+      "author": "Eric Hoffer",
+      "qid": "73905",
+      "aid": "4817"
+     },
+     {
+      "text": "A part of kindness consists in loving people more than they deserve.",
+      "author": "Joseph Joubert",
+      "qid": "74721",
+      "aid": "8945"
+     },
+     {
+      "text": "Kindness which is not inexhaustible does not deserve the name.",
+      "author": "Marie von Ebner-Eschenbach",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "Helpfulness, kindliness, service, is but the expression of love.",
+      "author": "Ralph Waldo Trine",
+      "work": "What All the World's A-Seeking",
+      "url": "https://www.gutenberg.org/ebooks/14312"
+     },
+     {
+      "text": "True compassion is not about giving or taking. True compassion is doing just what is needed.",
+      "author": "Jaggi Vasudev",
+      "qid": "74754",
+      "aid": "17697"
+     }
+    ]
+   },
+   {
+    "title": "The power of kindness",
+    "quotes": [
+     {
+      "text": "Kindness is indeed a great power in the world.",
+      "author": "Samuel Smiles",
+      "work": "Character",
+      "url": "https://www.gutenberg.org/ebooks/2541"
+     },
+     {
+      "text": "Kindness has converted more sinners than either zeal, eloquence, or learning.",
+      "author": "Frederick William Faber",
+      "qid": "74544",
+      "aid": "17881"
+     },
+     {
+      "text": "Give yourself entirely to those around you. Be generous with your blessings. A kind gesture can reach a wound that only compassion can heal.",
+      "author": "Steve Maraboli",
+      "qid": "72542",
+      "aid": "17259"
+     },
+     {
+      "text": "Join the great company of those who make the barren places of life fruitful with kindness.",
+      "author": "Helen Keller",
+      "work": "Out of the Dark (1920)",
+      "url": "https://archive.org/details/outofdarkessaysl00kell"
+     },
+     {
+      "text": "Even the gentlest natures are powerful to influence the character of others for good.",
+      "author": "Samuel Smiles",
+      "work": "Character",
+      "url": "https://www.gutenberg.org/ebooks/2541"
+     },
+     {
+      "text": "The single most valuable human trait, the one quality every schoolchild and adult should be taught to nurture, is, quite simply, kindness.",
+      "author": "Derren Brown",
+      "qid": "74519",
+      "aid": "17876"
+     },
+     {
+      "text": "The greatness of a man can nearly always be measured by his willingness to be kind.",
+      "author": "G. Young",
+      "qid": "54871",
+      "aid": "13648"
+     }
+    ]
+   },
+   {
+    "title": "Kindness and happiness",
+    "quotes": [
+     {
+      "text": "Kindness of heart is always happy.",
+      "author": "Publilius Syrus",
+      "work": "The Moral Sayings of Publius Syrus",
+      "url": "https://archive.org/details/moralsayingspub00lymagoog"
+     },
+     {
+      "text": "Generosity, charity, kindness are absolutely essential to real happiness.",
+      "author": "Orison Swett Marden",
+      "work": "Pushing to the Front",
+      "url": "https://www.gutenberg.org/ebooks/21291"
+     },
+     {
+      "text": "The determination to be kind and helpful to every one, to be cheerful, no matter what comes to us, is a great happiness producer.",
+      "author": "Orison Swett Marden",
+      "work": "The Joys of Living (1913)",
+      "url": "https://archive.org/details/joysofliving00mard"
+     },
+     {
+      "text": "A laugh, to be joyous, must flow from a joyous heart; but without kindness there can be no true joy.",
+      "author": "Julius Charles Hare",
+      "work": "Guesses at Truth",
+      "url": "https://archive.org/details/guessesattruth00harerich"
+     },
+     {
+      "text": "Little deeds of kindness, little words of love, Help to make earth happy like the heaven above.",
+      "author": "Julia A. Fletcher",
+      "qid": "35936",
+      "aid": "10057"
+     },
+     {
+      "text": "Gentleness and cheerfulness, these come before all morality; they are the perfect duties.",
+      "author": "Robert Louis Stevenson",
+      "qid": "72788",
+      "aid": "540"
+     }
+    ]
+   },
+   {
+    "title": "Giving and helping",
+    "quotes": [
+     {
+      "text": "If what must be given is given willingly the kindness is doubled.",
+      "author": "Publilius Syrus",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "We help ourselves only as we help others.",
+      "author": "Elbert Hubbard",
+      "work": "The Note Book of Elbert Hubbard (1927)",
+      "url": "https://archive.org/details/notebookofelbert00hubb"
+     },
+     {
+      "text": "Great persons are able to do great kindnesses.",
+      "author": "Miguel de Cervantes",
+      "qid": "74502",
+      "aid": "245"
+     },
+     {
+      "text": "Your success and happiness depend on your willingness to help others solve their problems.",
+      "author": "T. B. Joshua",
+      "qid": "72994",
+      "aid": "17327"
+     },
+     {
+      "text": "On the whole, kindness is safer than reserve; it inflicts no wound, and kills nothing.",
+      "author": "Henri-Frédéric Amiel",
+      "work": "Amiel's Journal",
+      "url": "https://www.gutenberg.org/ebooks/8545"
+     }
+    ]
+   }
+  ],
+  "proverbs": [
+   {
+    "text": "Kindness breaks no bones.",
+    "author": "German Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Kindness is greater than law.",
+    "author": "Chinese Proverb",
+    "work": "A Collection of Chinese Proverbs, W. Scarborough (1875)",
+    "url": "https://archive.org/details/collectionofchin00scar"
+   },
+   {
+    "text": "Kindness is like cress-seed, it grows fast.",
+    "author": "Scottish Proverb",
+    "work": "The Proverbs of Scotland, A. Hislop",
+    "url": "https://www.gutenberg.org/ebooks/26150"
+   },
+   {
+    "text": "Do continually acts of kindness; perform every sort of secret virtue.",
+    "author": "Chinese Proverb",
+    "work": "A Collection of Chinese Proverbs, W. Scarborough (1875)",
+    "url": "https://archive.org/details/collectionofchin00scar"
+   },
+   {
+    "text": "It is only kindness, and not severity, which can impress at the distance of a thousand miles.",
+    "author": "Chinese Proverb",
+    "work": "A Collection of Chinese Proverbs, W. Scarborough (1875)",
+    "url": "https://archive.org/details/collectionofchin00scar"
+   },
+   {
+    "text": "Better do a kindness near home, than go far away to burn incense.",
+    "author": "Chinese Proverb",
+    "work": "A Collection of Chinese Proverbs, W. Scarborough (1875)",
+    "url": "https://archive.org/details/collectionofchin00scar"
+   }
+  ]
+ },
+ {
+  "slug": "patience",
+  "name": "Patience",
+  "title": "Quotes about patience",
+  "photo": "photos/pixabay-nickype-winter-7624034.jpg",
+  "photo_alt": "A frost-covered tree under a blue sky",
+  "photo_by": "nickype",
+  "photo_id": "7624034",
+  "search": "patience",
+  "intro": "Patience is not sitting still. Rodin called it a form of action, and while Vivekananda and Edmund Burke both tie it to getting great things done.",
+  "feature": {
+   "text": "Adopt the pace of nature: her secret is patience.",
+   "author": "Ralph Waldo Emerson",
+   "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+   "url": "https://archive.org/details/fortythousandquo00douguoft"
+  },
+  "sections": [
+   {
+    "title": "What patience is",
+    "quotes": [
+     {
+      "text": "Patience is also a form of action.",
+      "author": "Auguste Rodin",
+      "qid": "72359",
+      "aid": "6979"
+     },
+     {
+      "text": "Patience is forgetting petty troubles along the way in concentrating thought on the goal.",
+      "author": "William George Jordan",
+      "work": "The Crown of Individuality",
+      "url": "https://archive.org/details/crownofindividua00jordiala"
+     },
+     {
+      "text": "Patience is not passivity; it is aggressiveness without anxiety.",
+      "author": "Witness Lee",
+      "qid": "73285",
+      "aid": "17418"
+     },
+     {
+      "text": "Patience is but lying to, and riding out the gale.",
+      "author": "Henry Ward Beecher",
+      "work": "Life Thoughts (1858)",
+      "url": "https://archive.org/details/lifethoughtsgath00beec"
+     },
+     {
+      "text": "Patience is a necessary ingredient of genius.",
+      "author": "Benjamin Disraeli",
+      "qid": "72367",
+      "aid": "1369"
+     },
+     {
+      "text": "Patience reveals the soul's hidden riches.",
+      "author": "Publilius Syrus",
+      "work": "The Moral Sayings of Publius Syrus",
+      "url": "https://archive.org/details/moralsayingspub00lymagoog"
+     }
+    ]
+   },
+   {
+    "title": "Patience and success",
+    "quotes": [
+     {
+      "text": "Our patience will achieve more than our force.",
+      "author": "Edmund Burke",
+      "qid": "43821",
+      "aid": "2844"
+     },
+     {
+      "text": "Are great things ever done smoothly? Time, patience, and indomitable will must show.",
+      "author": "Swami Vivekananda",
+      "qid": "72572",
+      "aid": "17296"
+     },
+     {
+      "text": "No impatient one can ever succeed.",
+      "author": "Swami Vivekananda",
+      "work": "Inspired Talks (1910)",
+      "url": "https://archive.org/details/inspiredtalks00viverich"
+     },
+     {
+      "text": "Wise to resolve, and patient to perform.",
+      "author": "Alexander Pope",
+      "qid": "69492",
+      "aid": "227"
+     },
+     {
+      "text": "Take up an idea, devote yourself to it, struggle on in patience, and the sun will rise for you.",
+      "author": "Swami Vivekananda",
+      "qid": "72516",
+      "aid": "17296"
+     },
+     {
+      "text": "Hasten slowly, and without losing heart put your work twenty times upon the anvil.",
+      "author": "Nicolas Boileau-Despréaux",
+      "work": "Quoted in A Dictionary of Thoughts, ed. Tryon Edwards (1908)",
+      "url": "https://archive.org/details/dictionaryofthou007549mbp"
+     },
+     {
+      "text": "We must not, indeed, be discouraged if success be slow in coming, nor puffed up if it comes quickly.",
+      "author": "John Lubbock, 1st Baron Avebury",
+      "work": "The Pleasures of Life",
+      "url": "https://www.gutenberg.org/ebooks/7952"
+     }
+    ]
+   },
+   {
+    "title": "Patience in trouble",
+    "quotes": [
+     {
+      "text": "Patience is a remedy for every sorrow.",
+      "author": "Publilius Syrus",
+      "work": "The Moral Sayings of Publius Syrus",
+      "url": "https://archive.org/details/moralsayingspub00lymagoog"
+     },
+     {
+      "text": "Patience cannot remove, but it can always dignify and alleviate, misfortune.",
+      "author": "Laurence Sterne",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "Remember to be calm in adversity.",
+      "author": "Horace",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "Be patient and tough; someday this pain will be useful to you.",
+      "author": "Ovid",
+      "qid": "8800",
+      "aid": "1261"
+     },
+     {
+      "text": "It is no virtue to be patient down hill; but to be patient up hill is some virtue.",
+      "author": "Henry Ward Beecher",
+      "work": "Royal Truths (1866)",
+      "url": "https://archive.org/details/royaltruths00beeciala"
+     },
+     {
+      "text": "How poor are they that have not patience!",
+      "author": "William Shakespeare",
+      "qid": "22420",
+      "aid": "52"
+     }
+    ]
+   },
+   {
+    "title": "With others and yourself",
+    "quotes": [
+     {
+      "text": "Have patience with every one, but especially with yourself.",
+      "author": "Francis de Sales",
+      "qid": "73050",
+      "aid": "17515"
+     },
+     {
+      "text": "The mark of the truly civilized is their patience with what truly baffles.",
+      "author": "Samuel R. Delany",
+      "qid": "72555",
+      "aid": "17378"
+     },
+     {
+      "text": "The only way to patience is by self-restraint under irritation.",
+      "author": "Frank Crane",
+      "work": "Lame and Lovely (1912)",
+      "url": "https://archive.org/details/lamelovelyessays00cranrich"
+     },
+     {
+      "text": "It's easy finding reasons why other folks should be patient.",
+      "author": "George Eliot",
+      "work": "Quoted in Pearls of Thought, ed. M. M. Ballou (1881)",
+      "url": "https://www.gutenberg.org/ebooks/26604"
+     },
+     {
+      "text": "But patience can't be acquired overnight. It's just like building up a muscle. Every day you need to work on it, to push its limits.",
+      "author": "Eknath Easwaran",
+      "qid": "72720",
+      "aid": "17306"
+     }
+    ]
+   },
+   {
+    "title": "Learning to wait",
+    "quotes": [
+     {
+      "text": "Everything comes in time to him who knows how to wait.",
+      "author": "Leo Tolstoy",
+      "qid": "74847",
+      "aid": "2521"
+     },
+     {
+      "text": "All human wisdom is contained in these words: Wait and hope!",
+      "author": "Alexandre Dumas",
+      "qid": "72652",
+      "aid": "1626"
+     },
+     {
+      "text": "One needs to take one’s time because good work takes time. But it must be worth the wait in the end.",
+      "author": "Muma Gee",
+      "qid": "73751",
+      "aid": "17708"
+     },
+     {
+      "text": "Be not eager for haste; look not for small gains. Nothing done in haste is thorough, and looking for small gains big things are left undone.",
+      "author": "Confucius",
+      "work": "The Sayings of Confucius, translated by Leonard A. Lyall",
+      "url": "https://www.gutenberg.org/ebooks/24055"
+     }
+    ]
+   }
+  ],
+  "proverbs": [
+   {
+    "text": "Patience is a plaster for every wound.",
+    "author": "Irish Proverb",
+    "work": "A Miscellany of Irish Proverbs, T. F. O'Rahilly (1922)",
+    "url": "https://archive.org/details/miscellanyofiris00orah"
+   },
+   {
+    "text": "For what cannot be cured patience is the best remedy.",
+    "author": "Irish Proverb",
+    "work": "A Miscellany of Irish Proverbs, T. F. O'Rahilly (1922)",
+    "url": "https://archive.org/details/miscellanyofiris00orah"
+   },
+   {
+    "text": "One should have patience like the earth.",
+    "author": "Tamil Proverb",
+    "work": "A Classified Collection of Tamil Proverbs, H. Jensen (1897)",
+    "url": "https://archive.org/details/classifiedcollec00jensiala"
+   },
+   {
+    "text": "He that can be patient finds his foe at his feet.",
+    "author": "Dutch Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "He that is too much in haste, may stumble on a good road.",
+    "author": "French Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   }
+  ]
+ },
+ {
+  "slug": "education",
+  "name": "Education",
+  "title": "Quotes about education",
+  "photo": "photos/pixabay-sonyuser-mountains-5237939.jpg",
+  "photo_alt": "A lake far below under white clouds",
+  "photo_by": "SonyUser",
+  "photo_id": "5237939",
+  "search": "education",
+  "intro": "For students, teachers and anyone still learning. Booker T. Washington, Malala Yousafzai, Confucius and Tagore are quoted here on schools, books and teaching yourself.",
+  "feature": {
+   "text": "Education is not what a person is able to hold in his head, so much as it is what a person is able to find.",
+   "author": "Booker T. Washington",
+   "work": "Character Building",
+   "url": "https://archive.org/details/characterbuildin00wash"
+  },
+  "sections": [
+   {
+    "title": "Why education matters",
+    "quotes": [
+     {
+      "text": "Education is one of the blessings of life—and one of its necessities.",
+      "author": "Malala Yousafzai",
+      "qid": "73291",
+      "aid": "17564"
+     },
+     {
+      "text": "Education is the key to unlocking the world, a passport to freedom.",
+      "author": "Oprah Winfrey",
+      "qid": "74899",
+      "aid": "17269"
+     },
+     {
+      "text": "To be successful in life what you need is education.",
+      "author": "Jawaharlal Nehru",
+      "qid": "72701",
+      "aid": "3654"
+     },
+     {
+      "text": "The highest result of education is tolerance.",
+      "author": "Helen Keller",
+      "qid": "74386",
+      "aid": "3579"
+     },
+     {
+      "text": "Education's purpose is to replace an empty mind with an open one.",
+      "author": "Malcolm S. Forbes",
+      "qid": "14979",
+      "aid": "4629"
+     },
+     {
+      "text": "Education that leads to knowledge is fine. Education that leads to action is better.",
+      "author": "B. C. Forbes",
+      "work": "Forbes Epigrams (1922)",
+      "url": "https://archive.org/details/in.ernet.dli.2015.87797"
+     },
+     {
+      "text": "Education is training in wisdom and virtue, and the exercise of these is freedom.",
+      "author": "Everett Dean Martin",
+      "qid": "73213",
+      "aid": "17544"
+     }
+    ]
+   },
+   {
+    "title": "Teachers and teaching",
+    "quotes": [
+     {
+      "text": "A most important truth, which we are apt to forget, is that a teacher can never truly teach unless he is still learning himself.",
+      "author": "Rabindranath Tagore",
+      "work": "Creative Unity",
+      "url": "https://www.gutenberg.org/ebooks/23136"
+     },
+     {
+      "text": "The mediocre teacher tells. The good teacher explains. The superior teacher demonstrates. The great teacher inspires.",
+      "author": "William Arthur Ward",
+      "qid": "55787",
+      "aid": "1232"
+     },
+     {
+      "text": "To teach is to learn twice over.",
+      "author": "Joseph Joubert",
+      "qid": "74732",
+      "aid": "8945"
+     },
+     {
+      "text": "There is more to be learned from any good teacher than the subject taught.",
+      "author": "Gene Wolfe",
+      "qid": "75283",
+      "aid": "3039"
+     },
+     {
+      "text": "A teacher should, above all things, first induce a desire in the pupil for the acquisition he wishes to impart.",
+      "author": "Horace Mann",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "The best teacher is the one who himself has had to struggle to learn.",
+      "author": "Yehudi Menuhin",
+      "qid": "74378",
+      "aid": "17283"
+     },
+     {
+      "text": "The truth is, when all is said and done, one does not teach a subject, one teaches a student how to learn it.",
+      "author": "Jacques Barzun",
+      "qid": "74500",
+      "aid": "2508"
+     },
+     {
+      "text": "To know how to suggest is the art of teaching.",
+      "author": "Henri-Frédéric Amiel",
+      "work": "Quoted in A Dictionary of Thoughts, ed. Tryon Edwards (1908)",
+      "url": "https://archive.org/details/dictionaryofthou007549mbp"
+     }
+    ]
+   },
+   {
+    "title": "Learning by yourself",
+    "quotes": [
+     {
+      "text": "The best and most important part of every man's education is that which he gives himself.",
+      "author": "Edward Gibbon",
+      "work": "Quoted in Treasury of Thought, ed. M. M. Ballou (1881)",
+      "url": "https://archive.org/details/treasuryofthough00ball"
+     },
+     {
+      "text": "The teachers are everywhere. What is wanted is a learner.",
+      "author": "Wendell Berry",
+      "qid": "74594",
+      "aid": "12209"
+     },
+     {
+      "text": "The important thing is not so much that every child should be taught, as that every child should be given the wish to learn.",
+      "author": "John Lubbock, 1st Baron Avebury",
+      "work": "The Pleasures of Life",
+      "url": "https://www.gutenberg.org/ebooks/7952"
+     },
+     {
+      "text": "Acquire new knowledge whilst thinking over the old, and you may become a teacher of others.",
+      "author": "Confucius",
+      "work": "The Sayings of Confucius, translated by Lionel Giles",
+      "url": "https://www.gutenberg.org/ebooks/46389"
+     },
+     {
+      "text": "The lover of education labors first of all to educate himself.",
+      "author": "John Lancaster Spalding",
+      "qid": "74353",
+      "aid": "17254"
+     },
+     {
+      "text": "Passions, resistance, danger, are educators. We acquire the strength we have overcome.",
+      "author": "Ralph Waldo Emerson",
+      "work": "Quoted in A Dictionary of Thoughts, ed. Tryon Edwards (1906)",
+      "url": "https://archive.org/details/adictionarythou00edwagoog"
+     },
+     {
+      "text": "To live for a time close to great minds is the best kind of education.",
+      "author": "John Buchan",
+      "qid": "74381",
+      "aid": "1973"
+     }
+    ]
+   },
+   {
+    "title": "Books and reading",
+    "quotes": [
+     {
+      "text": "Master books, but do not let them master you. Read to live, not live to read.",
+      "author": "Edward Bulwer-Lytton",
+      "qid": "75338",
+      "aid": "16300"
+     },
+     {
+      "text": "Reading is the way out of ignorance, and the road to achievement.",
+      "author": "Ben Carson",
+      "qid": "72833",
+      "aid": "17285"
+     },
+     {
+      "text": "There are many little ways to enlarge your child's world. Love of books is the best of all.",
+      "author": "Jacqueline Kennedy Onassis",
+      "qid": "74298",
+      "aid": "8019"
+     },
+     {
+      "text": "The content of a book holds the power of education and it is with this power that we can shape our future and change lives.",
+      "author": "Malala Yousafzai",
+      "qid": "73908",
+      "aid": "17564"
+     },
+     {
+      "text": "More people should read books. It's the most concentrated experience you can have.",
+      "author": "Vivienne Westwood",
+      "qid": "73891",
+      "aid": "17739"
+     },
+     {
+      "text": "Reading and writing, like everything else, improve with practice.",
+      "author": "Margaret Atwood",
+      "qid": "74972",
+      "aid": "5043"
+     }
+    ]
+   }
+  ],
+  "proverbs": [
+   {
+    "text": "You cannot open a book without learning something.",
+    "author": "Chinese Proverb",
+    "work": "A Collection of Chinese Proverbs, W. Scarborough (1875)",
+    "url": "https://archive.org/details/collectionofchin00scar"
+   },
+   {
+    "text": "Learning is far more precious than gold.",
+    "author": "Chinese Proverb",
+    "work": "A Collection of Chinese Proverbs, W. Scarborough (1875)",
+    "url": "https://archive.org/details/collectionofchin00scar"
+   },
+   {
+    "text": "Learning is a treasure which follows its owner everywhere.",
+    "author": "Chinese Proverb",
+    "work": "A Collection of Chinese Proverbs, W. Scarborough (1875)",
+    "url": "https://archive.org/details/collectionofchin00scar"
+   },
+   {
+    "text": "What youth learns, age does not forget.",
+    "author": "Danish Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "What we have learned is a handful, what we have not learned is a world in quantity.",
+    "author": "Tamil Proverb",
+    "work": "A Classified Collection of Tamil Proverbs, H. Jensen (1897)",
+    "url": "https://archive.org/details/classifiedcollec00jensiala"
+   },
+   {
+    "text": "Whatever else may be destroyed, learning will not be destroyed.",
+    "author": "Tamil Proverb",
+    "work": "A Classified Collection of Tamil Proverbs, H. Jensen (1897)",
+    "url": "https://archive.org/details/classifiedcollec00jensiala"
+   },
+   {
+    "text": "Experience is the best teacher.",
+    "author": "German Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   }
+  ]
+ },
+ {
+  "slug": "family",
+  "name": "Family",
+  "title": "Quotes about family",
+  "photo": "photos/pixabay-leonhard_niederwimmer-muhlviertel-7544316.jpg",
+  "photo_alt": "A group of trees in a green valley",
+  "photo_by": "Leonhard_Niederwimmer",
+  "photo_id": "7544316",
+  "search": "family",
+  "intro": "On parents, children and home. Many of these are for the people who raised you, and some are for the people you are raising.",
+  "feature": {
+   "text": "The length of one's days matters less than the love of one's family and friends.",
+   "author": "Gerald Ford",
+   "qid": "74040",
+   "aid": "7060"
+  },
+  "sections": [
+   {
+    "title": "Home",
+    "quotes": [
+     {
+      "text": "There is no happiness in a home not filled with love.",
+      "author": "Robert G. Ingersoll",
+      "work": "Ingersollia",
+      "url": "https://www.gutenberg.org/ebooks/38106"
+     },
+     {
+      "text": "To be happy at home is the ultimate result of all ambition.",
+      "author": "Samuel Johnson",
+      "qid": "72399",
+      "aid": "433"
+     },
+     {
+      "text": "The home joy is the greatest power for good in the world.",
+      "author": "Orison Swett Marden",
+      "work": "The Joys of Living (1913)",
+      "url": "https://archive.org/details/joysofliving00mard"
+     },
+     {
+      "text": "Home ought to be our clearing house, the place from which we go forth lessoned and disciplined, and ready for life.",
+      "author": "Kathleen Norris",
+      "qid": "73449",
+      "aid": "3571"
+     },
+     {
+      "text": "The happiest home is that where the discipline is the most perfect, and yet where it is the least felt.",
+      "author": "Samuel Smiles",
+      "work": "Thrift",
+      "url": "https://www.gutenberg.org/ebooks/14418"
+     },
+     {
+      "text": "The sweetest type of heaven is home.",
+      "author": "Josiah Gilbert Holland",
+      "work": "Quoted in A Dictionary of Thoughts, ed. Tryon Edwards (1908)",
+      "url": "https://archive.org/details/dictionaryofthou007549mbp"
+     },
+     {
+      "text": "The ornaments of a home are the friends who frequent it.",
+      "author": "Ralph Waldo Emerson",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "Home should be the center of joy, equatorial and tropical.",
+      "author": "Henry Ward Beecher",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     }
+    ]
+   },
+   {
+    "title": "Parents",
+    "quotes": [
+     {
+      "text": "We never know the love of our parents for us till we have become parents.",
+      "author": "Henry Ward Beecher",
+      "work": "Proverbs from Plymouth Pulpit (1887)",
+      "url": "https://archive.org/details/proverbsfromplym00beec"
+     },
+     {
+      "text": "There is no friendship, no love, like that of the parent for the child.",
+      "author": "Henry Ward Beecher",
+      "work": "Proverbs from Plymouth Pulpit (1887)",
+      "url": "https://archive.org/details/proverbsfromplym00beec"
+     },
+     {
+      "text": "Love is the greatest advantage a parent can give.",
+      "author": "Warren Buffett",
+      "qid": "74273",
+      "aid": "17826"
+     },
+     {
+      "text": "Remember that thou art not more indebted to thy parents for thy nature, than for their love and care.",
+      "author": "William Penn",
+      "work": "Fruits of Solitude",
+      "url": "https://archive.org/details/fruitssolitude00pennrich"
+     },
+     {
+      "text": "You have to love your children unselfishly. That is hard. But it is the only way.",
+      "author": "Barbara Bush",
+      "qid": "73818",
+      "aid": "7078"
+     },
+     {
+      "text": "No other success can compensate for failure in the home.",
+      "author": "David O. McKay",
+      "qid": "73274",
+      "aid": "9252"
+     }
+    ]
+   },
+   {
+    "title": "Children",
+    "quotes": [
+     {
+      "text": "Children are the world's most valuable resource and its best hope for the future.",
+      "author": "John F. Kennedy",
+      "qid": "73068",
+      "aid": "3567"
+     },
+     {
+      "text": "Give a little love to a child, and you get a great deal back.",
+      "author": "John Ruskin",
+      "work": "The Crown of Wild Olive",
+      "url": "https://www.gutenberg.org/ebooks/26716"
+     },
+     {
+      "text": "Every child is a born optimist; he is dreaming golden dreams.",
+      "author": "Swami Vivekananda",
+      "work": "Speeches and Writings of Swami Vivekananda (1899)",
+      "url": "https://archive.org/details/speecheswritings00viveuoft"
+     },
+     {
+      "text": "Life's aspirations come in the guise of children.",
+      "author": "Rabindranath Tagore",
+      "work": "Fireflies (1928)",
+      "url": "https://archive.org/details/fireflies0000unse"
+     },
+     {
+      "text": "Be perfectly honor bright with your children, and they will be your friends when you are old.",
+      "author": "Robert G. Ingersoll",
+      "work": "Ingersollia",
+      "url": "https://www.gutenberg.org/ebooks/38106"
+     },
+     {
+      "text": "Children learn how to make good decisions by making decisions, not by following directions.",
+      "author": "Alfie Kohn",
+      "qid": "75160",
+      "aid": "18005"
+     },
+     {
+      "text": "It is better to keep children to their duty by a sense of honor and by kindness than by fear.",
+      "author": "Terence",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "To make your children capable of honesty is the beginning of education.",
+      "author": "John Ruskin",
+      "qid": "73991",
+      "aid": "13681"
+     },
+     {
+      "text": "To find oneself eclipsed in intelligence by one's children is a delight to all the world.",
+      "author": "Thiruvalluvar",
+      "work": "The Kural, translated by V. V. S. Aiyar (1916)",
+      "url": "https://archive.org/details/in.ernet.dli.2015.203867"
+     }
+    ]
+   },
+   {
+    "title": "Family and the wider world",
+    "quotes": [
+     {
+      "text": "When you look at your life the greatest happinesses are family happinesses.",
+      "author": "Joyce Brothers",
+      "qid": "73383",
+      "aid": "17409"
+     },
+     {
+      "text": "Families are the best place to learn and practice mutual tolerance and acceptance.",
+      "author": "Begum Aga Khan",
+      "qid": "75015",
+      "aid": "17980"
+     },
+     {
+      "text": "Let us impart all the blessings we possess, or ask for ourselves, to the whole family of mankind.",
+      "author": "George Washington",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1904)",
+      "url": "https://archive.org/details/fortythousandquo001097mbp"
+     },
+     {
+      "text": "Don't worry so much where you live but how you live. Make the family of man your family as well.",
+      "author": "Edgar Cayce",
+      "qid": "73585",
+      "aid": "17668"
+     },
+     {
+      "text": "The man who loves home best, and loves it most unselfishly, loves his country best.",
+      "author": "Josiah Gilbert Holland",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1916)",
+      "url": "https://archive.org/details/40000Quotations"
+     }
+    ]
+   }
+  ],
+  "proverbs": [
+   {
+    "text": "No temple is more beautiful than one's mother.",
+    "author": "Tamil Proverb",
+    "work": "A Classified Collection of Tamil Proverbs, H. Jensen (1897)",
+    "url": "https://archive.org/details/classifiedcollec00jensiala"
+   },
+   {
+    "text": "Mother's love is ever in its spring.",
+    "author": "French Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Mother's truth keeps constant youth.",
+    "author": "German Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Every mother's child is handsome.",
+    "author": "German Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "A child is a fruit, and water is a drink, that one never tires of.",
+    "author": "Tamil Proverb",
+    "work": "A Classified Collection of Tamil Proverbs, H. Jensen (1897)",
+    "url": "https://archive.org/details/classifiedcollec00jensiala"
    }
   ]
  }
