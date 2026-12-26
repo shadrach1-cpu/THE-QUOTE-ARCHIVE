@@ -31,7 +31,7 @@ NEW IN V4
 BROKEN IMAGES
 The 17 stitched-together gallery pictures were deleted from the site on 26 December 2026.
 
-The 53 other real photos in photos/ are included here with a thin white edge sliver trimmed off; upload them to replace the old ones.
+The 53 AI-generated pictures in photos/ (and their copies in the repo root) were deleted on 26 December 2026. Only real photos stay.
 
 NEW MUSIC AND PHOTOS (added later)
 - music/: 21 new Pixabay tracks + music/tracks.json (the site adds them to the music player automatically,
