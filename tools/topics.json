@@ -8041,5 +8041,332 @@
     "url": "https://archive.org/details/collectionofchin00scar"
    }
   ]
+ },
+ {
+  "slug": "old-age",
+  "name": "Old age",
+  "title": "Quotes about old age",
+  "photo": "photos/pixabay-biancamentil-landscape-1192669.jpg",
+  "photo_alt": "Low sun shining through tall old trees by a lake",
+  "photo_by": "biancamentil",
+  "photo_id": "1192669",
+  "search": "old age",
+  "intro": "On growing old well, staying young at heart, old friends, and the respect we owe to the people who came before us. For parents, grandparents and anyone with a birthday coming.",
+  "feature": {
+   "text": "To know how to grow old is the master work of wisdom, and one of the most difficult chapters in the great art of living.",
+   "author": "Henri-Frédéric Amiel",
+   "work": "Amiel's Journal",
+   "url": "https://www.gutenberg.org/ebooks/8545"
+  },
+  "sections": [
+   {
+    "title": "Growing old well",
+    "quotes": [
+     {
+      "text": "Ripe old age, cheerful, useful, and understanding, is one of the finest influences in the world.",
+      "author": "Ida Tarbell",
+      "work": "The Business of Being a Woman (1912)",
+      "url": "https://www.gutenberg.org/ebooks/16577"
+     },
+     {
+      "text": "It is time, indeed, that men and women both should cease to grow old in any other way than as the tree does, full of grace and honor.",
+      "author": "Margaret Fuller",
+      "work": "Woman in the Nineteenth Century (1845)",
+      "url": "https://archive.org/details/womanintheninete00fulluoft"
+     },
+     {
+      "text": "It is good to have been young in youth and, as years go on, to grow older.",
+      "author": "Robert Louis Stevenson",
+      "work": "Virginibus Puerisque (1881)",
+      "url": "https://archive.org/details/buspuerisstevvirginirich"
+     },
+     {
+      "text": "What is there on earth more beautiful than an aged person full of content and benevolence!",
+      "author": "Lydia Maria Child",
+      "work": "The Mother's Book (1831)",
+      "url": "https://archive.org/details/mothersbook1831chil"
+     },
+     {
+      "text": "To have a beautiful old age, you must live a beautiful youth, for we ourselves are posterity, and every man is his own ancestor.",
+      "author": "Elbert Hubbard",
+      "work": "Love, Life and Work",
+      "url": "https://www.gutenberg.org/ebooks/10417"
+     },
+     {
+      "text": "Old age is the repose of life; the rest that precedes the rest that remains.",
+      "author": "Robert Collyer",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "Help yourself to grow larger, broader, happier, more useful to humanity as the years go by.",
+      "author": "Orison Swett Marden",
+      "work": "The Joys of Living (1913)",
+      "url": "https://archive.org/details/joysofliving00mard"
+     }
+    ]
+   },
+   {
+    "title": "Young at heart",
+    "quotes": [
+     {
+      "text": "To keep the heart unwrinkled, to be hopeful, kindly, cheerful, reverent—that is to triumph over old age.",
+      "author": "Thomas Bailey Aldrich",
+      "qid": "73140",
+      "aid": "5640"
+     },
+     {
+      "text": "To be seventy years young is sometimes far more cheerful and hopeful than to be forty years old.",
+      "author": "Oliver Wendell Holmes Sr.",
+      "qid": "72998",
+      "aid": "17506"
+     },
+     {
+      "text": "There is an old age which has more youth of heart than youth itself!",
+      "author": "Edward Bulwer-Lytton",
+      "qid": "75173",
+      "aid": "16300"
+     },
+     {
+      "text": "The greatest conqueror of age is a cheerful, hopeful, loving spirit.",
+      "author": "Orison Swett Marden",
+      "work": "The Joys of Living (1913)",
+      "url": "https://archive.org/details/joysofliving00mard"
+     },
+     {
+      "text": "Nothing is old but the mind.",
+      "author": "Ralph Waldo Emerson",
+      "work": "Quoted in Dictionary of Quotations, ed. James Wood (1893)",
+      "url": "https://www.gutenberg.org/ebooks/48105"
+     },
+     {
+      "text": "How pleasant is the day when we give up striving to be young—or slender!",
+      "author": "William James",
+      "work": "The Principles of Psychology (1890)",
+      "url": "https://archive.org/details/theprinciplesofp01jameuoft"
+     },
+     {
+      "text": "Growth in power to see and to appreciate and to do should increase every year right into old age itself.",
+      "author": "Luther Gulick",
+      "work": "The Efficient Life (1907)",
+      "url": "https://archive.org/details/efficientlife00gulirich"
+     }
+    ]
+   },
+   {
+    "title": "What the years teach",
+    "quotes": [
+     {
+      "text": "The evening of life brings with it its lamps.",
+      "author": "Joseph Joubert",
+      "work": "Quoted in Treasury of Thought, ed. M. M. Ballou (1881)",
+      "url": "https://archive.org/details/treasuryofthough00ball"
+     },
+     {
+      "text": "One of the blessings of age is to learn not to part on a note of sharpness, to treasure the moments spent with those we love, and to make them whenever possible good to remember, for time is short.",
+      "author": "Eleanor Roosevelt",
+      "qid": "72427",
+      "aid": "2400"
+     },
+     {
+      "text": "One of the advantages of being over forty is that one begins to learn the difference between knowing and realising.",
+      "author": "Gustav Holst",
+      "qid": "73593",
+      "aid": "2569"
+     },
+     {
+      "text": "The things of childhood are only understood on the eve of old age, for these are the wisest years of man.",
+      "author": "Maxim Gorky",
+      "work": "The Confession (translated 1916)",
+      "url": "https://archive.org/details/confession00gork"
+     },
+     {
+      "text": "Youth, and the happy privileges of youth, are over; we have before us the less celebrated, but no less enjoyable satisfactions of middle age.",
+      "author": "Anne Judith Penny",
+      "work": "The Afternoon of Unmarried Life",
+      "url": "https://archive.org/details/afternoonunmarr00penngoog"
+     },
+     {
+      "text": "In growing old we become more foolish—and more wise.",
+      "author": "François de La Rochefoucauld",
+      "work": "Reflections; or Sentences and Moral Maxims",
+      "url": "https://www.gutenberg.org/ebooks/9105"
+     }
+    ]
+   },
+   {
+    "title": "Respect and family",
+    "quotes": [
+     {
+      "text": "Respect for the aged and for all who are older than one's self is a cardinal virtue in Tropical Africa.",
+      "author": "Mojola Agbebi",
+      "work": "Papers on Inter-Racial Problems (1911)",
+      "url": "https://archive.org/details/papersoninterrac00univiala"
+     },
+     {
+      "text": "Above all do we fulfil a duty toward our children when we give the place of honor to the grandparents.",
+      "author": "Charles Wagner",
+      "work": "The Simple Life",
+      "url": "https://www.gutenberg.org/ebooks/23092"
+     },
+     {
+      "text": "A true grandfather lives in others and loves his little ones.",
+      "author": "Charles Wagner",
+      "work": "The Home of the Soul",
+      "url": "https://archive.org/details/homeofsoul00wagn"
+     },
+     {
+      "text": "The freshness and enthusiasm of youth cheers the dreariness of age; and age can return the benefit an hundred fold, by its mild maxims of experience and wisdom.",
+      "author": "Lydia Maria Child",
+      "work": "The Mother's Book (1831)",
+      "url": "https://archive.org/details/mothersbook1831chil"
+     },
+     {
+      "text": "It is the duty, and ought to be the pleasure, of age and experience to warn and instruct youth, and to come to the aid of inexperience.",
+      "author": "William Cobbett",
+      "work": "Advice to Young Men",
+      "url": "https://archive.org/details/advicetoyoungmen00cobbuoft"
+     },
+     {
+      "text": "Old age is a benefaction because service to it ennobles all who render it.",
+      "author": "G. Stanley Hall",
+      "work": "Senescence: The Last Half of Life (1922)",
+      "url": "https://archive.org/details/senescencelastha00halliala"
+     }
+    ]
+   },
+   {
+    "title": "Old friends and old books",
+    "quotes": [
+     {
+      "text": "New things are the best things; old friends are the best friends.",
+      "author": "The Talmud",
+      "work": "Wit and Wisdom of the Talmud, ed. M. C. Peters (1900)",
+      "url": "https://archive.org/details/witwisdomoftalmu00peteuoft"
+     },
+     {
+      "text": "A man's oldest friend is his best.",
+      "author": "Plautus",
+      "work": "Quoted in Dictionary of Quotations, ed. James Wood (1893)",
+      "url": "https://www.gutenberg.org/ebooks/48105"
+     },
+     {
+      "text": "It is easy to say how we love new friends, and what we think of them, but words can never trace out all the fibers that knit us to the old.",
+      "author": "George Eliot",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "There is no beauty so welcome as new beauty in an old friend.",
+      "author": "Bradford Torrey",
+      "work": "The Clerk of the Woods (1903)",
+      "url": "https://archive.org/details/clerkofwoods00torriala"
+     },
+     {
+      "text": "It is books that teach us to refine our pleasures when young, and which, having so taught us, enable us to recall them with satisfaction when old.",
+      "author": "Leigh Hunt",
+      "work": "Quoted in A Treasury of Thought, ed. M. M. Ballou (1899)",
+      "url": "https://archive.org/details/treasuryofthoughball"
+     },
+     {
+      "text": "A short life has been given us by Nature, but the memory of a well-spent one is eternal.",
+      "author": "Cicero",
+      "work": "Quoted in Dictionary of Quotations, ed. James Wood (1893)",
+      "url": "https://www.gutenberg.org/ebooks/48105"
+     }
+    ]
+   },
+   {
+    "title": "Never too old to learn",
+    "quotes": [
+     {
+      "text": "It is better to learn late than never.",
+      "author": "Publilius Syrus",
+      "work": "The Moral Sayings of Publius Syrus",
+      "url": "https://archive.org/details/moralsayingspub00lymagoog"
+     },
+     {
+      "text": "The purpose of learning is growth, and our minds, unlike our bodies, can continue growing as we continue to live.",
+      "author": "Mortimer Adler",
+      "qid": "72983",
+      "aid": "17500"
+     },
+     {
+      "text": "You must continue learning as long as you do not know, and, if the proverb is to be believed, as long as you live.",
+      "author": "Seneca the Younger",
+      "work": "Quoted in Dictionary of Quotations, ed. James Wood (1893)",
+      "url": "https://www.gutenberg.org/ebooks/48105"
+     },
+     {
+      "text": "If we are wise we never leave school.",
+      "author": "Horace Fletcher",
+      "work": "The New Menticulture (1905)",
+      "url": "https://archive.org/details/newmenticultureo00flet"
+     }
+    ]
+   }
+  ],
+  "proverbs": [
+   {
+    "text": "An old man is not too old for a dance he has learnt.",
+    "author": "Igbo Proverb",
+    "work": "Report on the Ibo-Speaking Peoples of Nigeria, Part III: Proverbs, by N. W. Thomas (1913)",
+    "url": "https://archive.org/details/anthropologicalr03thomuoft"
+   },
+   {
+    "text": "Respect the elders, they are our fathers.",
+    "author": "Ewe Proverb",
+    "work": "The Ewe-Speaking Peoples, A. B. Ellis (1890)",
+    "url": "https://archive.org/details/ewespeakingpeopl0000abel"
+   },
+   {
+    "text": "No one is too old to learn.",
+    "author": "German Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Youth lives on hope, old age on memory.",
+    "author": "French Proverb",
+    "work": "Quoted in Dictionary of Quotations, ed. James Wood (1893)",
+    "url": "https://www.gutenberg.org/ebooks/48105"
+   },
+   {
+    "text": "An old man was in the world before a chief was born.",
+    "author": "Ashanti Proverb",
+    "work": "Ashanti Proverbs, R. S. Rattray (1916)",
+    "url": "https://archive.org/details/ashantiproverbst00rattuoft"
+   },
+   {
+    "text": "When there are no elders the town is ruined, and when the master dies the house is desolate.",
+    "author": "Yoruba Proverb",
+    "work": "The Yoruba-Speaking Peoples, A. B. Ellis (1894)",
+    "url": "https://archive.org/details/yorubaspeakingp00elligoog"
+   },
+   {
+    "text": "Old friends and old ways ought not to be disdained.",
+    "author": "Danish Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "The young bird doesn't crow until it hears the old ones.",
+    "author": "Tswana Proverb",
+    "work": "Among the Bantu Nomads, J. Tom Brown (1926)",
+    "url": "https://archive.org/details/amongbantunomads00brow"
+   },
+   {
+    "text": "You may study to old age and yet have things to learn.",
+    "author": "Chinese Proverb",
+    "work": "A Collection of Chinese Proverbs, W. Scarborough (1875)",
+    "url": "https://archive.org/details/collectionofchin00scar"
+   },
+   {
+    "text": "Sense comes with age.",
+    "author": "Spanish Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   }
+  ]
  }
 ]

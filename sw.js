@@ -1,4 +1,4 @@
-const CACHE_NAME = 'quote-archive-v24-money-health-creativity';
+const CACHE_NAME = 'quote-archive-v25-old-age';
 const APP_SHELL = [
   './',
   './index.html',
