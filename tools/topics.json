@@ -7106,5 +7106,940 @@
     "url": "https://archive.org/details/wg238"
    }
   ]
+ },
+ {
+  "slug": "money",
+  "name": "Money",
+  "title": "Quotes about money",
+  "photo": "photos/pixabay-tama66-road-6560656.jpg",
+  "photo_alt": "Green fields around a small village",
+  "photo_by": "Tama66",
+  "photo_id": "6560656",
+  "search": "wealth and happiness",
+  "intro": "Plain advice on earning, saving, staying out of debt and giving. It comes from people who knew what it was to have nothing, like Ignatius Sancho, who was born into slavery, and from people who grew very rich, like Andrew Carnegie.",
+  "feature": {
+   "text": "The be-all and end-all of life is not to get rich, but to enrich the world.",
+   "author": "B. C. Forbes",
+   "work": "Finance, Business and the Business of Life",
+   "url": "https://archive.org/details/cu31924032518452"
+  },
+  "sections": [
+   {
+    "title": "What money can and cannot do",
+    "quotes": [
+     {
+      "text": "The great thing is to use wealth wisely.",
+      "author": "John Lubbock",
+      "work": "The Use of Life (1894)",
+      "url": "https://archive.org/details/theuseoflife00lubbuoft"
+     },
+     {
+      "text": "It is a low and vulgar ambition to amass money, which should always be the slave, never the master, of man.",
+      "author": "Andrew Carnegie",
+      "work": "The Empire of Business (1908)",
+      "url": "https://archive.org/details/empireofbusiness1908carn"
+     },
+     {
+      "text": "Money, or even power, can never yield happiness unless it be accompanied by the goodwill of others.",
+      "author": "B. C. Forbes",
+      "work": "Keys to Success (1918)",
+      "url": "https://archive.org/details/keystosuccessper00forb"
+     },
+     {
+      "text": "To be content with what we possess is the greatest and most secure of riches.",
+      "author": "Cicero",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1916)",
+      "url": "https://archive.org/details/40000Quotations"
+     },
+     {
+      "text": "The love of money increases as wealth increases.",
+      "author": "Juvenal",
+      "work": "Quoted in Dictionary of Quotations, ed. James Wood (1893)",
+      "url": "https://www.gutenberg.org/ebooks/48105"
+     },
+     {
+      "text": "Poverty is not a virtue and wealth is not a crime.",
+      "author": "Julio R. Barcos",
+      "work": "Inter-America, December 1919",
+      "url": "https://archive.org/details/interamericamont321919newyuoft"
+     },
+     {
+      "text": "To have what we want is riches; but to be able to do without it is power.",
+      "author": "George MacDonald",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     }
+    ]
+   },
+   {
+    "title": "Earning it honestly",
+    "quotes": [
+     {
+      "text": "Industry, with good-nature and honesty, is the road to wealth.",
+      "author": "Ignatius Sancho",
+      "work": "Letters of the Late Ignatius Sancho (1782)",
+      "url": "https://archive.org/details/lettersoflateign00sanc_0"
+     },
+     {
+      "text": "All work that brings honest gain is honourable, whether it be of hand or mind.",
+      "author": "Samuel Smiles",
+      "work": "Self Help",
+      "url": "https://www.gutenberg.org/ebooks/935"
+     },
+     {
+      "text": "The natural thing to do is to work—to recognize that prosperity and happiness can be obtained only through honest effort.",
+      "author": "Henry Ford",
+      "work": "My Life and Work, with Samuel Crowther",
+      "url": "https://archive.org/details/mylifework00ford"
+     },
+     {
+      "text": "It takes courage to remain in honest poverty when others grow rich by fraud.",
+      "author": "Orison Swett Marden",
+      "work": "Pushing to the Front",
+      "url": "https://www.gutenberg.org/ebooks/21291"
+     },
+     {
+      "text": "The wealth that comes to a man through his efforts in furthering the work of the world and promoting the good of all is the only worthy wealth.",
+      "author": "John Burroughs",
+      "work": "Leaf and Tendril (1908)",
+      "url": "https://archive.org/details/cu31924000409486"
+     },
+     {
+      "text": "Invest in yourself, and you will never be poor.",
+      "author": "Orison Swett Marden",
+      "work": "Pushing to the Front (1911)",
+      "url": "https://archive.org/details/pushingtofront00mardgoog"
+     },
+     {
+      "text": "Having been poor is no shame, but being ashamed of it, is.",
+      "author": "Benjamin Franklin",
+      "work": "Poor Richard's Almanack",
+      "url": "https://archive.org/details/poorrichardsalma00franrich"
+     }
+    ]
+   },
+   {
+    "title": "Saving and spending",
+    "quotes": [
+     {
+      "text": "No income is too small to save something out of it.",
+      "author": "T. D. MacGregor",
+      "work": "Pushing Your Business",
+      "url": "https://archive.org/details/pushingyourbusin00macgrich"
+     },
+     {
+      "text": "If you would be wealthy, think of saving as well as of getting.",
+      "author": "Benjamin Franklin",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "Without economy you can't be rich; with it you need not be poor.",
+      "author": "T. D. MacGregor",
+      "work": "Pushing Your Business",
+      "url": "https://archive.org/details/pushingyourbusin00macgrich"
+     },
+     {
+      "text": "Frugality, when all is spent, comes too late.",
+      "author": "Seneca the Younger",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "Save something, however little, every year.",
+      "author": "John Lubbock",
+      "work": "The Use of Life",
+      "url": "https://archive.org/details/b29007719"
+     },
+     {
+      "text": "The great art in life now is not to know best how to earn a mere sustenance, but to learn the art of most profitable spending.",
+      "author": "Horace Fletcher",
+      "work": "The New Menticulture (1905)",
+      "url": "https://archive.org/details/newmenticultureo00flet"
+     },
+     {
+      "text": "There is an immense feeling of satisfaction in the thought that one has even a small banking account between one's self and poverty.",
+      "author": "Chimnabai II, Maharani of Baroda",
+      "work": "The Position of Women in Indian Life (1911)",
+      "url": "https://archive.org/details/positionofwomeni00chimuoft"
+     }
+    ]
+   },
+   {
+    "title": "Keeping out of debt",
+    "quotes": [
+     {
+      "text": "No man can be free who is in debt.",
+      "author": "Samuel Smiles",
+      "work": "Thrift",
+      "url": "https://archive.org/details/THRIFT"
+     },
+     {
+      "text": "There is no sacrifice too great to avoid the misery of debt.",
+      "author": "Orison Swett Marden",
+      "work": "Economy",
+      "url": "https://archive.org/details/economyselfdenyi00mard"
+     },
+     {
+      "text": "Creditors have better memories than debtors.",
+      "author": "Benjamin Franklin",
+      "work": "Poor Richard's Almanack",
+      "url": "https://archive.org/details/poorrichardsalma00franrich"
+     },
+     {
+      "text": "A small debt makes a man your debtor, a large one your enemy.",
+      "author": "Seneca the Younger",
+      "work": "Quoted in Dictionary of Quotations, ed. James Wood (1893)",
+      "url": "https://www.gutenberg.org/ebooks/48105"
+     },
+     {
+      "text": "Debt robs a man of his self-respect, and makes him almost despise himself.",
+      "author": "P. T. Barnum",
+      "work": "The Art of Money Getting",
+      "url": "https://archive.org/details/artofmoneygettin08581gut"
+     },
+     {
+      "text": "Poverty with freedom from debt is great wealth.",
+      "author": "Arabic saying",
+      "work": "Arabian Wisdom, tr. John Wortabet",
+      "url": "https://archive.org/details/arabianwisdomsel00wortuoft"
+     }
+    ]
+   },
+   {
+    "title": "Giving",
+    "quotes": [
+     {
+      "text": "The noblest of all charities is enabling the poor to earn a livelihood.",
+      "author": "The Talmud",
+      "work": "Wisdom and Wit of the Talmud (1919)",
+      "url": "https://archive.org/details/wisdomwitoftalmu00wood"
+     },
+     {
+      "text": "Probably the most generous people in the world are the very poor, who assume each other's burdens in the crises which come so often to the hard pressed.",
+      "author": "John D. Rockefeller",
+      "work": "Random Reminiscences of Men and Events (1909)",
+      "url": "https://archive.org/details/randomreminiscen00rock"
+     },
+     {
+      "text": "The wealth of kindness is wealth of wealth, in as much as the wealth of property is possessed even by the basest of men.",
+      "author": "Tiruvalluvar",
+      "work": "The Kural of Tiruvalluvar",
+      "url": "https://archive.org/details/kuraloftiruvallu00tirurich"
+     },
+     {
+      "text": "It is a noble privilege of the richer to do greater good.",
+      "author": "Lajos Kossuth",
+      "work": "Select Speeches of Kossuth (1853)",
+      "url": "https://www.gutenberg.org/ebooks/10691"
+     },
+     {
+      "text": "Poor are the men that give not, even though deemed wealthiest of all that flourish on the teeming ample earth!",
+      "author": "The Naladiyar",
+      "work": "The Naladiyar (1893)",
+      "url": "https://archive.org/details/b30095359"
+     },
+     {
+      "text": "It is only the generous giver who gets much.",
+      "author": "Orison Swett Marden",
+      "work": "Pushing to the Front",
+      "url": "https://www.gutenberg.org/ebooks/21291"
+     }
+    ]
+   }
+  ],
+  "proverbs": [
+   {
+    "text": "Borrowing money is peace, but the paying back again is trouble.",
+    "author": "Nupe Proverb",
+    "work": "Nupe Proverbs, A. W. Banfield (1916)",
+    "url": "https://archive.org/details/gmgnynupenupep00banf"
+   },
+   {
+    "text": "Saving is a greater art than gaining.",
+    "author": "German Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "If you would know what a dollar is worth, try to borrow it.",
+    "author": "Portuguese Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Wealth is a fog which is soon dispersed.",
+    "author": "Sotho Proverb",
+    "work": "The Basutos, Eugène Casalis (1861)",
+    "url": "https://archive.org/details/basutosortwentyt00casa"
+   },
+   {
+    "text": "By labour comes wealth.",
+    "author": "Yoruba Proverb",
+    "work": "The Yoruba-Speaking Peoples, A. B. Ellis (1894)",
+    "url": "https://archive.org/details/yorubaspeakingp00elligoog"
+   },
+   {
+    "text": "He who throws away money with his hands will seek it with his feet.",
+    "author": "Italian Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "If you cannot help men with money, help them with a cheerful face and a kindly bearing.",
+    "author": "Arab Proverb",
+    "work": "Arabian Wisdom, tr. John Wortabet (1907)",
+    "url": "https://www.gutenberg.org/ebooks/33109"
+   },
+   {
+    "text": "It is easy to spend, but hard to make money.",
+    "author": "Chinese Proverb",
+    "work": "A Collection of Chinese Proverbs, W. Scarborough (1875)",
+    "url": "https://archive.org/details/collectionofchin00scar"
+   },
+   {
+    "text": "He that is drunk with wine gets sober, he that is drunk with wealth does not.",
+    "author": "Swahili Proverb",
+    "work": "Swahili Tales, Edward Steere (1870)",
+    "url": "https://archive.org/details/swahilitalesasto00stee"
+   }
+  ]
+ },
+ {
+  "slug": "health",
+  "name": "Health and peace of mind",
+  "title": "Quotes about health and peace of mind",
+  "photo": "photos/pixabay-rperucho-water-8274680.jpg",
+  "photo_alt": "Clear shallow water among green plants",
+  "photo_by": "rperucho",
+  "photo_id": "8274680",
+  "search": "health and happiness",
+  "intro": "On looking after your body, sleeping well, worrying less and staying cheerful. These are words to think about. If you are ill, please see a doctor.",
+  "feature": {
+   "text": "Good health and good sense are two of life's greatest blessings.",
+   "author": "Publilius Syrus",
+   "work": "The Moral Sayings of Publius Syrus",
+   "url": "https://archive.org/details/moralsayingspub00lymagoog"
+  },
+  "sections": [
+   {
+    "title": "Good health",
+    "quotes": [
+     {
+      "text": "Health is the first of all liberties, and happiness gives us the energy which is the basis of health.",
+      "author": "Henri-Frédéric Amiel",
+      "work": "Amiel's Journal",
+      "url": "https://www.gutenberg.org/ebooks/8545"
+     },
+     {
+      "text": "If there be anything more valuable than life, it is sound health.",
+      "author": "Arabic saying",
+      "work": "Arabian Wisdom, tr. John Wortabet",
+      "url": "https://archive.org/details/arabianwisdomsel00wortuoft"
+     },
+     {
+      "text": "We all know that we can make ourselves ill, but few perhaps realize how much we can do to keep ourselves well.",
+      "author": "John Lubbock, 1st Baron Avebury",
+      "work": "The Pleasures of Life",
+      "url": "https://www.gutenberg.org/ebooks/7952"
+     },
+     {
+      "text": "Good health may be better than genius or wealth or honor.",
+      "author": "Newell Dwight Hillis",
+      "work": "A Man's Value to Society",
+      "url": "https://www.gutenberg.org/ebooks/28875"
+     },
+     {
+      "text": "Health is the soul that animates all enjoyments of life, which fade and are tasteless, if not dead, without it.",
+      "author": "William Temple",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     }
+    ]
+   },
+   {
+    "title": "Body and mind",
+    "quotes": [
+     {
+      "text": "If the body be overtired, it tires the mind.",
+      "author": "Robert Burton",
+      "work": "The Anatomy of Melancholy",
+      "url": "https://www.gutenberg.org/ebooks/10800"
+     },
+     {
+      "text": "Health is to the physical body what happiness is to the mind.",
+      "author": "David Starr Jordan",
+      "work": "The Strength of Being Clean",
+      "url": "https://archive.org/details/thestrengthofbe00jordrich"
+     },
+     {
+      "text": "The body must be trained to obey the mind; the mind must be trained to give the body commands worth obeying.",
+      "author": "Annie Payson Call",
+      "work": "Power Through Repose (1891)",
+      "url": "https://archive.org/details/powerthroughrepo00calliala"
+     },
+     {
+      "text": "Nothing is so good for one's happiness as to exchange preoccupations for occupations, and what is true of one's happiness is true of health.",
+      "author": "Jules Payot",
+      "work": "The Education of the Will",
+      "url": "https://archive.org/details/educationofwillt00payo"
+     },
+     {
+      "text": "Nature we have always with us, an inexhaustible storehouse of that which moves the heart, appeals to the mind, and fires the imagination—health to the body, a stimulus to the intellect, and joy to the soul.",
+      "author": "John Burroughs",
+      "work": "Leaf and Tendril (1908)",
+      "url": "https://archive.org/details/cu31924000409486"
+     },
+     {
+      "text": "Eat to live, and not live to eat.",
+      "author": "Benjamin Franklin",
+      "qid": "75240",
+      "aid": "416"
+     }
+    ]
+   },
+   {
+    "title": "Rest and sleep",
+    "quotes": [
+     {
+      "text": "Sleep is a generous robber: it gives in strength what it takes in time.",
+      "author": "Carmen Sylva",
+      "work": "Golden Thoughts of Carmen Sylva (translated 1900)",
+      "url": "https://archive.org/details/carmensylva00carmrich"
+     },
+     {
+      "text": "When we rest we should rest entirely.",
+      "author": "Annie Payson Call",
+      "work": "Nerves and Common Sense",
+      "url": "https://archive.org/details/cu31924031222288"
+     },
+     {
+      "text": "The mind must rest as well as work.",
+      "author": "Joseph Joubert",
+      "work": "Pensées",
+      "url": "https://archive.org/details/india.history.resource.84836"
+     },
+     {
+      "text": "Amusement of any kind is not wasting time, but economizing life.",
+      "author": "Samuel Smiles",
+      "work": "Thrift",
+      "url": "https://www.gutenberg.org/ebooks/14418"
+     },
+     {
+      "text": "It is difficult to rest if you are doing nothing.",
+      "author": "John Lubbock",
+      "work": "The Use of Life",
+      "url": "https://archive.org/details/b29007719"
+     },
+     {
+      "text": "Be still and things will speak to you.",
+      "author": "Frank Crane",
+      "work": "Lame and Lovely (1912)",
+      "url": "https://archive.org/details/lamelovelyessays00cranrich"
+     },
+     {
+      "text": "Sleep in peace, and wake in joy.",
+      "author": "Walter Scott",
+      "work": "Quoted in Treasury of Thought, ed. M. M. Ballou (1881)",
+      "url": "https://archive.org/details/treasuryofthough00ball"
+     }
+    ]
+   },
+   {
+    "title": "Worry less",
+    "quotes": [
+     {
+      "text": "You don't need to fear tomorrow if you have done your level best today.",
+      "author": "B. C. Forbes",
+      "work": "Forbes Epigrams (1922)",
+      "url": "https://archive.org/details/in.ernet.dli.2015.87797"
+     },
+     {
+      "text": "To worry is to endure an agony before its time, and so prolong your misery.",
+      "author": "Horace Fletcher",
+      "work": "The New Menticulture (1905)",
+      "url": "https://archive.org/details/newmenticultureo00flet"
+     },
+     {
+      "text": "It is the essence of worry that it is not concerned with the present, but either with the future or the past.",
+      "author": "Caleb Saleeby",
+      "work": "Worry: The Disease of the Age (1907)",
+      "url": "https://archive.org/details/worrydiseaseofag00saleuoft"
+     },
+     {
+      "text": "If you never accomplish anything else in life, get rid of worry.",
+      "author": "Orison Swett Marden",
+      "work": "Pushing to the Front",
+      "url": "https://www.gutenberg.org/ebooks/21291"
+     },
+     {
+      "text": "Fear is an alien to our life, and never a friend.",
+      "author": "Frank Channing Haddock",
+      "work": "The Culture of Courage",
+      "url": "https://archive.org/details/cultureofcourage00hadd"
+     },
+     {
+      "text": "Fear not the future, weep not for the past.",
+      "author": "Percy Bysshe Shelley",
+      "qid": "74709",
+      "aid": "7091"
+     }
+    ]
+   },
+   {
+    "title": "Peace of mind",
+    "quotes": [
+     {
+      "text": "We may all, if we will, secure peace of mind for ourselves.",
+      "author": "John Lubbock",
+      "work": "The Pleasures of Life",
+      "url": "https://archive.org/details/thepleasuresofli01lubbuoft"
+     },
+     {
+      "text": "True, lasting happiness dwells within, and is called soul's peace.",
+      "author": "Raden Adjeng Kartini",
+      "work": "Letters of a Javanese Princess (translated 1920)",
+      "url": "https://archive.org/details/lettersofjavanes00kart"
+     },
+     {
+      "text": "Every master of the deep things of life assures us that peace must be found within.",
+      "author": "Hugh Black",
+      "work": "Happiness",
+      "url": "https://archive.org/details/cu31924029199531"
+     },
+     {
+      "text": "You can control nothing but your own mind.",
+      "author": "Arnold Bennett",
+      "work": "The Human Machine",
+      "url": "https://www.gutenberg.org/ebooks/12811"
+     },
+     {
+      "text": "The secret of calm cheerfulness is kindliness; no person can be consistently cheerful and calm who does not consistently think kind thoughts.",
+      "author": "Arnold Bennett",
+      "work": "The Human Machine",
+      "url": "https://www.gutenberg.org/ebooks/12811"
+     },
+     {
+      "text": "Associating with others in our daily life, our heart should be calm.",
+      "author": "Kaibara Ekken",
+      "work": "The Way of Contentment, tr. Ken Hoshino (1913)",
+      "url": "https://archive.org/details/wayofcontentment00kaibrich"
+     },
+     {
+      "text": "Happiness comes from within, not from without.",
+      "author": "Plutarch",
+      "work": "Plutarch's Morals, tr. A. R. Shilleto",
+      "url": "https://www.gutenberg.org/ebooks/23639"
+     }
+    ]
+   },
+   {
+    "title": "Good cheer",
+    "quotes": [
+     {
+      "text": "Cheerfulness is a great moral tonic.",
+      "author": "John Lubbock",
+      "work": "The Use of Life",
+      "url": "https://archive.org/details/b29007719"
+     },
+     {
+      "text": "Cheerfulness is like money well expended in charity; the more we dispense of it, the greater our possession.",
+      "author": "Victor Hugo",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "Cheerfulness may be a smile on the face; optimism is the smile in the heart—when one is fighting hardest.",
+      "author": "William George Jordan",
+      "work": "The Crown of Individuality",
+      "url": "https://archive.org/details/crownofindividua00jordiala"
+     },
+     {
+      "text": "A stout heart and persistent cheerfulness will be more than a match for all your troubles.",
+      "author": "Orison Swett Marden",
+      "work": "The Joys of Living (1913)",
+      "url": "https://archive.org/details/joysofliving0000oris"
+     },
+     {
+      "text": "Joyfulness keeps the heart and face young.",
+      "author": "Orison Swett Marden",
+      "work": "Cheerfulness as a Life Power",
+      "url": "https://www.gutenberg.org/ebooks/18394"
+     },
+     {
+      "text": "Humor is the great thing, the saving thing. The minute it crops up, all our hardnesses yield, all our irritations and resentments flit away and a sunny spirit takes their place.",
+      "author": "Mark Twain",
+      "qid": "75384",
+      "aid": "7"
+     }
+    ]
+   }
+  ],
+  "proverbs": [
+   {
+    "text": "Health is the stepping-stone to wealth.",
+    "author": "Yoruba Proverb",
+    "work": "The Yoruba-Speaking Peoples, A. B. Ellis (1894)",
+    "url": "https://archive.org/details/yorubaspeakingp00elligoog"
+   },
+   {
+    "text": "Little with health is better than much with sickness.",
+    "author": "Moroccan Proverb",
+    "work": "Wit and Wisdom in Morocco, Edward Westermarck (1930)",
+    "url": "https://archive.org/details/witwisdominmoroc0000west_w5s4"
+   },
+   {
+    "text": "Though mountains shake, the mind should not be troubled.",
+    "author": "Tamil Proverb",
+    "work": "A Classified Collection of Tamil Proverbs, H. Jensen (1897)",
+    "url": "https://archive.org/details/classifiedcollec00jensiala"
+   },
+   {
+    "text": "He who has no worries makes himself some.",
+    "author": "Italian Proverb",
+    "work": "Quoted in Dictionary of Quotations, ed. James Wood (1893)",
+    "url": "https://www.gutenberg.org/ebooks/48105"
+   },
+   {
+    "text": "The cure for anger is silence.",
+    "author": "Persian Proverb",
+    "work": "A Collection of Proverbs in the Persian and Hindoostanee Languages, T. Roebuck (1824)",
+    "url": "https://archive.org/details/india.history.resource.106933"
+   },
+   {
+    "text": "If you eat, eat a portion, but do not eat all.",
+    "author": "Akan Proverb",
+    "work": "Wit and Wisdom from West Africa, R. F. Burton (1865)",
+    "url": "https://archive.org/details/witandwisdomfro01burtgoog"
+   },
+   {
+    "text": "Laughter makes good blood.",
+    "author": "Italian Proverb",
+    "work": "Quoted in Dictionary of Quotations, ed. James Wood (1893)",
+    "url": "https://www.gutenberg.org/ebooks/48105"
+   },
+   {
+    "text": "Better a little in peace and with right, than much with anxiety and strife.",
+    "author": "Danish Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   }
+  ]
+ },
+ {
+  "slug": "creativity",
+  "name": "Creativity",
+  "title": "Quotes about creativity",
+  "photo": "photos/pixabay-bohacekmarek-autumn-6690466.jpg",
+  "photo_alt": "Low sun shining through red autumn trees",
+  "photo_by": "bohacekmarek",
+  "photo_id": "6690466",
+  "search": "creativity",
+  "intro": "For anyone who writes, paints, sings, builds or wants to begin. Working artists are here, among them Van Gogh, Schumann, Isadora Duncan and Maya Angelou, with proverbs from Ghana, Germany and China.",
+  "feature": {
+   "text": "You can’t use up creativity. The more you use, the more you have.",
+   "author": "Maya Angelou",
+   "qid": "72447",
+   "aid": "3629"
+  },
+  "sections": [
+   {
+    "title": "Imagination",
+    "quotes": [
+     {
+      "text": "Imagination is more important than knowledge.",
+      "author": "Albert Einstein",
+      "qid": "29413",
+      "aid": "681"
+     },
+     {
+      "text": "The imagination has made more discoveries than the eye.",
+      "author": "Joseph Joubert",
+      "qid": "72407",
+      "aid": "8945"
+     },
+     {
+      "text": "To have ideas one must have imagination.",
+      "author": "Robert Henri",
+      "work": "The Art Spirit (1923)",
+      "url": "https://archive.org/details/bwb_Y0-BMB-824"
+     },
+     {
+      "text": "True originality consists not in a new manner but in a new vision.",
+      "author": "Edith Wharton",
+      "qid": "72880",
+      "aid": "7834"
+     },
+     {
+      "text": "Imagination, not invention, is the supreme master of art as of life.",
+      "author": "Joseph Conrad",
+      "qid": "29418",
+      "aid": "1590"
+     },
+     {
+      "text": "Imagination is the only true thing in the world!",
+      "author": "Sarah Orne Jewett",
+      "work": "Letters of Sarah Orne Jewett (1911)",
+      "url": "https://archive.org/details/sarahorneletter00jewerich"
+     },
+     {
+      "text": "All good things which exist are the fruits of originality.",
+      "author": "John Stuart Mill",
+      "qid": "5022",
+      "aid": "1631"
+     }
+    ]
+   },
+   {
+    "title": "Making art",
+    "quotes": [
+     {
+      "text": "Art is a passion or it is nothing.",
+      "author": "Roger Fry",
+      "work": "Vision and Design (1920)",
+      "url": "https://archive.org/details/visiondesign00fryr"
+     },
+     {
+      "text": "Art is the beautiful way of doing things.",
+      "author": "Elbert Hubbard",
+      "work": "Love, Life and Work",
+      "url": "https://www.gutenberg.org/ebooks/10417"
+     },
+     {
+      "text": "In order to attain to real Art one must work both hard and long.",
+      "author": "Vincent van Gogh",
+      "work": "The Letters of a Post-Impressionist (1912)",
+      "url": "https://archive.org/details/lettersofpostimp00goghuoft"
+     },
+     {
+      "text": "The artist who feels makes the public feel.",
+      "author": "Helena Modjeska",
+      "work": "Memories and Impressions (1910)",
+      "url": "https://archive.org/details/cu31924027156516"
+     },
+     {
+      "text": "Any artwork needs time and patience and needs above all a quiet mind.",
+      "author": "Flora Thompson",
+      "qid": "73280",
+      "aid": "17560"
+     },
+     {
+      "text": "Art and music are as necessary to the people as the air or bread, because art is the spiritual bread of mankind.",
+      "author": "Isadora Duncan",
+      "work": "The Art of the Dance (1928)",
+      "url": "https://archive.org/details/artofdance0000isad"
+     },
+     {
+      "text": "All art must make life greater, stronger, more moral, and more beautiful.",
+      "author": "Ellen Key",
+      "work": "The Younger Generation (1914)",
+      "url": "https://archive.org/details/youngergeneratio00keyeiala"
+     },
+     {
+      "text": "Art is the source of life; it is the spirit of progress; it gives the most precious of possessions to the soul—liberty.",
+      "author": "Romain Rolland",
+      "work": "Musicians of To-Day",
+      "url": "https://archive.org/details/musiciansoftoday16467gut"
+     },
+     {
+      "text": "Creative art is art that reveals beauty where we should have otherwise overlooked it, or more clearly than we have yet received.",
+      "author": "Ananda K. Coomaraswamy",
+      "work": "The Dance of Siva (1918)",
+      "url": "https://archive.org/details/danceofsivafourt00coomiala"
+     }
+    ]
+   },
+   {
+    "title": "Writing",
+    "quotes": [
+     {
+      "text": "The best you can write will be the best you are.",
+      "author": "Henry David Thoreau",
+      "work": "Early Spring in Massachusetts: from the Journal (1881)",
+      "url": "https://archive.org/details/earlyspringinmas00thor"
+     },
+     {
+      "text": "The best way to learn to write is to write.",
+      "author": "Elbert Hubbard",
+      "work": "Love, Life and Work",
+      "url": "https://www.gutenberg.org/ebooks/10417"
+     },
+     {
+      "text": "The first requisite in writing is a strong and lively manner of feeling.",
+      "author": "Madame de Staël",
+      "work": "Germany",
+      "url": "https://archive.org/details/germany00mlgoog"
+     },
+     {
+      "text": "Successful writers learn at last what they should learn at first—to be intelligently simple.",
+      "author": "Josh Billings",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "Hardly anything is so difficult in writing, as to write with ease.",
+      "author": "Julius Charles Hare",
+      "work": "Guesses at Truth",
+      "url": "https://archive.org/details/guessesattruth00harerich"
+     },
+     {
+      "text": "The only end of writing is to enable the readers better to enjoy life, or better to endure it.",
+      "author": "Samuel Johnson",
+      "qid": "72292",
+      "aid": "433"
+     },
+     {
+      "text": "Writing, to me, is simply thinking through my fingers.",
+      "author": "Isaac Asimov",
+      "qid": "75128",
+      "aid": "1491"
+     },
+     {
+      "text": "Poetry is wisdom that enchants the heart.",
+      "author": "Kahlil Gibran",
+      "work": "Sand and Foam (1926)",
+      "url": "https://archive.org/details/sandfoambookofap00gibr"
+     }
+    ]
+   },
+   {
+    "title": "Music",
+    "quotes": [
+     {
+      "text": "In the heart of every one is music.",
+      "author": "Thomas Tapper",
+      "work": "Music Talks with Children",
+      "url": "https://archive.org/details/musictalkswithch14339gut"
+     },
+     {
+      "text": "If your music proceeds from your heart it will touch the hearts of others.",
+      "author": "Robert Schumann",
+      "work": "Music and Musicians",
+      "url": "https://archive.org/details/musicmusicianse00schu"
+     },
+     {
+      "text": "Music is an implacable mirror of the soul.",
+      "author": "Romain Rolland",
+      "work": "Jean-Christophe",
+      "url": "https://archive.org/details/jeanchristophe00rolliala"
+     },
+     {
+      "text": "Music is the poetry of the air.",
+      "author": "Jean Paul",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "Life is incomplete without music and poetry.",
+      "author": "Stanton Davis Kirkham",
+      "work": "Outdoor Philosophy (1912)",
+      "url": "https://archive.org/details/outdoorphilosop00kirkgoog"
+     },
+     {
+      "text": "Simplicity is the soul of great music; as it is the mark of great passion.",
+      "author": "Ouida",
+      "work": "Wisdom, Wit, and Pathos",
+      "url": "https://archive.org/details/wisdomwitpathoss00ouidiala"
+     },
+     {
+      "text": "Music is wine to the imagination.",
+      "author": "Max Eastman",
+      "work": "Enjoyment of Poetry (1921)",
+      "url": "https://archive.org/details/enjoymentofpoetr00eastrich"
+     }
+    ]
+   },
+   {
+    "title": "Beauty and genius",
+    "quotes": [
+     {
+      "text": "Beauty is omnipresent, therefore everything is capable of giving us joy.",
+      "author": "Rabindranath Tagore",
+      "work": "Sadhana The Realisation of Life",
+      "url": "https://www.gutenberg.org/ebooks/6842"
+     },
+     {
+      "text": "We have to take everything as it comes, and to find beauty in everything.",
+      "author": "Rosa Luxemburg",
+      "work": "Letters from Prison (translated 1921)",
+      "url": "https://archive.org/details/lettersfrompriso00luxe"
+     },
+     {
+      "text": "To feel beauty is a better thing than to understand how we come to feel it.",
+      "author": "George Santayana",
+      "work": "The Sense of Beauty",
+      "url": "https://archive.org/details/thesenseofbeauty00santuoft"
+     },
+     {
+      "text": "When you reach the heart of life you shall find beauty in all things, even in the eyes that are blind to beauty.",
+      "author": "Kahlil Gibran",
+      "work": "Sand and Foam (1926)",
+      "url": "https://archive.org/details/sandfoambookofap00gibr"
+     },
+     {
+      "text": "Genius is nothing else than a sovereign capacity for patience.",
+      "author": "Georges-Louis Leclerc, Comte de Buffon",
+      "work": "Quoted in Dictionary of Quotations, ed. James Wood (1893)",
+      "url": "https://www.gutenberg.org/ebooks/48105"
+     },
+     {
+      "text": "Genius is an immense capacity for taking trouble.",
+      "author": "Thomas Carlyle",
+      "work": "Quoted in Many Thoughts of Many Minds, ed. Louis Klopsch (1896)",
+      "url": "https://www.gutenberg.org/ebooks/17112"
+     }
+    ]
+   }
+  ],
+  "proverbs": [
+   {
+    "text": "Practice makes the master.",
+    "author": "German Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Skill surpasses strength.",
+    "author": "French Proverb",
+    "work": "Quoted in Dictionary of Quotations, ed. James Wood (1893)",
+    "url": "https://www.gutenberg.org/ebooks/48105"
+   },
+   {
+    "text": "One learns by failing.",
+    "author": "French Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Art holds fast when all else is lost.",
+    "author": "German Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "When you do not know how to dance, then you say, ‘The drum is not sounding sweetly’.",
+    "author": "Ashanti Proverb",
+    "work": "Ashanti Proverbs, R. S. Rattray (1916)",
+    "url": "https://archive.org/details/ashantiproverbst00rattuoft"
+   },
+   {
+    "text": "How shall the people gather for the dance, if the sound of the drum is not heard?",
+    "author": "West African Proverb",
+    "work": "Proverbs of West Africa, C. J. Bender (1924)",
+    "url": "https://archive.org/details/proverbs-of-west-africa-bender"
+   },
+   {
+    "text": "When you go into some village, the songs which the children sing, the old folk once sang and left behind to them.",
+    "author": "Ashanti Proverb",
+    "work": "Ashanti Proverbs, R. S. Rattray (1916)",
+    "url": "https://archive.org/details/ashantiproverbst00rattuoft"
+   },
+   {
+    "text": "Most things are easy to learn, but hard to master.",
+    "author": "Chinese Proverb",
+    "work": "A Collection of Chinese Proverbs, W. Scarborough (1875)",
+    "url": "https://archive.org/details/collectionofchin00scar"
+   }
+  ]
  }
 ]
