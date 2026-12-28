@@ -3452,12 +3452,16 @@ function renderGrid(){
   const filtered = getFiltered();
   focusList = filtered.length ? filtered : quotes;
   const slice = filtered.slice(0, visibleCount);
-  grid.innerHTML = slice.length
-    ? slice.map(cardHTML).join('')
-    : `<div class="search-empty"><b>No cards found</b><span>Try a broader word, another drawer, or one of the topic suggestions above.</span><br><button class="icon-btn" id="emptySearchClear" type="button">Clear search</button></div>`;
-  statShown.textContent = slice.length;
   const srv = window.__archiveSearch;
   if(srv) srv.sync(filtered, visibleCount);
+  // Nothing on this page yet, but the archive database has not answered: say so instead of "No cards found".
+  const waiting = !slice.length && currentSearch.trim() && (!srv || srv.waiting());
+  grid.innerHTML = slice.length
+    ? slice.map(cardHTML).join('')
+    : waiting
+    ? `<div class="search-empty" role="status"><b>Searching…</b><span>Looking through the full archive. This can take up to a minute.</span></div>`
+    : `<div class="search-empty"><b>No cards found</b><span>Try a broader word, another drawer, or one of the topic suggestions above.</span><br><button class="icon-btn" id="emptySearchClear" type="button">Clear search</button></div>`;
+  statShown.textContent = slice.length;
   updateSearchUI(filtered.length);
   loadMoreBtn.style.display = (filtered.length > visibleCount || (srv && srv.hasMore())) ? 'inline-flex' : 'none';
 }
@@ -6857,6 +6861,7 @@ renderRecentQuotes();
   };
   const MIN_TERM = 3;
   let online = false;
+  let connecting = true;     // until the server first answers, or we give up on it
 
   // ---- Quote language -------------------------------------------------------------
   // English by default (the server does the same). Other languages appear once the
@@ -7215,6 +7220,7 @@ renderRecentQuotes();
     total: () => srv.total,
     hasMore: () => srv.hasMore,
     loading: () => srv.loading || srv.pending,
+    waiting: () => connecting || srv.loading || srv.pending,
     sync
   };
 
@@ -7236,6 +7242,7 @@ renderRecentQuotes();
       // The free server sleeps when idle; the first request can take ~1 minute.
       const stats = await apiGet('/stats', 75000);
       online = true;
+      connecting = false;
       setServerStatus('online · ' + archiveCountLabel(stats.public_quotes) + ' published quotations searchable from the archive database.');
       // Headline counts: the archive database holds far more than the cards built into this page.
       const total = Number(stats.public_quotes || 0);
@@ -7257,7 +7264,9 @@ renderRecentQuotes();
         setServerStatus('waking up… the built-in archive is ready in the meantime.');
         setTimeout(() => connect(attempt + 1), 5000);
       }else{
+        connecting = false;
         setServerStatus('offline right now — the built-in archive is fully usable.');
+        if(currentSearch.trim()) renderGrid();
       }
     }
   }
