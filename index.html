@@ -3489,6 +3489,27 @@ function applyURLSearch(){
   }catch{}
 }
 
+/* A visitor who arrives with a search word (topic-page buttons, shared links) lands on
+   the results, not the top. Reload and back keep the place the browser remembers. */
+function showArrivalResults(){
+  try{
+    const url = new URL(window.location.href);
+    if(!(url.searchParams.get('q') || '').trim() || url.searchParams.get('quote') || url.hash) return;
+    const nav = performance.getEntriesByType('navigation')[0];
+    if(nav && nav.type !== 'navigate') return;
+    const target = document.getElementById('searchTools');
+    const go = () => target.scrollIntoView({behavior:'instant', block:'start'});
+    const events = ['wheel','touchstart','pointerdown','keydown'];
+    // Parts above the results fill in late, so hold the place until they settle or the visitor moves.
+    const watch = 'ResizeObserver' in window ? new ResizeObserver(go) : null;
+    const stop = () => { watch?.disconnect(); events.forEach(e => window.removeEventListener(e, stop)); };
+    events.forEach(e => window.addEventListener(e, stop, {passive:true}));
+    go();
+    watch?.observe(document.body);
+    setTimeout(stop, 5000);
+  }catch{}
+}
+
 function syncSearchURL(){
   try{
     const url = new URL(window.location.href);
@@ -6631,6 +6652,7 @@ searchCategory.value = currentCategory;
 renderGrid();
 renderFavorites();
 openQuoteFromURL();
+showArrivalResults();
 renderQOTD();
 updateStreak();
 updateIndexedCount();
