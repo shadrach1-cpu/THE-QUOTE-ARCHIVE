@@ -8,7 +8,7 @@
   "photo_by": "SonyUser",
   "photo_id": "5237939",
   "search": "courage",
-  "intro": "Courage does not mean having no fear. The people quoted here, from Seneca and Samuel Smiles to Mark Twain and Marcus Garvey, mostly agree on that: the brave feel afraid too, and go on.",
+  "intro": "Courage does not mean having no fear. The people quoted here, from Seneca and Mark Twain to Marcus Garvey and the South African writer Tiyo Soga, mostly agree on that: the brave feel afraid too, and go on.",
   "feature": {
    "text": "Courage is resistance to fear, mastery of fear—not absence of fear.",
    "author": "Mark Twain",
@@ -72,6 +72,59 @@
       "author": "Florence Scovel Shinn",
       "work": "The Game of Life and How to Play It (1925)",
       "url": "https://archive.org/details/gameoflifehowtop00shin"
+     },
+     {
+      "text": "Whatever you know that you can do or say, do it, say it, even when the doing or the saying is attended with fear.",
+      "author": "Tiyo Soga",
+      "work": "The Inheritance of My Children, in Tiyo Soga by J. A. Chalmers (1878)",
+      "url": "https://archive.org/details/tiyosogapageofso00chalrich"
+     },
+     {
+      "text": "Very few men are born brave, but any man can make himself brave if he tries—and especially if he begins trying when he is a boy.",
+      "author": "Robert Baden-Powell",
+      "work": "Scouting for Boys (1908)",
+      "url": "https://archive.org/details/bwb_KQ-325-846"
+     }
+    ]
+   },
+   {
+    "title": "What fear does to us",
+    "quotes": [
+     {
+      "text": "Fear enslaves, courage liberates—and that always.",
+      "author": "Frederick W. Robertson",
+      "work": "Sermons Preached at Brighton",
+      "url": "https://archive.org/details/sermonspreachedat00robe"
+     },
+     {
+      "text": "The worst sorrows in life are not its losses and misfortunes, but its fears.",
+      "author": "A. C. Benson",
+      "work": "The Altar Fire (1907)",
+      "url": "https://archive.org/details/altarfire00bens"
+     },
+     {
+      "text": "The anticipation of misfortune may prove a greater misfortune than the misfortune itself.",
+      "author": "W. J. Dawson",
+      "work": "The Book of Courage (1911)",
+      "url": "https://archive.org/details/bookcourage00dawsgoog"
+     },
+     {
+      "text": "They whom the fear of failure can deter never do the greatest things.",
+      "author": "John Lancaster Spalding",
+      "work": "Glimpses of Truth (1903)",
+      "url": "https://archive.org/details/glimpsesoftruthw00spaluoft"
+     },
+     {
+      "text": "It is fear that brings misery, fear that brings death, fear that breeds evil.",
+      "author": "Swami Vivekananda",
+      "work": "Lectures from Colombo to Almora (1897)",
+      "url": "https://archive.org/details/in.ernet.dli.2015.31649"
+     },
+     {
+      "text": "There is great beauty in going through life fearlessly. Half our fears are baseless, the other half discreditable.",
+      "author": "Christian Nestell Bovee",
+      "work": "Quoted in A Treasury of Thought, ed. M. M. Ballou (1899)",
+      "url": "https://archive.org/details/treasuryofthoughball"
      }
     ]
    },
@@ -137,6 +190,118 @@
       "author": "Seneca the Younger",
       "work": "Quoted in A Dictionary of Thoughts, ed. Tryon Edwards (1906)",
       "url": "https://archive.org/details/adictionarythou00edwagoog"
+     },
+     {
+      "text": "Heroism in great moments is the natural blossom of a life that in its little moments is fine and fearless.",
+      "author": "Sister Nivedita",
+      "work": "Religion and Dharma (1915)",
+      "url": "https://archive.org/details/religiondharma00niverich"
+     },
+     {
+      "text": "The man who keeps the torch of the ideal burning bright in the gray air of a drudging and monotonous life, is probably doing the most heroic thing that man can ever do.",
+      "author": "W. J. Dawson",
+      "work": "The Book of Courage (1911)",
+      "url": "https://archive.org/details/bookcourage00dawsgoog"
+     },
+     {
+      "text": "It is courage especially that redeems life from the curse of commonness.",
+      "author": "Theodore T. Munger",
+      "work": "On the Threshold (1891)",
+      "url": "https://archive.org/details/onthreshold00mungrich"
+     },
+     {
+      "text": "To be brave in misfortune is to be worthy of manhood; to be wise in misfortune is to conquer fate.",
+      "author": "Agnes Repplier",
+      "work": "Under Dispute (1924)",
+      "url": "https://archive.org/details/underdispute00repp"
+     }
+    ]
+   },
+   {
+    "title": "Daring to try",
+    "quotes": [
+     {
+      "text": "Everything worth having is found only on the yonder side of a risk.",
+      "author": "Charles H. Brent",
+      "work": "Prisoners of Hope (1915)",
+      "url": "https://archive.org/details/prisonersofhopeo00bren"
+     },
+     {
+      "text": "Courage hears the call of adventure, and adventures happen only to the adventurous.",
+      "author": "W. J. Dawson",
+      "work": "The Book of Courage (1911)",
+      "url": "https://archive.org/details/bookcourage00dawsgoog"
+     },
+     {
+      "text": "It is the coward alone for whom defeat is final.",
+      "author": "W. J. Dawson",
+      "work": "The Book of Courage (1911)",
+      "url": "https://archive.org/details/bookcourage00dawsgoog"
+     },
+     {
+      "text": "Do not seek for a great thing, and do not be afraid of a great thing if it comes.",
+      "author": "James Freeman Clarke",
+      "work": "Self-Culture (1880)",
+      "url": "https://archive.org/details/selfculturephysi00clar"
+     },
+     {
+      "text": "Begin what you fear to undertake, and half its difficulties will vanish.",
+      "author": "Orison Swett Marden",
+      "work": "The Victorious Attitude",
+      "url": "https://www.gutenberg.org/ebooks/41901"
+     },
+     {
+      "text": "Dare to err and to dream; a deep meaning often lies in the play of a child.",
+      "author": "Friedrich Schiller",
+      "work": "Quoted in Dictionary of Quotations, ed. James Wood (1893)",
+      "url": "https://www.gutenberg.org/ebooks/48105"
+     },
+     {
+      "text": "If there is no struggle there is no strength.",
+      "author": "Margaret Slattery",
+      "work": "The Girl in Her Teens (1910)",
+      "url": "https://archive.org/details/girlinherteens00slatrich"
+     }
+    ]
+   },
+   {
+    "title": "Where courage comes from",
+    "quotes": [
+     {
+      "text": "Courage is the thing. All goes if courage goes.",
+      "author": "J. M. Barrie",
+      "work": "Courage (1922)",
+      "url": "https://archive.org/details/courage10767gut"
+     },
+     {
+      "text": "There is no one quality of the human mind that is so contagious as courage.",
+      "author": "William H. Ferris",
+      "work": "The African Abroad, vol. 1 (1913)",
+      "url": "https://archive.org/details/africanabroadorh01ferr"
+     },
+     {
+      "text": "Love is the secret of true courage.",
+      "author": "Charles Wagner",
+      "work": "Courage",
+      "url": "https://archive.org/details/cu31924029201007"
+     },
+     {
+      "text": "A clear conviction in the mind gives strength and courage to the weakest person.",
+      "author": "James Freeman Clarke",
+      "work": "Self-Culture (1880)",
+      "url": "https://archive.org/details/selfculturephysi00clar"
+     },
+     {
+      "text": "If one has not the quality of courage, cultivate it.",
+      "author": "Frances E. Willard",
+      "work": "Occupations for Women",
+      "url": "https://archive.org/details/occupationsforwo00will"
+     },
+     {
+      "text": "Worth-while work demands the finest kind of courage, and with perfect fairness work gives back courage to those who put courage into it.",
+      "author": "John T. Faris",
+      "work": "The Book of Courage (1924)",
+      "url": "https://archive.org/details/thebookofcourage32438gut"
      }
     ]
    },
@@ -214,6 +379,42 @@
       "author": "Marcus Garvey",
       "work": "Philosophy and Opinions of Marcus Garvey (1923)",
       "url": "https://archive.org/details/philosophy-and-opinions-of-marcus-garvey"
+     },
+     {
+      "text": "Insult no human being; but fear no man when you are in the right.",
+      "author": "Tiyo Soga",
+      "work": "The Inheritance of My Children, in Tiyo Soga by J. A. Chalmers (1878)",
+      "url": "https://archive.org/details/tiyosogapageofso00chalrich"
+     },
+     {
+      "text": "Bravery is not a quality of the body, it is of the soul.",
+      "author": "Mahatma Gandhi",
+      "work": "Young India, 1919-1922",
+      "url": "https://archive.org/details/in.ernet.dli.2015.211536"
+     },
+     {
+      "text": "It is sometimes your duty to assert yourself, and it is often nothing but sloth and moral cowardice that prevents you from doing it.",
+      "author": "Maude Royden",
+      "work": "Women at the World's Crossroads (1922)",
+      "url": "https://archive.org/details/womenattheworlds00royduoft"
+     },
+     {
+      "text": "Many a soldier is brave on parade, who would not shine on a field of battle.",
+      "author": "Julia Ward Howe",
+      "work": "Modern Society (1881)",
+      "url": "https://archive.org/details/modernsocietyhow00howeiala"
+     },
+     {
+      "text": "A man who hides what he thinks or who dares not say what he thinks, is not an honorable man.",
+      "author": "José Martí",
+      "work": "Grains of Gold, in Inter-America, October 1918",
+      "url": "https://archive.org/details/interamericamont211918newyuoft"
+     },
+     {
+      "text": "In every country there are women—though they may be a mere handful—who are above class, above nationality, and dare to be themselves.",
+      "author": "Zeyneb Hanoum",
+      "work": "A Turkish Woman's European Impressions (1913)",
+      "url": "https://archive.org/details/turkishwomanseur00zeyn"
      }
     ]
    }
@@ -260,6 +461,48 @@
     "author": "Chinese Proverb",
     "work": "A Collection of Chinese Proverbs, W. Scarborough (1875)",
     "url": "https://archive.org/details/collectionofchin00scar"
+   },
+   {
+    "text": "When a ram is brave, its courage comes from its heart and not from its horns.",
+    "author": "Ashanti Proverb",
+    "work": "Ashanti Proverbs, R. S. Rattray (1916)",
+    "url": "https://archive.org/details/ashantiproverbst00rattuoft"
+   },
+   {
+    "text": "A timid person does not enjoy the world.",
+    "author": "Nupe Proverb",
+    "work": "Nupe Proverbs, A. W. Banfield (1916)",
+    "url": "https://archive.org/details/gmgnynupenupep00banf"
+   },
+   {
+    "text": "There are three things worth having in this world: courage, good sense, and caution.",
+    "author": "Hausa Proverb",
+    "work": "Hausa Proverbs, G. Merrick (1905)",
+    "url": "https://archive.org/details/hausaproverbs00merrrich"
+   },
+   {
+    "text": "A coward will never accomplish great things.",
+    "author": "West African Proverb",
+    "work": "Proverbs of West Africa, C. J. Bender (1924)",
+    "url": "https://archive.org/details/proverbs-of-west-africa-bender"
+   },
+   {
+    "text": "He who is afraid of a thing gives it power over him.",
+    "author": "Moroccan Proverb",
+    "work": "Wit and Wisdom in Morocco, Edward Westermarck (1930)",
+    "url": "https://archive.org/details/witwisdominmoroc0000west_w5s4"
+   },
+   {
+    "text": "He who enters a river may fear, but the river itself fears not.",
+    "author": "Yoruba Proverb",
+    "work": "A Vocabulary of the Yoruba Language, by Samuel Crowther (1852)",
+    "url": "https://archive.org/details/vocabularyofyoru00crow"
+   },
+   {
+    "text": "If you like honey, fear not the bees.",
+    "author": "Wolof Proverb",
+    "work": "Wit and Wisdom from West Africa, R. F. Burton (1865)",
+    "url": "https://archive.org/details/witandwisdomfro01burtgoog"
    }
   ]
  },
