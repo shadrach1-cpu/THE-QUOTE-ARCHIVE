@@ -616,7 +616,7 @@ def render_topic(t: dict, topics: list[dict]) -> str:
             f'<p class="who">— {who}</p>{button}</article>\n'
             f'<h1>{esc(t["title"])}</h1>\n<p class="topic-lede">{esc(t["intro"])}</p>\n<ul class="jump">{jump}</ul>\n'
             + "\n".join(f'<section><h2 id="{k}">{esc(h)}</h2>{topic_quotes(q, up)}</section>' for k, h, q in parts)
-            + ("\n" if t.get("kind") == "proverbs" else f'\n<p class="topic-end"><a class="btn" href="{up}?q={esc(urllib.parse.quote(t["search"]))}">Search for more about {esc(t["name"].lower())}</a></p>\n')
+            + ("\n" if t.get("kind") == "proverbs" or not t.get("search") else f'\n<p class="topic-end"><a class="btn" href="{up}?q={esc(urllib.parse.quote(t["search"]))}">Search for more about {esc(t["name"].lower())}</a></p>\n')
             + f'<p class="source" style="color:#9a937f">{"Each proverb is given in the words of the book it was printed in. Tap a book title to see where it comes from." if t.get("kind") == "proverbs" else "Each author is named as the source gives it. Tap a quote or a book title to see where it comes from."}'
             f' Photo by <a href="https://pixabay.com/photos/id-{t["photo_id"]}/" rel="noopener nofollow">{esc(t["photo_by"])}</a> on Pixabay.</p>\n'
             f'<section><h2>More topics</h2>{topic_cards(nearby_topics(t, topics), up, "../")}<p class="topic-end"><a class="btn" href="../">All topics</a></p></section></div>')

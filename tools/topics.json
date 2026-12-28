@@ -6207,5 +6207,904 @@
   "proverbs": [],
   "kind": "proverbs",
   "description": "African proverbs of the Yoruba, Igbo, Hausa, Ashanti, Wolof, Swahili, Tswana and other peoples, each with the book it comes from."
+ },
+ {
+  "slug": "womens-voices",
+  "name": "Women's voices",
+  "title": "Quotes by women",
+  "photo": "photos/pixabay-biancamentil-landscape-1192669.jpg",
+  "photo_alt": "A leaning tree beside a lake at sunrise",
+  "photo_by": "biancamentil",
+  "photo_id": "1192669",
+  "search": "",
+  "intro": "Words from women who wrote, taught, marched and led, from Mary Wollstonecraft and Emmeline Pankhurst to Wangari Maathai and Maya Angelou. Many of them were told to be quiet. They were not.",
+  "feature": {
+   "text": "Develop enough courage so that you can stand up for yourself and then stand up for somebody else.",
+   "author": "Maya Angelou",
+   "qid": "72881",
+   "aid": "3629"
+  },
+  "sections": [
+   {
+    "title": "Being yourself",
+    "quotes": [
+     {
+      "text": "You free. Nothing and nobody is obliged to save you but you.",
+      "author": "Toni Morrison",
+      "qid": "73673",
+      "aid": "9293"
+     },
+     {
+      "text": "Be your own judge and your own helper.",
+      "author": "Margaret Fuller",
+      "work": "Woman in the Nineteenth Century",
+      "url": "https://www.gutenberg.org/ebooks/8642"
+     },
+     {
+      "text": "One must possess a very thorough knowledge of men before having the courage to be solely and simply oneself.",
+      "author": "Carmen Sylva",
+      "work": "Golden Thoughts of Carmen Sylva (translated 1900)",
+      "url": "https://archive.org/details/carmensylva00carmrich"
+     },
+     {
+      "text": "One must dare to be happy.",
+      "author": "Gertrude Stein",
+      "qid": "73937",
+      "aid": "421"
+     },
+     {
+      "text": "Every one to his own garment, to every one his own freedom.",
+      "author": "George Sand",
+      "work": "Letters of George Sand (1886)",
+      "url": "https://archive.org/details/lettersgeorgesa03sandgoog"
+     },
+     {
+      "text": "Independence I have long considered as the grand blessing of life, the basis of every virtue; and independence I will ever secure by contracting my wants, though I were to live on a barren heath.",
+      "author": "Mary Wollstonecraft",
+      "qid": "73147",
+      "aid": "11291"
+     },
+     {
+      "text": "At the studio, all are equal; we have neither name nor family; we are no more the daughter of our mother, we are ourselves, we are an individual, and before us is art, and nothing else.",
+      "author": "Marie Bashkirtseff",
+      "work": "Journal of Marie Bashkirtseff",
+      "url": "https://archive.org/details/JournalOfMarieBashkirtseff"
+     }
+    ]
+   },
+   {
+    "title": "Equal rights",
+    "quotes": [
+     {
+      "text": "Women have made the people who made the world, and will always continue so to do.",
+      "author": "Charlotte Perkins Gilman",
+      "work": "Women and Economics",
+      "url": "https://archive.org/details/womeneconomicsst00gilmuoft"
+     },
+     {
+      "text": "History tells us that every oppressed class gained true liberation from its masters through its own efforts.",
+      "author": "Emma Goldman",
+      "work": "Anarchism and Other Essays (1910)",
+      "url": "https://archive.org/details/anarchismotheres00gold"
+     },
+     {
+      "text": "Women might certainly study the art of healing, and be physicians as well as nurses.",
+      "author": "Mary Wollstonecraft",
+      "work": "A Vindication of the Rights of Woman",
+      "url": "https://archive.org/details/AVindicationOfTheRightsOfWoman"
+     },
+     {
+      "text": "The virtues dearest to men—truth, courage, justice—must be taught to women.",
+      "author": "Charlotte Perkins Gilman",
+      "work": "His Religion and Hers (1923)",
+      "url": "https://archive.org/details/in.ernet.dli.2015.188794"
+     },
+     {
+      "text": "All women are dissatisfied with their position as inferiors, and their dissatisfaction increases in exact ratio with their intelligence and development.",
+      "author": "Elizabeth Cady Stanton",
+      "work": "Eighty Years and More (1898)",
+      "url": "https://archive.org/details/cu31924032654315"
+     },
+     {
+      "text": "Men make the moral code and they expect women to accept it.",
+      "author": "Emmeline Pankhurst",
+      "work": "My Own Story (1914)",
+      "url": "https://www.gutenberg.org/ebooks/34856"
+     },
+     {
+      "text": "A woman is stoned for an action which a perfect gentleman may commit with impunity.",
+      "author": "Carmen Sylva",
+      "work": "Golden Thoughts of Carmen Sylva (translated 1900)",
+      "url": "https://archive.org/details/carmensylva00carmrich"
+     },
+     {
+      "text": "Neither is the woman without the man, nor the man without the woman, the completed human intelligence.",
+      "author": "Olive Schreiner",
+      "work": "Woman and Labour (1911)",
+      "url": "https://archive.org/details/womanlabour00schrrich"
+     }
+    ]
+   },
+   {
+    "title": "Courage",
+    "quotes": [
+     {
+      "text": "He who is afraid, yet goes to meet danger, is braver than he who is not afraid.",
+      "author": "Marie Bashkirtseff",
+      "work": "Letters of Marie Bashkirtseff (translated 1891)",
+      "url": "https://archive.org/details/india.history.resource.92027"
+     },
+     {
+      "text": "The keenest weapon is powerless unless it is courageously wielded.",
+      "author": "Emmeline Pankhurst",
+      "work": "My Own Story (1914)",
+      "url": "https://www.gutenberg.org/ebooks/34856"
+     },
+     {
+      "text": "The thing you fear most has no power. Your fear of it is what has the power. Facing the truth really will set you free.",
+      "author": "Oprah Winfrey",
+      "qid": "73687",
+      "aid": "17269"
+     },
+     {
+      "text": "All the world is full of suffering. It is also full of overcoming.",
+      "author": "Helen Keller",
+      "qid": "73059",
+      "aid": "3579"
+     },
+     {
+      "text": "Liberty lends us her wings and Hope guides us by her star.",
+      "author": "Charlotte Brontë",
+      "qid": "72848",
+      "aid": "17462"
+     },
+     {
+      "text": "The man who assumes that a new degree of virtue is possible, thereby makes it real and tangible to those who long to possess it but lack courage.",
+      "author": "Jane Addams",
+      "work": "Newer Ideals of Peace (1907)",
+      "url": "https://archive.org/details/neweridealsofpea00addauoft"
+     },
+     {
+      "text": "We want deeper sincerity of motive, a greater courage in speech and earnestness in action.",
+      "author": "Sarojini Naidu",
+      "qid": "72240",
+      "aid": "17253"
+     }
+    ]
+   },
+   {
+    "title": "Learning and work",
+    "quotes": [
+     {
+      "text": "Education keeps the key of life; and a liberal education insures the first conditions of freedom—namely, adequate knowledge and accustomed thought.",
+      "author": "Julia Ward Howe",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "The mind has a light of its own, and by it illumines what it re-creates.",
+      "author": "Margaret Fuller",
+      "work": "Life Without and Life Within",
+      "url": "https://archive.org/details/withoutlifewithi00fullrich"
+     },
+     {
+      "text": "I was taught that the way of progress is neither swift nor easy.",
+      "author": "Marie Curie",
+      "qid": "26201",
+      "aid": "2942"
+     },
+     {
+      "text": "The secret of success is concentration; wherever there has been a great life, or a great work, that has gone before.",
+      "author": "Olive Schreiner",
+      "work": "The Story of an African Farm (1883)",
+      "url": "https://archive.org/details/storyofafricanfaschr"
+     },
+     {
+      "text": "Books were my pass to personal freedom. I learned to read at age three, and soon discovered there was a whole world to conquer that went beyond our farm in Mississippi.",
+      "author": "Oprah Winfrey",
+      "qid": "74989",
+      "aid": "17269"
+     },
+     {
+      "text": "Until you dig a hole, you plant a tree, you water it and make it survive, you haven't done a thing. You are just talking.",
+      "author": "Wangari Maathai",
+      "qid": "75213",
+      "aid": "18013"
+     },
+     {
+      "text": "Education is a human process, and should develop human qualities—not sex qualities.",
+      "author": "Charlotte Perkins Gilman",
+      "work": "The Man-Made World (1911)",
+      "url": "https://archive.org/details/manmadeworldoro00gilmgoog"
+     },
+     {
+      "text": "A bad novel awakens the senses, a good novel the conscience.",
+      "author": "Carmen Sylva",
+      "work": "Golden Thoughts of Carmen Sylva (translated 1900)",
+      "url": "https://archive.org/details/carmensylva00carmrich"
+     },
+     {
+      "text": "Those who scoff at feminine talent can never know how many women who have taken up art seriously, women of genuine and remarkable talent, have been discouraged and their talents wasted through a vicious or incomplete education.",
+      "author": "Marie Bashkirtseff",
+      "work": "Letters of Marie Bashkirtseff (translated 1891)",
+      "url": "https://archive.org/details/india.history.resource.92027"
+     }
+    ]
+   },
+   {
+    "title": "Love and everyday life",
+    "quotes": [
+     {
+      "text": "Let us love better, children, it's most that's left to do.",
+      "author": "Emily Dickinson",
+      "work": "Letters of Emily Dickinson (1894)",
+      "url": "https://archive.org/details/lettersemilydic00toadgoog"
+     },
+     {
+      "text": "What do we live for if not to make life less difficult to each other.",
+      "author": "George Eliot",
+      "work": "Quoted in Wisdom of the Wise, ed. Caroline L. Hunt (1891)",
+      "url": "https://archive.org/details/wisdomofwisepith00huntrich"
+     },
+     {
+      "text": "Keep up within yourself the treasure called kindness.",
+      "author": "George Sand",
+      "work": "Letters of George Sand",
+      "url": "https://archive.org/details/lettersgeorgesa02sandgoog"
+     },
+     {
+      "text": "A person may be proud without being vain.",
+      "author": "Jane Austen",
+      "work": "Pride and Prejudice (1813)",
+      "url": "https://archive.org/details/prideprejudice00aust"
+     },
+     {
+      "text": "Happy are the days when one can go to sleep and wake up laughing.",
+      "author": "Harriet Beecher Stowe",
+      "work": "Oldtown Folks",
+      "url": "https://archive.org/details/oldtownfolks00stowrich"
+     },
+     {
+      "text": "Happiness consists not in having much, but in wanting no more than we have.",
+      "author": "Lydia Maria Child",
+      "work": "Letters from New York",
+      "url": "https://archive.org/details/lettersfromnewyo00child"
+     },
+     {
+      "text": "Communication is health; communication is truth; communication is happiness.",
+      "author": "Virginia Woolf",
+      "work": "The Common Reader (1925)",
+      "url": "https://archive.org/details/commonreader0000wool"
+     },
+     {
+      "text": "The kindness of youth is angelic; the kindness of age is divine.",
+      "author": "Carmen Sylva",
+      "work": "Golden Thoughts of Carmen Sylva (translated 1900)",
+      "url": "https://archive.org/details/carmensylva00carmrich"
+     },
+     {
+      "text": "It takes so little to make a child happy, that it is a pity in a world full of sunshine and pleasant things, that there should be any wistful faces, empty hands, or lonely little hearts.",
+      "author": "Louisa May Alcott",
+      "work": "Little Men",
+      "url": "https://archive.org/details/littlemen00alco"
+     }
+    ]
+   }
+  ],
+  "proverbs": []
+ },
+ {
+  "slug": "nature",
+  "name": "Nature",
+  "title": "Quotes about nature",
+  "photo": "photos/pixabay-elg21-landscape-8487906.jpg",
+  "photo_alt": "A clear green river between trees",
+  "photo_by": "ELG21",
+  "photo_id": "8487906",
+  "search": "love of nature",
+  "intro": "For anyone who feels better after a walk outside. Thoreau, John Muir and Tagore are here, with writers from Japan, Cuba and Serbia, on trees, flowers, rivers, the sea and the stars.",
+  "feature": {
+   "text": "Trees are the earth's endless effort to speak to the listening heaven.",
+   "author": "Rabindranath Tagore",
+   "work": "Fireflies (1928)",
+   "url": "https://archive.org/details/fireflies0000unse"
+  },
+  "sections": [
+   {
+    "title": "Going outside",
+    "quotes": [
+     {
+      "text": "We must go out and re-ally ourselves to Nature every day.",
+      "author": "Henry David Thoreau",
+      "work": "Winter: from the Journal (1888)",
+      "url": "https://archive.org/details/winterfromjourna1888thor"
+     },
+     {
+      "text": "Nature's peace will flow into you as sunshine flows into trees.",
+      "author": "John Muir",
+      "work": "Our National Parks (1901)",
+      "url": "https://archive.org/details/nationalparksour00muirrich"
+     },
+     {
+      "text": "Outside the hurry and drive of life a rest comes through the calm of nature.",
+      "author": "Richard Jefferies",
+      "work": "The Open Air (1885)",
+      "url": "https://archive.org/details/theopenair00jeffrich"
+     },
+     {
+      "text": "The idea that it is necessary to seek the wilderness or the thickest woods for nature is a total mistake; nature is at home, on the roof, close to every one.",
+      "author": "Richard Jefferies",
+      "work": "The Open Air (1885)",
+      "url": "https://archive.org/details/theopenair00jeffrich"
+     },
+     {
+      "text": "If you search, as you have done each day, in the spring, summer, or autumn, you will find constantly a new beauty, a fresh surprise.",
+      "author": "Mabel Osgood Wright",
+      "work": "The Friendship of Nature (1894)",
+      "url": "https://archive.org/details/friendshipofnatu00wrig"
+     },
+     {
+      "text": "The voice of nature is always encouraging.",
+      "author": "Henry David Thoreau",
+      "work": "Early Spring in Massachusetts: from the Journal (1881)",
+      "url": "https://archive.org/details/earlyspringinmas00thor"
+     },
+     {
+      "text": "All my life through, the new sights of Nature made me rejoice like a child.",
+      "author": "Marie Curie",
+      "qid": "73524",
+      "aid": "2942"
+     },
+     {
+      "text": "Nature makes us vagabonds, the world makes us respectable.",
+      "author": "Alexander Smith",
+      "work": "Dreamthorp",
+      "url": "https://archive.org/details/dreamthorpwithse00smit"
+     }
+    ]
+   },
+   {
+    "title": "Trees and forests",
+    "quotes": [
+     {
+      "text": "What a noble gift to man are the forests!",
+      "author": "Susan Fenimore Cooper",
+      "work": "Rural Hours (1850)",
+      "url": "https://archive.org/details/ruralhours00coop"
+     },
+     {
+      "text": "Every tree calls for special admiration.",
+      "author": "John Muir",
+      "work": "My First Summer in the Sierra (1911)",
+      "url": "https://archive.org/details/myfirstsummerins00muir"
+     },
+     {
+      "text": "When we plant a tree, we are doing what we can to make our planet a more wholesome and happier dwelling-place for those who come after us if not for ourselves.",
+      "author": "Oliver Wendell Holmes Sr.",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "Knowing trees, I understand the meaning of patience. Knowing grass, I can appreciate persistence.",
+      "author": "Hal Borland",
+      "qid": "72418",
+      "aid": "17322"
+     },
+     {
+      "text": "We have made at least a start on discovering the meaning of human life when we plant shade trees under which we know full well we will never sit.",
+      "author": "D. Elton Trueblood",
+      "qid": "65587",
+      "aid": "15752"
+     },
+     {
+      "text": "No tree can be greater than the power that is in the seed.",
+      "author": "Okakura Kakuzo",
+      "work": "The Ideals of the East",
+      "url": "https://archive.org/details/idealsofeastwith00okakrich"
+     },
+     {
+      "text": "When you enter a real forest you enter the solitudes, you are in the unexpressed distances.",
+      "author": "Liberty Hyde Bailey",
+      "work": "The Holy Earth (1915)",
+      "url": "https://archive.org/details/holyearth01bail"
+     }
+    ]
+   },
+   {
+    "title": "Flowers and seasons",
+    "quotes": [
+     {
+      "text": "Year after year the same flowers bloom in the same attire, but men change.",
+      "author": "Kaibara Ekken",
+      "work": "The Way of Contentment, tr. Ken Hoshino (1913)",
+      "url": "https://archive.org/details/wayofcontentment00kaibrich"
+     },
+     {
+      "text": "Without the violet all the bluebells and cowslips could not make a spring, and without the blackbird, even the nightingale would be but half welcome.",
+      "author": "Richard Jefferies",
+      "work": "The Life of the Fields (1884)",
+      "url": "https://archive.org/details/lifeoffields00jeffuoft"
+     },
+     {
+      "text": "The golden days of autumn are full of their own beauty.",
+      "author": "Adeline Knapp",
+      "work": "Upland Pastures",
+      "url": "https://archive.org/details/thisthenisupland00knaprich"
+     },
+     {
+      "text": "Love flowers best in openness and freedom.",
+      "author": "Edward Abbey",
+      "qid": "74486",
+      "aid": "354"
+     },
+     {
+      "text": "The flowers our mothers and sisters used to love and cherish, those which grow beneath our eaves and by our doorstep, are the ones we always love best.",
+      "author": "Oliver Wendell Holmes",
+      "work": "The Autocrat of the Breakfast-Table",
+      "url": "https://archive.org/details/autobreakfasttable00holmrich"
+     },
+     {
+      "text": "As the seasons change from time to time our emotions are touched by each one of them.",
+      "author": "Yoshida Kenko",
+      "work": "The Miscellany of a Japanese Priest, tr. W. N. Porter (1914)",
+      "url": "https://archive.org/details/miscellanyofjapa00yosh"
+     },
+     {
+      "text": "Sunrise is often lovelier than noon.",
+      "author": "Thomas Carlyle",
+      "work": "Quoted in Dictionary of Quotations, ed. James Wood (1893)",
+      "url": "https://www.gutenberg.org/ebooks/48105"
+     }
+    ]
+   },
+   {
+    "title": "Water, sky and stars",
+    "quotes": [
+     {
+      "text": "For my part, I know nothing with any certainty, but the sight of stars makes me dream.",
+      "author": "Vincent van Gogh",
+      "qid": "17314",
+      "aid": "4214"
+     },
+     {
+      "text": "As evening approaches the beauty of the sun heightens, and it presents its most glorious spectacle when sinking over the western hills, or when dipping into the sea.",
+      "author": "Kaibara Ekken",
+      "work": "The Way of Contentment, tr. Ken Hoshino (1913)",
+      "url": "https://archive.org/details/wayofcontentment00kaibrich"
+     },
+     {
+      "text": "The sea is the bosom of the earth's mysteries.",
+      "author": "Liberty Hyde Bailey",
+      "work": "The Holy Earth (1915)",
+      "url": "https://archive.org/details/holyearth01bail"
+     },
+     {
+      "text": "A river is large because of its individual drops.",
+      "author": "Zhuangzi",
+      "work": "Chuang Tzu, tr. H. A. Giles (1889)",
+      "url": "https://archive.org/details/chuangtzumysticm00chua"
+     },
+     {
+      "text": "The eternal stars shine out as soon as it is dark enough.",
+      "author": "Thomas Carlyle",
+      "work": "Quoted in Treasury of Thought, ed. M. M. Ballou (1881)",
+      "url": "https://archive.org/details/treasuryofthough00ball"
+     },
+     {
+      "text": "Whatever goes up or comes down the streets of the mountains, water has the right of way; it takes the lowest ground and the shortest passage.",
+      "author": "Mary Austin",
+      "work": "The Land of Little Rain (1903)",
+      "url": "https://archive.org/details/thelandoflittler00austrich"
+     },
+     {
+      "text": "The sky calls to us. If we do not destroy ourselves, we will one day venture to the stars.",
+      "author": "Carl Sagan",
+      "qid": "73350",
+      "aid": "322"
+     }
+    ]
+   },
+   {
+    "title": "What nature teaches",
+    "quotes": [
+     {
+      "text": "The world we live in is a fairyland of exquisite beauty, our very existence is a miracle in itself, and yet few of us enjoy as we might, and none as yet appreciate fully, the beauties and wonders which surround us.",
+      "author": "John Lubbock",
+      "work": "The Beauties of Nature (1892)",
+      "url": "https://archive.org/details/beautiesofnature00lubbrich"
+     },
+     {
+      "text": "Nature is loved by what is best in us.",
+      "author": "Ralph Waldo Emerson",
+      "work": "Essays, Second Series",
+      "url": "https://www.gutenberg.org/ebooks/2945"
+     },
+     {
+      "text": "Joy in looking and comprehending is nature's most beautiful gift.",
+      "author": "Albert Einstein",
+      "qid": "73128",
+      "aid": "681"
+     },
+     {
+      "text": "Nature's teaching is very different, and shows that we ought to have patience with the weak as long as their strength is insufficient.",
+      "author": "John Amos Comenius",
+      "work": "The Great Didactic (translated 1896)",
+      "url": "https://archive.org/details/cu31924031053709"
+     },
+     {
+      "text": "He is presumptuous who thinks he is wiser than nature.",
+      "author": "José Martí",
+      "work": "Grains of Gold, in Inter-America, October 1918",
+      "url": "https://archive.org/details/interamericamont211918newyuoft"
+     },
+     {
+      "text": "The key to a dog's heart is kindness.",
+      "author": "John Burroughs",
+      "work": "Leaf and Tendril (1908)",
+      "url": "https://archive.org/details/cu31924000409486"
+     },
+     {
+      "text": "We talk of wild animals, but the wildest animal is man.",
+      "author": "G. K. Chesterton",
+      "work": "Tremendous Trifles (1909)",
+      "url": "https://archive.org/details/tremendoustrifle00chesuoft"
+     },
+     {
+      "text": "All birds are incipient or would-be songsters in the spring.",
+      "author": "John Burroughs",
+      "work": "Wake-Robin",
+      "url": "https://archive.org/details/wakerobin35712gut"
+     },
+     {
+      "text": "The true lover of Nature is he who gives interested attention to all natural effects and forms, and finds much beauty where the average eye finds none.",
+      "author": "Mariana Griswold Van Rensselaer",
+      "work": "Art Out-of-Doors (1893)",
+      "url": "https://archive.org/details/artoutofdoorshi00vanr"
+     }
+    ]
+   }
+  ],
+  "proverbs": [
+   {
+    "text": "Many brooklets make a river.",
+    "author": "West African Proverb",
+    "work": "Proverbs of West Africa, C. J. Bender (1924)",
+    "url": "https://archive.org/details/proverbs-of-west-africa-bender"
+   },
+   {
+    "text": "Summer is most loved in winter, and winter in summer.",
+    "author": "Serbian Proverb",
+    "work": "Serbian folk wisdom, collected by Nikolaj Velimirović, Serbia in Light and Darkness (1916)",
+    "url": "https://www.gutenberg.org/ebooks/19871"
+   },
+   {
+    "text": "Great trees give more shade than fruit.",
+    "author": "German Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "He who goes into a river may fear, but the river does not fear.",
+    "author": "Yoruba Proverb",
+    "work": "The Yoruba-Speaking Peoples, A. B. Ellis (1894)",
+    "url": "https://archive.org/details/yorubaspeakingp00elligoog"
+   },
+   {
+    "text": "New waters drive the old waters before them.",
+    "author": "Sotho Proverb",
+    "work": "The Basutos, Eugène Casalis (1861)",
+    "url": "https://archive.org/details/basutosortwentyt00casa"
+   },
+   {
+    "text": "Rain comes oft after sunshine, and after a dark cloud a clear sky.",
+    "author": "Danish Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "The stream may dry up, but the watercourse still keeps its name.",
+    "author": "Yoruba Proverb",
+    "work": "The Yoruba-Speaking Peoples, A. B. Ellis (1894)",
+    "url": "https://archive.org/details/yorubaspeakingp00elligoog"
+   }
+  ]
+ },
+ {
+  "slug": "peace",
+  "name": "Peace",
+  "title": "Quotes about peace",
+  "photo": "photos/pixabay-teefarm-mountains-1645078.jpg",
+  "photo_alt": "A still blue lake below the mountains",
+  "photo_by": "Teefarm",
+  "photo_id": "1645078",
+  "search": "peace and justice",
+  "intro": "Peace between countries, peace at home, and a quiet mind. These words come from people who worked for peace and from people who had to look for it inside themselves.",
+  "feature": {
+   "text": "There is no way to peace; peace is the way.",
+   "author": "A. J. Muste",
+   "qid": "74540",
+   "aid": "17880"
+  },
+  "sections": [
+   {
+    "title": "Peace between people",
+    "quotes": [
+     {
+      "text": "The way to make peace is not through governments. It is through people.",
+      "author": "Shimon Peres",
+      "qid": "74438",
+      "aid": "17389"
+     },
+     {
+      "text": "True peace is not merely the absence of tension: it is the presence of justice.",
+      "author": "Martin Luther King Jr.",
+      "qid": "74776",
+      "aid": "8776"
+     },
+     {
+      "text": "There is no other road leading to peace but peace.",
+      "author": "Juan Bautista Alberdi",
+      "work": "The Crime of War (translated 1913)",
+      "url": "https://archive.org/details/crimeofwar00albe"
+     },
+     {
+      "text": "Peace may sound simple—one beautiful word—but it requires everything we have, every quality, every strength, every dream, every high ideal.",
+      "author": "Yehudi Menuhin",
+      "qid": "72314",
+      "aid": "17283"
+     },
+     {
+      "text": "Not by strife can peace come, but by ceasing from strife.",
+      "author": "James Allen",
+      "work": "All These Things Added (1903)",
+      "url": "https://archive.org/details/allthesethingsad00alle"
+     },
+     {
+      "text": "War is unending between cunning and mistrust; only between faith and trust is there peace.",
+      "author": "Friedrich Schiller",
+      "work": "Quoted in Dictionary of Quotations, ed. James Wood (1893)",
+      "url": "https://www.gutenberg.org/ebooks/48105"
+     },
+     {
+      "text": "The kindness lavished on dogs, if evenly distributed, would establish peace on earth.",
+      "author": "William Feather",
+      "qid": "74313",
+      "aid": "3132"
+     }
+    ]
+   },
+   {
+    "title": "War and peace",
+    "quotes": [
+     {
+      "text": "The glories of peace are far nobler than those of war.",
+      "author": "Mahadev Govind Ranade",
+      "work": "Essays on Indian Economics",
+      "url": "https://archive.org/details/in.ernet.dli.2015.263053"
+     },
+     {
+      "text": "The peace which originates from war cannot but bring about war in its turn.",
+      "author": "Juan Bautista Alberdi",
+      "work": "The Crime of War (translated 1913)",
+      "url": "https://archive.org/details/crimeofwar00albe"
+     },
+     {
+      "text": "The peace to which war leads is the peace of the dead—not the peace of the living.",
+      "author": "Juan Bautista Alberdi",
+      "work": "The Crime of War (translated 1913)",
+      "url": "https://archive.org/details/crimeofwar00albe"
+     },
+     {
+      "text": "A nation's lasting happiness comes only by peace.",
+      "author": "Inazo Nitobe",
+      "work": "Thoughts and Essays (1909)",
+      "url": "https://archive.org/details/thoughtsessays00nito"
+     },
+     {
+      "text": "The insatiable monster, war, robs woman of all that is dear and precious to her.",
+      "author": "Emma Goldman",
+      "work": "Anarchism and Other Essays (1910)",
+      "url": "https://archive.org/details/anarchismotheres00gold"
+     },
+     {
+      "text": "Peace is only lasting and productive when it comes forth out of life, not from bloodshed.",
+      "author": "Juan Bautista Alberdi",
+      "work": "The Crime of War (translated 1913)",
+      "url": "https://archive.org/details/crimeofwar00albe"
+     }
+    ]
+   },
+   {
+    "title": "A quiet mind",
+    "quotes": [
+     {
+      "text": "Peace is to be found only within, and unless one find it there he will never find it at all.",
+      "author": "Ralph Waldo Trine",
+      "work": "This Mystical Life of Ours (1907)",
+      "url": "https://archive.org/details/thismysticallife00trinrich"
+     },
+     {
+      "text": "Every one will concede that with a quiet mind our judgment is clearer.",
+      "author": "Annie Payson Call",
+      "work": "Brain Power for Business Men (1911)",
+      "url": "https://archive.org/details/brainpowerforbus00callrich"
+     },
+     {
+      "text": "To keep the mind peaceful and happy you must fill it with wise and noble thoughts.",
+      "author": "John Lubbock",
+      "work": "The Use of Life",
+      "url": "https://archive.org/details/b29007719"
+     },
+     {
+      "text": "Be at peace with yourself, and you will be at peace with the world.",
+      "author": "Elbert Hubbard",
+      "work": "The Roycroft Dictionary and Book of Epigrams (1923)",
+      "url": "https://archive.org/details/roycroftdictiona00hubb"
+     },
+     {
+      "text": "If we would live in enduring peace, we must satisfy our feelings with what we have, and not be anxious for what we have not.",
+      "author": "Jalal al-Din Davani",
+      "work": "Practical Philosophy of the Muhammadan People (1839)",
+      "url": "https://archive.org/details/india.history.resource.84314"
+     },
+     {
+      "text": "You must learn to be still in the midst of activity and to be vibrantly alive in repose.",
+      "author": "Indira Gandhi",
+      "qid": "74265",
+      "aid": "10729"
+     },
+     {
+      "text": "Stop, rest for a moment, and let calmness and peace assert themselves.",
+      "author": "William George Jordan",
+      "work": "The Majesty of Calmness (1900)",
+      "url": "https://archive.org/details/majestyofcalmnes00jorduoft"
+     },
+     {
+      "text": "Peace of mind, cheerfulness, and contentment, are the foundation of all happiness, all health, and long life.",
+      "author": "Christoph Wilhelm Hufeland",
+      "work": "The Art of Prolonging Life",
+      "url": "https://archive.org/details/hufelandsartofpr00huferich"
+     }
+    ]
+   },
+   {
+    "title": "Letting go of anger and worry",
+    "quotes": [
+     {
+      "text": "Anger turns the mind out of doors and bolts the entrance.",
+      "author": "Plutarch",
+      "work": "Quoted in Forty Thousand Quotations, ed. C. N. Douglas (1917)",
+      "url": "https://archive.org/details/fortythousandquo00douguoft"
+     },
+     {
+      "text": "When you understand the roots of anger in yourself and in the other, your mind will enjoy true peace, joy and lightness.",
+      "author": "Thích Nhất Hạnh",
+      "qid": "73303",
+      "aid": "17558"
+     },
+     {
+      "text": "Let your small and wretched worries go.",
+      "author": "George Wharton James",
+      "work": "Quit Your Worrying!",
+      "url": "https://www.gutenberg.org/ebooks/12813"
+     },
+     {
+      "text": "Anger often comes to us, but we often go to it.",
+      "author": "Seneca the Younger",
+      "work": "Minor Dialogues, tr. Aubrey Stewart (1889)",
+      "url": "https://archive.org/details/minordialoguesto00seneuoft"
+     },
+     {
+      "text": "He who does not restrain his anger will wish that undone which his irritation and temper prompted him to.",
+      "author": "Horace",
+      "work": "Quoted in Dictionary of Quotations, ed. James Wood (1893)",
+      "url": "https://www.gutenberg.org/ebooks/48105"
+     },
+     {
+      "text": "How ready we should often be to forgive those who are angry with us, if we could only see how much of their anger arises from vexation with themselves for having begun to be angry at all.",
+      "author": "Arthur Helps",
+      "work": "The Claims of Labour",
+      "url": "https://www.gutenberg.org/ebooks/30238"
+     },
+     {
+      "text": "Anger and worry are thieves that steal precious time and energy from life.",
+      "author": "Horace Fletcher",
+      "work": "The New Menticulture (1905)",
+      "url": "https://archive.org/details/newmenticultureo00flet"
+     }
+    ]
+   },
+   {
+    "title": "Silence and rest",
+    "quotes": [
+     {
+      "text": "Silence is the absolute poise or balance of body, mind, and spirit.",
+      "author": "Charles Eastman",
+      "work": "The Soul of the Indian (1911)",
+      "url": "https://archive.org/details/soulofindian00eastrich"
+     },
+     {
+      "text": "Rest is not always silence, but silence is always rest; and a real silence of the mind is known by very few.",
+      "author": "Annie Payson Call",
+      "work": "As a Matter of Course",
+      "url": "https://archive.org/details/cu31924012501809"
+     },
+     {
+      "text": "The darkness of night, like pain, is dumb, the darkness of dawn, like peace, is silent.",
+      "author": "Rabindranath Tagore",
+      "work": "Fireflies (1928)",
+      "url": "https://archive.org/details/fireflies0000unse"
+     },
+     {
+      "text": "Sleep lives in an atmosphere of silence; innocence is the silence of the soul.",
+      "author": "José Enrique Rodó",
+      "work": "The Motives of Proteus (translated 1928)",
+      "url": "https://archive.org/details/in.ernet.dli.2015.155568"
+     },
+     {
+      "text": "The peace of nature seems like a parable of perfect human life.",
+      "author": "Hugh Black",
+      "work": "Happiness",
+      "url": "https://archive.org/details/cu31924029199531"
+     }
+    ]
+   }
+  ],
+  "proverbs": [
+   {
+    "text": "Peace is father to friendship.",
+    "author": "Yoruba Proverb",
+    "work": "Language Studies in Yoruba, Lagos (1914)",
+    "url": "https://archive.org/details/languagestudiesi00lagoiala"
+   },
+   {
+    "text": "Better keep peace than make peace.",
+    "author": "Dutch Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "War is an evil thing to both victor and vanquished.",
+    "author": "Arab Proverb",
+    "work": "Arabian Wisdom, tr. John Wortabet (1907)",
+    "url": "https://www.gutenberg.org/ebooks/33109"
+   },
+   {
+    "text": "War is pleasant to those who have not tried it.",
+    "author": "German Proverb",
+    "work": "A Polyglot of Foreign Proverbs, H. G. Bohn (1857)",
+    "url": "https://www.gutenberg.org/ebooks/51090"
+   },
+   {
+    "text": "Silence is a healing for all ailments.",
+    "author": "Jewish Proverb",
+    "work": "Ancient Jewish Proverbs, A. Cohen (1911)",
+    "url": "https://archive.org/details/ancientjewishpro00cohe"
+   },
+   {
+    "text": "He who can suppress a moment's anger, will prevent lasting sorrow.",
+    "author": "Chinese Proverb",
+    "work": "Chinese Moral Maxims, tr. J. F. Davis",
+    "url": "https://archive.org/details/chinesemoralmaxi00davi"
+   },
+   {
+    "text": "A harvest of peace is produced from a seed of contentment.",
+    "author": "Kashmiri Proverb",
+    "work": "A Dictionary of Kashmiri Proverbs and Sayings, J. H. Knowles (1885)",
+    "url": "https://archive.org/details/cu31924023043809"
+   },
+   {
+    "text": "Best is a conference from which comes peace.",
+    "author": "Irish Proverb",
+    "work": "A Miscellany of Irish Proverbs, T. F. O'Rahilly (1922)",
+    "url": "https://archive.org/details/miscellanyofiris00orah"
+   },
+   {
+    "text": "Even a river will forgive three offences.",
+    "author": "Telugu Proverb",
+    "work": "A Collection of Telugu Proverbs, M. W. Carr (1868)",
+    "url": "https://archive.org/details/wg238"
+   }
+  ]
  }
 ]
