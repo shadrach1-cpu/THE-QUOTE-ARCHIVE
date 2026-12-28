@@ -608,7 +608,7 @@ def render_topic(t: dict, topics: list[dict]) -> str:
     if t.get("proverbs"):
         parts.append(("proverbs", f"Proverbs about {t['name'].lower()}", t["proverbs"]))
     jump = "".join(f'<li><a href="#{k}">{esc(h)}</a></li>' for k, h, _ in parts)
-    who = esc(f["author"])
+    who = esc(re.sub(r" Proverb$", " proverb", f["author"]))
     if f.get("aid"):
         who = f'<a href="{up}author/{f["aid"]}/">{who}</a>'
     button = f'<div class="actions"><a class="btn" href="{up}?quote=SRV-{f["qid"]}">Make a quote card</a></div>' if f.get("qid") else ""
@@ -616,8 +616,8 @@ def render_topic(t: dict, topics: list[dict]) -> str:
             f'<p class="who">— {who}</p>{button}</article>\n'
             f'<h1>{esc(t["title"])}</h1>\n<p class="topic-lede">{esc(t["intro"])}</p>\n<ul class="jump">{jump}</ul>\n'
             + "\n".join(f'<section><h2 id="{k}">{esc(h)}</h2>{topic_quotes(q, up)}</section>' for k, h, q in parts)
-            + f'\n<p class="topic-end"><a class="btn" href="{up}?q={esc(urllib.parse.quote(t["search"]))}">Search for more about {esc(t["name"].lower())}</a></p>\n'
-            f'<p class="source" style="color:#9a937f">Each author is named as the source gives it. Tap a quote or a book title to see where it comes from.'
+            + ("\n" if t.get("kind") == "proverbs" else f'\n<p class="topic-end"><a class="btn" href="{up}?q={esc(urllib.parse.quote(t["search"]))}">Search for more about {esc(t["name"].lower())}</a></p>\n')
+            + f'<p class="source" style="color:#9a937f">{"Each proverb is given in the words of the book it was printed in. Tap a book title to see where it comes from." if t.get("kind") == "proverbs" else "Each author is named as the source gives it. Tap a quote or a book title to see where it comes from."}'
             f' Photo by <a href="https://pixabay.com/photos/id-{t["photo_id"]}/" rel="noopener nofollow">{esc(t["photo_by"])}</a> on Pixabay.</p>\n'
             f'<section><h2>More topics</h2>{topic_cards(nearby_topics(t, topics), up, "../")}<p class="topic-end"><a class="btn" href="../">All topics</a></p></section></div>')
     every = [f] + [q for _, _, l in parts for q in l]
@@ -625,13 +625,13 @@ def render_topic(t: dict, topics: list[dict]) -> str:
     schema = {"@context": "https://schema.org", "@type": "CollectionPage", "@id": topic_url(t["slug"]), "url": topic_url(t["slug"]),
               "name": t["title"], "about": t["name"], "inLanguage": "en",
               "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": SITE},
-              "hasPart": [{"@type": "Quotation", "text": q["text"], "creator": {"@type": "Person", "name": q["author"]},
+              "hasPart": [{"@type": "Quotation", "text": q["text"], **({} if "roverb" in q["author"] else {"creator": {"@type": "Person", "name": q["author"]}}),
                            **({"url": quote_url(q["qid"])} if q.get("qid") else {})}
-                          for q in every if "roverb" not in q["author"]]}
+                          for q in every if "roverb" not in q["author"] or t.get("kind") == "proverbs"]}
     hero = (f'{TOPIC_STYLE}\n<div class="hero local" role="img" aria-label="{esc(t["photo_alt"])}" '
             f'style="background-image:url(photo.jpg)"></div>\n')
     return page(title=f"{t['title']}, with sources | {SITE_NAME}",
-                description=clip(f"{t['title']} by {', '.join(names[1:5])} and others, each with its source. “{f['text']}”", 200),
+                description=clip(t.get("description") or f"{t['title']} by {', '.join(names[1:5])} and others, each with its source. “{f['text']}”", 200),
                 canonical=topic_url(t["slug"]), og_image=topic_url(t["slug"]) + "photo.jpg", og_alt=t["title"], og_type="website",
                 schema=schema, body=body, depth=2, hero=hero)
 
@@ -642,7 +642,7 @@ def render_topic_index(topics: list[dict]) -> str:
               "hasPart": [{"@type": "CollectionPage", "name": t["title"], "url": topic_url(t["slug"])} for t in topics]}
     body = ('<h1>Quotes by topic</h1>\n<p class="topic-lede">Carefully chosen quotes on the things people think about most, each with its source.</p>\n'
             + topic_cards(topics, "../", ""))
-    return page(title=f"Quotes by topic | {SITE_NAME}", description="Quotes about " + ", ".join(t["name"].lower() for t in topics) + ", each with its source.",
+    return page(title=f"Quotes by topic | {SITE_NAME}", description="Quotes about " + ", ".join(t["name"].lower() for t in topics if t.get("kind") != "proverbs") + ", and African proverbs, each with its source.",
                 canonical=SITE + "topics/", og_image=FALLBACK_OG, og_alt=SITE_NAME, og_type="website", schema=schema, body=body, depth=1,
                 hero=TOPIC_STYLE + "\n")
 
