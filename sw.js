@@ -1,4 +1,4 @@
-const CACHE_NAME = 'quote-archive-v27-courage';
+const CACHE_NAME = 'quote-archive-v28-fast-return';
 const APP_SHELL = [
   './',
   './index.html',
@@ -17,7 +17,7 @@ const APP_SHELL = [
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then((cache) => cache.addAll(APP_SHELL))
+      .then((cache) => cache.addAll(APP_SHELL.map((path) => new Request(path, { cache: 'no-cache' }))))
       .then(() => self.skipWaiting())
   );
 });
@@ -46,7 +46,30 @@ self.addEventListener('fetch', (event) => {
   // external APIs, fonts, audio, images, and other third-party resources.
   if (url.origin !== self.location.origin) return;
 
-  // Navigation: network first, then the cached app shell.
+  // Homepage: open the saved copy at once and fetch the newest one in the
+  // background, so the next visit shows it. Search words and shared-quote
+  // links stay in the address, and the page reads them from there.
+  const root = new URL('./', self.location.href).pathname;
+  if (request.mode === 'navigate' && (url.pathname === root || url.pathname === root + 'index.html')) {
+    const open = caches.open(CACHE_NAME);
+    const fresh = open.then((cache) =>
+      fetch('./index.html', { cache: 'no-cache' }).then((response) => {
+        const isPage = (response.headers.get('content-type') || '').includes('text/html');
+        if (response.ok && !response.redirected && isPage) {
+          return cache.put('./index.html', response.clone()).then(() => response, () => response);
+        }
+        return response;
+      })
+    );
+    event.waitUntil(fresh.catch(() => {}));
+    event.respondWith(
+      open.then((cache) => cache.match('./index.html')).catch(() => undefined)
+        .then((saved) => saved || fresh.catch(() => fetch(request)))
+    );
+    return;
+  }
+
+  // Other pages: network first, then the cached app shell.
   if (request.mode === 'navigate' || request.destination === 'document') {
     event.respondWith(
       fetch(request)
